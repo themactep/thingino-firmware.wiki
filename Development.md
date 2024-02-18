@@ -1,5 +1,6 @@
-Thingino is an external tree of the [Buildroot][1] tool.
-So the best possible documentation is available [here][2].
+Thingino is an external tree of the [Buildroot][1] tool. So the best possible documentation is available [here][2].
+
+Thingino uses a slightly [modified version][3] of Buildroot, allowing to create better symlinks for truely relocatable toolchain.
 
 Thingino uses its own `Makefile` to do most of the pre-build configuration. It then passes the build command to Buildroot.
 
@@ -29,6 +30,15 @@ Prefixed Buildroot `make` directives to work with a package at different stages:
 - `br-[pkgname]-graph-depends`           - Generate a graph of [pkgname]'s dependencies
 - `br-[pkgname]-graph-rdepends`          - Generate a graph of [pkgname]'s reverse dependencies
 
+Thingino adds a few shortcut directives of its own:
+
+- `bootstrap`                            - Install prerequisites
+- `clean`                                - Remove `target` directory and `.config` file for the given board
+- `distclean`                            - Remove all building files for the given board
+- `rebuild-[pkgname]`                    - Combine `dirclean` and `rebuild`
+- `pack`                                 - Download a corresponding bootloader and create a final firmware file
+- `pad`                                  - Pad the final firmware file with zeroes to 16MB
 
 [1]: https://buildroot.org/
 [2]: https://buildroot.org/docs.html
+[3]: https://github.com/buildroot/buildroot/compare/master...themactep:buildroot:master
