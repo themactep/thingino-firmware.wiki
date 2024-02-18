@@ -9,24 +9,25 @@ Buildroot's native `make' directives are accessible from firmware using the `br-
 
 Prefixed Buildroot `make` directives to work with a package at different stages:
 
-- br-[pkgname]                         - Build and install [pkgname] and all its dependencies
-- br-[pkgname]-source                  - Only download the source files for [pkgname]
-- br-[pkgname]-extract                 - Extract [pkgname] sources
-- br-[pkgname]-patch                   - Apply patches to [pkgname]
-- br-[pkgname]-depends                 - Build [pkgname]'s dependencies
-- br-[pkgname]-configure               - Build [pkgname] up to the configure step
-- br-[pkgname]-build                   - Build [pkgname] up to the build step
-- br-[pkgname]-show-info               - Generate info about [pkgname], as a JSON blurb
-- br-[pkgname]-show-depends            - List packages on which [pkgname] depends
-- br-[pkgname]-show-rdepends           - List packages which have [pkgname] as a dependency
-- br-[pkgname]-show-recursive-depends  - Recursively list packages on which [pkgname] depends
-- br-[pkgname]-show-recursive-rdepends - Recursively list packages which have [pkgname] as a dependency
-- br-[pkgname]-graph-depends           - Generate a graph of [pkgname]'s dependencies
-- br-[pkgname]-graph-rdepends          - Generate a graph of [pkgname]'s reverse dependencies
-- br-[pkgname]-dirclean                - Remove [pkgname] build directory
-- br-[pkgname]-reconfigure             - Restart the build from the configure step
-- br-[pkgname]-rebuild                 - Restart the build from the build step
-- br-[pkgname]-reinstall               - Restart the build from the install step
+- `br-[pkgname]`                         - Build and install [pkgname] and all its dependencies
+- `br-[pkgname]-source`                  - Only download the source files for [pkgname]
+- `br-[pkgname]-extract`                 - Extract [pkgname] sources
+- `br-[pkgname]-patch`                   - Apply patches to [pkgname]
+- `br-[pkgname]-depends`                 - Build [pkgname]'s dependencies
+- `br-[pkgname]-configure`               - Build [pkgname] up to the configure step
+- `br-[pkgname]-build`                   - Build [pkgname] up to the build step
+- `br-[pkgname]-dirclean`                - Remove [pkgname] build directory
+- `br-[pkgname]-reconfigure`             - Restart the build from the configure step
+- `br-[pkgname]-rebuild`                 - Restart the build from the build step
+- `br-[pkgname]-reinstall`               - Restart the build from the install step
+
+- `br-[pkgname]-show-info`               - Generate info about [pkgname], as a JSON blurb
+- `br-[pkgname]-show-depends`            - List packages on which [pkgname] depends
+- `br-[pkgname]-show-rdepends`           - List packages which have [pkgname] as a dependency
+- `br-[pkgname]-show-recursive-depends`  - Recursively list packages on which [pkgname] depends
+- `br-[pkgname]-show-recursive-rdepends` - Recursively list packages which have [pkgname] as a dependency
+- `br-[pkgname]-graph-depends`           - Generate a graph of [pkgname]'s dependencies
+- `br-[pkgname]-graph-rdepends`          - Generate a graph of [pkgname]'s reverse dependencies
 
 
 [1]: https://buildroot.org/
