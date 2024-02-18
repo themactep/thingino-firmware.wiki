@@ -21,7 +21,6 @@ Prefixed Buildroot `make` directives to work with a package at different stages:
 - `br-[pkgname]-reconfigure`             - Restart the build from the configure step
 - `br-[pkgname]-rebuild`                 - Restart the build from the build step
 - `br-[pkgname]-reinstall`               - Restart the build from the install step
-
 - `br-[pkgname]-show-info`               - Generate info about [pkgname], as a JSON blurb
 - `br-[pkgname]-show-depends`            - List packages on which [pkgname] depends
 - `br-[pkgname]-show-rdepends`           - List packages which have [pkgname] as a dependency
@@ -29,6 +28,20 @@ Prefixed Buildroot `make` directives to work with a package at different stages:
 - `br-[pkgname]-show-recursive-rdepends` - Recursively list packages which have [pkgname] as a dependency
 - `br-[pkgname]-graph-depends`           - Generate a graph of [pkgname]'s dependencies
 - `br-[pkgname]-graph-rdepends`          - Generate a graph of [pkgname]'s reverse dependencies
+- `br-menuconfig`                        - Run Buildroot menuconfig
+- `br-savedefconfig`                     - Save board defconfig
+- `br-busybox-menuconfig`                - Run BusyBox menuconfig
+- `br-linux-menuconfig`                  - Run Linux kernel menuconfig
+- `br-linux-savedefconfig`               - Run Linux kernel savedefconfig
+- `br-linux-update-defconfig`            - Save the Linux configuration to the path specified by BR2_LINUX_KERNEL_CUSTOM_CONFIG_FILE
+- `br-list-defconfigs`                   - List all defconfigs (pre-configured minimal systems)
+- `br-source`                            - Download all sources needed for offline-build
+- `br-external-deps`                     - List external packages used
+- `br-legal-info`                        - Generate info about license compliance
+- `br-show-info`                         - Generate info about packages, as a JSON blurb
+- `br-pkg-stats`                         - Generate info about packages as JSON and HTML
+- `br-printvars`                         - Dump internal variables selected with VARS=...
+- `br-make V=0|1`                        - 0 => quiet build (default), 1 => verbose build
 
 Thingino adds a few shortcut directives of its own:
 
