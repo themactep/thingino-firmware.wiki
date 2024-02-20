@@ -1,6 +1,49 @@
-## Bootloader environment
+## Bootloader Environment
 
-Getting the camera up and running requires some initial setup.
+Getting the camera up and running requires some initial setup of bootloader environment.
+
+### Variables
+
+*Hardware Settings
+
+- `gpio_default` - List of default GPIO states on boot. each position consists of the GPIO number followed by the desired state:
+  - `O` - Output, High
+  - `o` - output, Low
+  - `I` or `I` - Input
+- `gpio_button` - GPIO pin for reset button
+- `gpio_wlan` - GPIO pin for wireless card supply
+- `gpio_mmc_cd` - GPIO pin for MMC card detection
+
+*Night Mode
+
+- `day_night_min` - Gain value to switch to day mode
+- `day_night_max` - Gain value to switch to night mode
+- `gpio_ircut` - GPIO pins for IRCUT driver, can be one or two pins, depending on drive type
+- `gpio_ir850` - GPIO pin for 850nm IR LEDs 
+- `gpio_ir940` - GPIO pin for 940nm IR LEDs
+- `gpio_whled` - GPIO pin for white light LEDs
+
+*Pan and tilt motors
+
+- `gpio_motor_h` - GPIO pins for horizontal (pan) motors
+- `gpio_motor_v` - GPIO pins for vertical motion (tilt) motors
+- `motor_maxstep_h` - Maximum number of microsteps for pan motor
+- `motor_maxstep_v` - Maximum number of microsteps for tilt motor
+
+*Wireless networking
+
+- `wlandev` - Wireless card driver
+- `wlanssid` - Wireless network name
+- `wlanpass` - wireless network password
+
+*Miscellaneous
+
+- `enable_updates` - Enable virtual partitions used for firmware upgrades
+- `disable_eth` - Disable Ethernet networking for faster boot on Wi-Fi only cameras
+- `hostname` - Host name to use when connecting to a network
+
+## Camera configuration
+
 Find your camera model in the list below, copy its configuration and save it as `uEnv.txt`.
 Replace the `wlanssid` and `wlanpass` values with your wireless network credentials.
 Copy the file to an SD card, insert the card into your camera and reboot.
