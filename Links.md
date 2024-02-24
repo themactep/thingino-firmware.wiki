@@ -39,3 +39,9 @@ For kernels designed for T40 to T41 devices utilizing the Xburst2 architecture, 
 ### Web Interface
 
 For the web interface component, see the [Thingino WebUI GitHub repository](https://github.com/themactep/thingino-webui).
+
+---
+
+### Ingenic Development Samples
+
+For those interested in development, samples compatible with musl are available: [Ingenic musl development samples](https://github.com/gtxaspec/libimp-samples-musl)
