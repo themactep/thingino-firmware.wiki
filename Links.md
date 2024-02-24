@@ -44,4 +44,4 @@ For the web interface component, see the [Thingino WebUI GitHub repository](http
 
 ### Ingenic Development Samples
 
-For those interested in development, samples compatible with musl are available: [Ingenic musl development samples](https://github.com/gtxaspec/libimp-samples-musl)
+For those interested in development, samples compatible with musl are available: [Ingenic musl development samples](https://github.com/gtxaspec/libimp-samples-musl).
