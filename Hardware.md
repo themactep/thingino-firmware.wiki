@@ -71,6 +71,22 @@ wlanssid=thingino
 wlanpass=thingino
 ```
 
+### Primecable Cab-PC-08360
+```
+gpio_default=1i 39I 47o 48I 49O 50I 52I 63o 73O 79o 80o
+gpio_button=1
+gpio_mmc_cd=52
+gpio_ir850=73o
+gpio_ircut=79 80
+day_night_min=5000
+day_night_max=15000
+enable_updates=true
+disable_eth=true
+wlandev=8188fu
+wlanssid=thingino
+wlanpass=thingino
+```
+
 ### Wyze Cam V2
 ```
 gpio_default=38o 39O 43I 46I 47o 48o 49o 51o 52o 53o 54o 57i 58i 59i 63o 64i
