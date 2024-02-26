@@ -88,7 +88,7 @@ osmem=43520K@0x0
 rmem=22016K@0x2A80000
 enable_updates=true
 disable_eth=true
-wlandev=atbm6031_wifi_sdio
+wlandev=atbm6031
 wlanssid=thingino
 wlanpass=thingino
 ```
