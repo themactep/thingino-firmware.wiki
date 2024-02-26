@@ -1,25 +1,26 @@
 ## Supported Cameras
 
-| Camera Make and Model   | SoC   | Sensor | Wi-Fi      | Flash | Link                                                                  |
-|-------------------------|-------|--------|------------|-------|-----------------------------------------------------------------------|
-| Cinnado D1              | T31L  | SC2336 | ATBM6031   |   8MB | [Link](https://www.cinnado.com/D1)                                    |
-| Litokam C1              | T31L  | SC2336 | ATBM6012B  |   8MB | [Link](https://litokam.com/products/litokam-c1)                       |
-| Primecable Cab-PC-08361 | T21Z  | SC2300 | RTL8188FTV |   8MB | deprecated                                                            |
-| Wyze Cam V2             | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated                                                            |
-| Wyze Cam V3             | T31AL | GC2053 | ATBM6031   |  16MB | [Link](https://www.wyze.com/products/wyze-cam)                        |
-| Wyze Cam V3             | T31X  | GC2053 | RTL8189FTV |  16MB | [Link](https://www.wyze.com/products/wyze-cam)                        |
-| Xiaomi MJSXJ03HL        | T31N  | JXQ03p | RTL8189FTV |  16MB | [Link](https://www.mi.com/global/product/mi-camera-2k-magnetic-mount) |
+| Camera Make and Model   | SoC   | Sensor | Wi-Fi      | Flash | Link                     |
+|-------------------------|-------|--------|------------|-------|--------------------------|
+| Cinnado D1              | T31L  | SC2336 | ATBM6031   |   8MB | [Link][cinnado_d1]       |
+| Litokam C1              | T31L  | SC2336 | ATBM6012B  |   8MB | [Link][litokam_c1]       |
+| Primecable Cab-PC-08361 | T21Z  | SC2300 | RTL8188FTV |   8MB | deprecated               |
+| Primecable Cab-PC-08361 | T21Z  | SC2300 | RTL8188FTV |   8MB | [Link][cabpc08361]       |
+| Wyze Cam V2             | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
+| Wyze Cam V3             | T31AL | GC2053 | ATBM6031   |  16MB | [Link][wyze_c3]          |
+| Wyze Cam V3             | T31X  | GC2053 | RTL8189FTV |  16MB | [Link][wyze_c3]          |
+| Xiaomi MJSXJ03HL        | T31N  | JXQ03p | RTL8189FTV |  16MB | [Link][xiaomi_mjsxj03hl] |
 
 ## Work-in-Progress Cameras
 
-| Camera Make and Model   | SoC   | Sensor | Wi-Fi      | Flash | Link                                                                  |
-|-------------------------|-------|--------|------------|-------|-----------------------------------------------------------------------|
-| Cinnado D1              | T23L  | SC2336 | ATBM6012B  |   8MB | [Link](https://www.cinnado.com/D1)                                    |
-| ESCAM G16               | T21N  | JXH62  | TM7601U    |   8MB | [Link](http://www.escam.cn/product/84-en.html)                        |
-| Galayou G7              | T31LC | SC2336 | ATBM6012B  |   8MB | [Link](https://www.galayou-store.com/G7)                              |
-| Wyze Cam Pan V1         | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated                                                            |
-| Wyze Cam Pan V2         | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated                                                            |
-| Xiaomi MJSXJ03HL        | T31L  | JXQ03p | RTL8189FTV |  16MB | [Link](https://www.mi.com/global/product/mi-camera-2k-magnetic-mount) |
+| Camera Make and Model   | SoC   | Sensor | Wi-Fi      | Flash | Link                     |
+|-------------------------|-------|--------|------------|-------|--------------------------|
+| Cinnado D1              | T23L  | SC2336 | ATBM6012B  |   8MB | [Link][cinnado_d1]       |
+| ESCAM G16               | T21N  | JXH62  | TM7601U    |   8MB | [Link][escam_g16]        |
+| Galayou G7              | T31LC | SC2336 | ATBM6012B  |   8MB | [Link][galayou_g7]       |
+| Wyze Cam Pan V1         | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
+| Wyze Cam Pan V2         | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
+| Xiaomi MJSXJ03HL        | T31L  | JXQ03p | RTL8189FTV |  16MB | [Link][xiaomi_mjsxj03hl] |
 
 ## Bootloader Environment
 
@@ -166,3 +167,10 @@ wlanssid=thingino
 wlanpass=thingino
 ```
 
+[cabpc08361]: https://www.primecables.ca/p-397950-cab-pc-08361-smart-security-camera-ptz-360-2-way-audio-night-vision-motion-detection-cloud-storage-sd-card
+[cinnado_d1]: https://www.cinnado.com/D1
+[escam_g16]: http://www.escam.cn/product/84-en.html
+[galayou_g7]: https://www.galayou-store.com/G7
+[litokam_c1]: https://litokam.com/products/litokam-c1
+[wyze_c3]: https://www.wyze.com/products/wyze-cam
+[xiaomi_mjsxj03hl]: https://www.mi.com/global/product/mi-camera-2k-magnetic-mount
