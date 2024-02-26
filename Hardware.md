@@ -70,7 +70,7 @@ Find your camera model in the list below, copy its configuration and save it as 
 Replace the `wlanssid` and `wlanpass` values with your wireless network credentials.
 Copy the file to an SD card, insert the card into your camera and reboot.
 
-### Cinnado D1
+### Cinnado D1 T31N
 ```
 gpio_default=7O 8O 9o 11o 14i 16I 17I 18O 47O 49o 50I 58o 46o
 gpio_button=14
@@ -88,7 +88,7 @@ osmem=43520K@0x0
 rmem=22016K@0x2A80000
 enable_updates=true
 disable_eth=true
-wlandev=atbm603x_wifi_sdio
+wlandev=atbm6031_wifi_sdio
 wlanssid=thingino
 wlanpass=thingino
 ```
