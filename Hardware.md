@@ -22,6 +22,8 @@
 | Wyze Cam Pan V2         | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
 | Xiaomi MJSXJ03HL        | T31L  | JXQ03p | RTL8189FTV |  16MB | [Link][xiaomi_mjsxj03hl] |
 
+__Want to see more cameras on this list? Send us your hardware samples.__
+
 ## Bootloader Environment
 
 Getting the camera up and running requires some initial setup of bootloader environment.
