@@ -93,6 +93,22 @@ wlanssid=thingino
 wlanpass=thingino
 ```
 
+### Litokam C1
+```
+gpio_default=6O 7O 8o 9O 10o 11o 14I 42o 43o 49i 50o
+gpio_wlan=6O
+gpio_mmc_cd=49
+gpio_ir850=50
+gpio_ircut=10 11
+day_night_min=5000
+day_night_max=15000
+enable_updates=true
+disable_eth=true
+wlandev=atbm6012b
+wlanssid=thingino
+wlanpass=thingino
+```
+
 ### Primecable Cab-PC-08360
 ```
 gpio_default=1i 39I 47o 48I 49O 50I 52I 63o 73O 79o 80o
