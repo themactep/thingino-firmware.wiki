@@ -16,6 +16,7 @@
 |-------------------------|-------|--------|------------|-------|-----------------------------------------------------------------------|
 | Cinnado D1              | T23L  | SC2336 | ATBM6012B  |   8MB | [Link](https://www.cinnado.com/D1)                                    |
 | ESCAM G16               | T21N  | JXH62  | TM7601U    |   8MB | [Link](http://www.escam.cn/product/84-en.html)                        |
+| Galayou G7              | T31LC | SC2336 | ATBM6012B  |   8MB | [Link](https://www.galayou-store.com/G7)                              |
 | Wyze Cam Pan V1         | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated                                                            |
 | Wyze Cam Pan V2         | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated                                                            |
 | Xiaomi MJSXJ03HL        | T31L  | JXQ03p | RTL8189FTV |  16MB | [Link](https://www.mi.com/global/product/mi-camera-2k-magnetic-mount) |
