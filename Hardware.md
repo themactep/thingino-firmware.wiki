@@ -1,26 +1,26 @@
 ## Supported Cameras
 
-| Camera Make and Model   | SoC   | Sensor | Wi-Fi      | Flash | Link                     |
-|-------------------------|-------|--------|------------|-------|--------------------------|
-| Cinnado D1              | T31L  | SC2336 | ATBM6031   |   8MB | [Link][cinnado_d1]       |
-| Litokam C1              | T31L  | SC2336 | ATBM6012B  |   8MB | [Link][litokam_c1]       |
-| Primecable Cab-PC-08361 | T21Z  | SC2300 | RTL8188FTV |   8MB | deprecated               |
-| Primecable Cab-PC-08361 | T21Z  | SC2300 | RTL8188FTV |   8MB | [Link][cabpc08361]       |
-| Wyze Cam V2             | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
-| Wyze Cam V3             | T31AL | GC2053 | ATBM6031   |  16MB | [Link][wyze_c3]          |
-| Wyze Cam V3             | T31X  | GC2053 | RTL8189FTV |  16MB | [Link][wyze_c3]          |
-| Xiaomi MJSXJ03HL        | T31N  | JXQ03p | RTL8189FTV |  16MB | [Link][xiaomi_mjsxj03hl] |
+| Camera Make and Model | SoC   | Sensor | Wi-Fi      | Flash | Link                     |
+|-----------------------|-------|--------|------------|-------|--------------------------|
+| Cinnado D1            | T31L  | SC2336 | ATBM6031   |   8MB | [Link][cinnado_d1]       |
+| Litokam C1            | T31L  | SC2336 | ATBM6012B  |   8MB | [Link][litokam_c1]       |
+| PrimeCables 08361     | T21Z  | SC2300 | RTL8188FTV |   8MB | deprecated               |
+| Wyze Cam V2           | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
+| Wyze Cam V3           | T31AL | GC2053 | ATBM6031   |  16MB | [Link][wyze_c3]          |
+| Wyze Cam V3           | T31X  | GC2053 | RTL8189FTV |  16MB | [Link][wyze_c3]          |
+| Xiaomi MJSXJ03HL      | T31N  | JXQ03p | RTL8189FTV |  16MB | [Link][xiaomi_mjsxj03hl] |
 
 ## Work-in-Progress Cameras
 
-| Camera Make and Model   | SoC   | Sensor | Wi-Fi      | Flash | Link                     |
-|-------------------------|-------|--------|------------|-------|--------------------------|
-| Cinnado D1              | T23L  | SC2336 | ATBM6012B  |   8MB | [Link][cinnado_d1]       |
-| ESCAM G16               | T21N  | JXH62  | TM7601U    |   8MB | [Link][escam_g16]        |
-| Galayou G7              | T31LC | SC2336 | ATBM6012B  |   8MB | [Link][galayou_g7]       |
-| Wyze Cam Pan V1         | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
-| Wyze Cam Pan V2         | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
-| Xiaomi MJSXJ03HL        | T31L  | JXQ03p | RTL8189FTV |  16MB | [Link][xiaomi_mjsxj03hl] |
+| Camera Make and Model | SoC   | Sensor | Wi-Fi      | Flash | Link                     |
+|-----------------------|-------|--------|------------|-------|--------------------------|
+| Cinnado D1            | T23L  | SC2336 | ATBM6012B  |   8MB | [Link][cinnado_d1]       |
+| ESCAM G16             | T21N  | JXH62  | TM7601U    |   8MB | [Link][escam_g16]        |
+| Galayou G7            | T31LC | SC2336 | ATBM6012B  |   8MB | [Link][galayou_g7]       |
+| PrimeCables 08361 PTZ | T21Z  | SC2300 | RTL8188FTV |   8MB | [Link][cabpc08361]       |
+| Wyze Cam Pan V1       | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
+| Wyze Cam Pan V2       | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
+| Xiaomi MJSXJ03HL      | T31L  | JXQ03p | RTL8189FTV |  16MB | [Link][xiaomi_mjsxj03hl] |
 
 __Want to see more cameras on this list? Send us your hardware samples.__
 
@@ -113,7 +113,7 @@ wlanssid=thingino
 wlanpass=thingino
 ```
 
-### Primecable Cab-PC-08360
+### PrimeCables 08360
 ```
 gpio_default=1i 39I 47o 48I 49O 50I 52I 63o 73O 79o 80o
 gpio_button=1
