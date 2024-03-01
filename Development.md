@@ -71,7 +71,7 @@ Thingino adds a few shortcut directives of its own:
 
 Are you looking to start development with Thingino but worried about cluttering your system with additional software? An efficient solution is to utilize an LXC container. This approach gives you a fully operational Debian system contained within a virtual environment, already set up for your development needs. LXC serves as a lightweight alternative to Docker and is quite straightforward to use, especially if you're accustomed to Debian-based systems.
 
-### Getting Started with LXC:
+### Getting Started with LXC
 
 **1. Install LXC:**  
 If you're on a Debian-based system (like Ubuntu), installing LXC is straightforward. Open your terminal and execute the following command:
