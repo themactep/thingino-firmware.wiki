@@ -96,7 +96,7 @@ This script will automatically generate an LXC container named 'thingino-develop
 
 The script will automatically attach to the container after installation drop you to the command prompt.  You are now ready to start developing!
 
-### Accessing Your Development Environment:
+### Accessing Your Development Environment
 
 Whenever you're ready to start working, accessing your dedicated Thingino environment is simple:
 
@@ -117,16 +117,16 @@ This command performs the following actions:
 
 By running this command, you'll be placed directly into your Thingino development workspace inside the container, where you can code, build, and test within an isolated and dedicated environment.
 
-**Exiting the Container:**
+**Exiting the Container**
 
 To finish your session and return to your host system's command line, type `exit` and press Enter. This command logs you out from the 'thingino-dev' user. If you're still inside the container, typing `exit` again will disconnect you from it.
 
 Remember, your LXC container retains its state between sessions, allowing you to pick up right where you left off by reattaching using the same command.
 
-### Benefits of Using LXC for Development:
+### Benefits of Using Containers for Development
 
 - **Isolation:** Keeps your primary operating system clean and unaffected.
-- **Reproducibility:** Simplifies the process of replicating or deleting the development environment.
+- **Reproducible:** Simplifies the process of replicating or deleting the development environment.
 - **Efficiency:** Containers typically use resources more sparingly than full virtual machines.
 
 Now, you're all set to enjoy hassle-free development with Thingino in a clean, organized LXC environment!
