@@ -89,7 +89,7 @@ Download and execute the setup script by entering these commands in your termina
 
 ```bash
 wget https://gist.githubusercontent.com/gtxaspec/3b24eb69c2bef60ae7a00edc87ebafad/raw/a6cdb266cdd5472135e1f280375ba37431b775c6/lxc-thingino-setup.sh -O setup_thingino_lxc.sh
-bash setup_thingino_lxc.sh
+sudo bash setup_thingino_lxc.sh
 ```
 
 This script will automatically generate an LXC container named 'thingino-development' and install all the necessary tools and software required for Thingino development.
