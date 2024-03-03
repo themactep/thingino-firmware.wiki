@@ -15,7 +15,7 @@
 | Camera Make and Model | SoC   | Sensor | Wi-Fi      | Flash | Link                     |
 |-----------------------|-------|--------|------------|-------|--------------------------|
 | Cinnado D1            | T23L  | SC2336 | ATBM6012B  |   8MB | [Link][cinnado_d1]       |
-| ESCAM G16             | T21N  | JXH62  | TM7601U    |   8MB | [Link][escam_g16]        |
+| ESCAM G16             | T21N  | JXH62  | MT7601U    |   8MB | [Link][escam_g16]        |
 | Galayou G7            | T31LC | SC2336 | ATBM6012B  |   8MB | [Link][galayou_g7]       |
 | PrimeCables 08361 PTZ | T21Z  | SC2300 | RTL8188FTV |   8MB | [Link][cabpc08361]       |
 | Wyze Cam Pan V1       | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
