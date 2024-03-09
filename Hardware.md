@@ -12,15 +12,17 @@
 
 ## Work-in-Progress Cameras
 
-| Camera Make and Model | SoC   | Sensor | Wi-Fi      | Flash | Link                     |
-|-----------------------|-------|--------|------------|-------|--------------------------|
-| Cinnado D1            | T23L  | SC2336 | ATBM6012B  |   8MB | [Link][cinnado_d1]       |
-| ESCAM G16             | T21N  | JXH62  | MT7601U    |   8MB | [Link][escam_g16]        |
-| Galayou G7            | T31LC | SC2336 | ATBM6012B  |   8MB | [Link][galayou_g7]       |
-| PrimeCables 08361 PTZ | T21Z  | SC2300 | RTL8188FTV |   8MB | [Link][cabpc08361]       |
-| Wyze Cam Pan V1       | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
-| Wyze Cam Pan V2       | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
-| Xiaomi MJSXJ03HL      | T31L  | JXQ03p | RTL8189FTV |  16MB | [Link][xiaomi_mjsxj03hl] |
+| Camera Make and Model | SoC   | Sensor  | Wi-Fi      | Flash | Link                     |
+|-----------------------|-------|---------|------------|-------|--------------------------|
+| Cinnado D1            | T23L  | SC2336  | ATBM6012B  |   8MB | [Link][cinnado_d1]       |
+| ESCAM G16             | T21N  | JXH62   | MT7601U    |   8MB | [Link][escam_g16]        |
+| Galayou G2            | T31LC | SC2336  | ATBM6012B  |   8MB | [Link][galayou_g2]       |
+| Galayou G7            | T31LC | SC2336  | ATBM6012B  |   8MB | [Link][galayou_g7]       |
+| PrimeCables 08361 PTZ | T21Z  | SC2300  | RTL8188FTV |   8MB | [Link][cabpc08361]       |
+| Wansview K5           | T21N  | OV2735b | MT7601STA  |   8MB | [Link][wansview_k5]      |
+| Wyze Cam Pan V1       | T20X  | JXF23   | RTL8189FTV |  16MB | deprecated               |
+| Wyze Cam Pan V2       | T20X  | JXF23   | RTL8189FTV |  16MB | deprecated               |
+| Xiaomi MJSXJ03HL      | T31L  | JXQ03p  | RTL8189FTV |  16MB | [Link][xiaomi_mjsxj03hl] |
 
 __Want to see more cameras on this list? Send us your hardware samples.__
 
@@ -174,7 +176,9 @@ wlanpass=thingino
 [cabpc08361]: https://www.primecables.ca/p-397950-cab-pc-08361-smart-security-camera-ptz-360-2-way-audio-night-vision-motion-detection-cloud-storage-sd-card
 [cinnado_d1]: https://www.cinnado.com/D1
 [escam_g16]: http://www.escam.cn/product/84-en.html
+[galayou_g2]: https://www.galayou-store.com/G2
 [galayou_g7]: https://www.galayou-store.com/G7
 [litokam_c1]: https://litokam.com/products/litokam-c1
+[wansview_k5]: https://www.wansview.com/K5_4pack
 [wyze_c3]: https://www.wyze.com/products/wyze-cam
 [xiaomi_mjsxj03hl]: https://www.mi.com/global/product/mi-camera-2k-magnetic-mount
