@@ -79,6 +79,23 @@ Find your camera model in the list below, copy its configuration and save it as 
 Replace the `wlanssid` and `wlanpass` values with your wireless network credentials.
 Copy the file to an SD card, insert the card into your camera and reboot.
 
+### ATOM Cam 2
+```
+gpio_default=38O 39O 47o 48o 49o 50i 51i 52o 53o 59i 62i 63o 25ID 26IDU
+gpio_default_net=48o
+gpio_button=51
+gpio_mmc_power=48o
+gpio_mmc_cd=59
+gpio_wlan=57O
+gpio_ircut=53 52
+gpio_ir850=26
+wlandev=8189fs
+wlanssid=thingino
+wlanpass=thingino
+disable_eth=true
+enable_updates=true
+```
+
 ### Cinnado D1 T31N
 ```
 gpio_default=7O 8O 9o 11o 14i 16I 17I 18O 47O 49o 50I 58o 46o
@@ -184,6 +201,24 @@ ispmem=11M@0x7400000
 wlandev=8189fs
 wlanssid=thingino
 wlanpass=thingino
+```
+
+### Wyze Cam V3
+```
+gpio_default=38O 39O 47o 48o 49o 50i 51i 52o 53o 59i 62i 63o 25ID 26IDU
+gpio_default_net=48o
+gpio_button=51
+gpio_mmc_power=48o
+gpio_mmc_cd=59
+gpio_wlan=57O
+gpio_ircut=53 52
+gpio_ir850=47
+gpio_ir940=49
+wlandev=8189fs
+wlanssid=thingino
+wlanpass=thingino
+disable_eth=true
+enable_updates=true
 ```
 
 ### Xiaomi MJSXJ03HL T31N
