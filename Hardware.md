@@ -8,6 +8,7 @@
 | PrimeCables 08361        | T21Z  | SC2300  | RTL8188FTV |   8MB | t21z_sc2300_rtl8188ftv_defconfig
 | Wyze Cam Pan 1           | T20X  | JXF22   | RTL8189ETV |  16MB | t20x_jxf22_rtl8189ftv_defconfig
 | Wyze Cam 2               | T20X  | JXF23   | RTL8189FTV |  16MB | t20x_jxf23_rtl8189ftv_defconfig
+| Wyze Cam Pan 2           | T31X  | GC2053  | ATBM6032   |  16MB | t31x_gc2053_atbm6032_defconfig
 | Wyze Cam 3               | T31AL | GC2053  | ATBM6031   |  16MB | t31al_gc2053_atbm6031_defconfig
 | Wyze Cam 3               | T31X  | GC2053  | ATBM6031   |  16MB | t31x_gc2053_atbm6031_defconfig
 | Wyze Cam 3               | T31X  | GC2053  | RTL8189FTV |  16MB | t31x_gc2053_rtl8189ftv_defconfig
@@ -24,7 +25,6 @@
 | PrimeCables 08361 PTZ    | T21Z  | SC2300  | RTL8188FTV |   8MB | t21z_sc2300_rtl8188ftv_defconfig
 | Wansview K5              | T21N  | OV2735b | MT7601STA  |   8MB | t21n_ov2735b_mt7601u_defconfig
 | Wansview W6              | T21N  | OV2735b | ETL8188FTV |   8MB | t21n_ov2735b_8188fu_defconfig
-| Wyze Cam Pan 2           | T20X  | JXF23   | RTL8189FTV |  16MB | 
 | Xiaomi MJSXJ03HL         | T31L  | JXQ03p  | RTL8189FTV |  16MB | t31l_jxq03p_rtl8189ftv_defconfig
 
 __Want to see more cameras on this list? Send us your hardware samples.__
@@ -201,6 +201,25 @@ ispmem=11M@0x7400000
 wlandev=8189fs
 wlanssid=thingino
 wlanpass=thingino
+```
+
+### Wyze Cam Pan V2
+```
+gpio_default=48i 49o 50o 51o 52o 53o 57o 59o 60o 61o 62o 63o
+gpio_ir850=60
+gpio_ircut=49 50
+gpio_mmc_cd=48
+gpio_motor_h=52 53 57 51
+gpio_motor_v=59 61 62 63
+motor_maxstep_h=2540
+motor_maxstep_v=720
+wlandev=atbm6031
+wlanpass=thingino
+wlanssid=thingino
+day_night_min=5000
+day_night_max=15000
+disable_eth=true
+enable_updates=true
 ```
 
 ### Wyze Cam V3
