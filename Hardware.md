@@ -81,7 +81,7 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 
 ### ATOM Cam 2
 ```
-gpio_default=38O 39O 47o 48o 49o 50i 51i 52o 53o 59i 62i 63o 25ID 26IDU
+gpio_default=26o 38O 39O 48o 50i 51i 52o 53o 59i 62i 63o 25ID 26IDU
 gpio_default_net=48o
 gpio_button=51
 gpio_mmc_power=48o
@@ -89,7 +89,7 @@ gpio_mmc_cd=59
 gpio_wlan=57O
 gpio_ircut=53 52
 gpio_ir850=26
-wlandev=8189fs
+wlandev=atbm6031
 wlanssid=thingino
 wlanpass=thingino
 disable_eth=true
