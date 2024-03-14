@@ -15,15 +15,15 @@
 
 ## Work-in-Progress Cameras
 
-| Camera Make and Model | SoC   | Sensor  | Wi-Fi      | Flash | Link                     |
-|-----------------------|-------|---------|------------|-------|--------------------------|
+| Camera Make and Model | SoC   | Sensor  | Wi-Fi      | Flash | Link                     | Config
+|-----------------------|-------|---------|------------|-------|--------------------------|----------------------------------
 | Cinnado D1            | T23L  | SC2336  | ATBM6012B  |   8MB | [Link][cinnado_d1]       | t31lc_sc2336_atbm6012b_defconfig
 | ESCAM G16             | T21N  | JXH62   | MT7601U    |   8MB | [Link][escam_g16]        |
 | Galayou G2            | T31LC | SC2336  | ATBM6012B  |   8MB | [Link][galayou_g2]       |
 | Galayou G7            | T31LC | SC2336  | ATBM6012B  |   8MB | [Link][galayou_g7]       |
 | PrimeCables 08361 PTZ | T21Z  | SC2300  | RTL8188FTV |   8MB | [Link][cabpc08361]       | t21z_sc2300_rtl8188ftv_defconfig
 | Wansview K5           | T21N  | OV2735b | MT7601STA  |   8MB | [Link][wansview_k5]      | t21n_ov2735b_mt7601u_defconfig
-| Wansview W6           | T21N  | OV2735b | ETL8188FTV |   8MB | [Link][wansview_w6]      | t21n_ov2735b_8188fu_defconfig
+| Wansview W6           | T21N  | OV2735b | ETL8188FTV |   8MB | deprecated               | t21n_ov2735b_8188fu_defconfig
 | Wyze Cam Pan 2        | T20X  | JXF23   | RTL8189FTV |  16MB | deprecated               | 
 | Xiaomi MJSXJ03HL      | T31L  | JXQ03p  | RTL8189FTV |  16MB | [Link][xiaomi_mjsxj03hl] | t31l_jxq03p_rtl8189ftv_defconfig
 
