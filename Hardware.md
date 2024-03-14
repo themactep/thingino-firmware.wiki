@@ -5,6 +5,7 @@
 | Cinnado D1            | T31L  | SC2336 | ATBM6031   |   8MB | [Link][cinnado_d1]       |
 | Litokam C1            | T31L  | SC2336 | ATBM6012B  |   8MB | [Link][litokam_c1]       |
 | PrimeCables 08361     | T21Z  | SC2300 | RTL8188FTV |   8MB | deprecated               |
+| Wyze Cam Pan V1       | T20X  | JXF22  | RTL8189ETV |  16MB | deprecated               |
 | Wyze Cam V2           | T20X  | JXF23  | RTL8189FTV |  16MB | deprecated               |
 | Wyze Cam V3           | T31AL | GC2053 | ATBM6031   |  16MB | [Link][wyze_c3]          |
 | Wyze Cam V3           | T31X  | GC2053 | RTL8189FTV |  16MB | [Link][wyze_c3]          |
@@ -20,7 +21,6 @@
 | Galayou G7            | T31LC | SC2336  | ATBM6012B  |   8MB | [Link][galayou_g7]       |
 | PrimeCables 08361 PTZ | T21Z  | SC2300  | RTL8188FTV |   8MB | [Link][cabpc08361]       |
 | Wansview K5           | T21N  | OV2735b | MT7601STA  |   8MB | [Link][wansview_k5]      |
-| Wyze Cam Pan V1       | T20X  | JXF22   | RTL8189ETV |  16MB | deprecated               |
 | Wyze Cam Pan V2       | T20X  | JXF23   | RTL8189FTV |  16MB | deprecated               |
 | Xiaomi MJSXJ03HL      | T31L  | JXQ03p  | RTL8189FTV |  16MB | [Link][xiaomi_mjsxj03hl] |
 
