@@ -157,7 +157,6 @@ wlanpass=thingino
 ```
 gpio_default=18O 39i 40o 47o 48i 49o 50i 52i 63O 64i 72o 73o 79o 80o
 gpio_mmc_cd=52
-gpio_button=64
 gpio_led_r=72
 gpio_led_b=73
 gpio_ircut=79 80
