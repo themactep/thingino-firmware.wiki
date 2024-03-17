@@ -81,7 +81,7 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 
 ### ATOM Cam 2
 ```
-gpio_default=26o 38O 39O 48o 50i 51i 52o 53o 59i 62i 63o 25ID 26IDU
+gpio_default=18O 26o 38O 39O 48o 50i 51i 52o 53o 59i 62i 63o 25ID 26IDU
 gpio_default_net=48o
 gpio_button=51
 gpio_mmc_power=48o
@@ -121,7 +121,7 @@ wlanpass=thingino
 
 ### Litokam C1
 ```
-gpio_default=6O 7O 8o 9O 10o 11o 14I 42o 43o 49i 50o
+gpio_default=6O 7O 8o 9O 10o 11o 14I 18O 42o 43o 49i 50o
 gpio_wlan=6O
 gpio_mmc_cd=49
 gpio_ir850=50
@@ -139,7 +139,7 @@ wlanpass=thingino
 
 ### PrimeCables 08360
 ```
-gpio_default=1i 39I 47o 48I 49O 50I 52I 63o 73O 79o 80o
+gpio_default=1i 18O 39I 47o 48I 49O 50I 52I 63o 73O 79o 80o
 gpio_button=1
 gpio_mmc_cd=52
 gpio_ir850=73o
@@ -172,7 +172,7 @@ enable_updates=true
 
 ### Wyze Cam Pan V1
 ```
-gpio_default=25o 26o 38o 39O 43I 46I 47o 48o 49o 51o 52o 53o 54o 62O 64i 75o 76o 79o 80o
+gpio_default=18O 25o 26o 38o 39O 43I 46I 47o 48o 49o 51o 52o 53o 54o 62O 64i 75o 76o 79o 80o
 gpio_default_net=48o
 gpio_ircut=25 26
 gpio_ir940=49
@@ -201,7 +201,7 @@ ispmem=11M@0x7400000
 
 ### Wyze Cam V2
 ```
-gpio_default=38o 39O 43I 46I 47o 48o 49o 51o 52o 53o 54o 57i 58i 59i 63o 64i
+gpio_default=18O 38o 39O 43I 46I 47o 48o 49o 51o 52o 53o 54o 57i 58i 59i 63o 64i
 gpio_default_net=48o
 gpio_ircut=25 26
 gpio_ir850=49
@@ -222,7 +222,7 @@ wlanpass=thingino
 
 ### Wyze Cam Pan V2
 ```
-gpio_default=48i 49o 50o 51o 52o 53o 57o 59o 60o 61o 62o 63o
+gpio_default=18O 48i 49o 50o 51o 52o 53o 57o 59o 60o 61o 62o 63o
 gpio_ir850=60
 gpio_ircut=49 50
 gpio_mmc_cd=48
@@ -241,7 +241,7 @@ enable_updates=true
 
 ### Wyze Cam V3
 ```
-gpio_default=38O 39O 47o 48o 49o 50i 51i 52o 53o 59i 62i 63o 25ID 26IDU
+gpio_default=18O 38O 39O 47o 48o 49o 50i 51i 52o 53o 59i 62i 63o 25ID 26IDU
 gpio_default_net=48o
 gpio_button=51
 gpio_mmc_power=48o
@@ -259,7 +259,7 @@ enable_updates=true
 
 ### Xiaomi MJSXJ03HL T31N
 ```
-gpio_default=10O 38o 39o 47I 49o 50o 51I 54O 60o 62O 63o 64i
+gpio_default=10O 18O 38o 39o 47I 49o 50o 51I 54O 60o 62O 63o 64i
 gpio_mmc_cd=47
 gpio_wlan=62O
 gpio_button=51
