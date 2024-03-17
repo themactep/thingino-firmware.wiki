@@ -153,6 +153,23 @@ wlanssid=thingino
 wlanpass=thingino
 ```
 
+### Wansview K5
+```
+gpio_default=18O 39i 40o 47o 48i 49o 50i 52i 63O 64i 72o 73o 79o 80o
+gpio_mmc_cd=52
+gpio_button=64
+gpio_led_r=72
+gpio_led_b=73
+gpio_ircut=79 80
+wlandev=mt7601sta
+wlanpass=thingino
+wlanssid=thingino
+day_night_min=5000
+day_night_max=15000
+disable_eth=true
+enable_updates=true
+```
+
 ### Wyze Cam Pan V1
 ```
 gpio_default=25o 26o 38o 39O 43I 46I 47o 48o 49o 51o 52o 53o 54o 62O 64i 75o 76o 79o 80o
