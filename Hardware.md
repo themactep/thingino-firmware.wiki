@@ -42,10 +42,13 @@ Getting the camera up and running requires some initial setup of bootloader envi
   - `o` - output, Low
   - `I` or `I` - Input
 - `gpio_button` - GPIO pin for reset button
-- `gpio_wlan` - GPIO pin for wireless card supply
-- `gpio_mmc_cd` - GPIO pin for MMC card detection
 - `gpio_led_r` - GPIO pin for red LED
 - `gpio_led_b` - GPIO pin for blue LED
+- `gpio_led_y` - GPIO pin for yellow LED
+- `gpio_mmc_cd` - GPIO pin for MMC card detection
+- `gpio_usb_en` - GPIO pin to control power to USB 
+- `gpio_speaker` - GPIO pin to contol power to speaker
+- `gpio_mmc_power` - GPIO pin to control power to MMC
 
 *Night Mode
 
@@ -65,6 +68,7 @@ Getting the camera up and running requires some initial setup of bootloader envi
 
 *Wireless networking
 
+- `gpio_wlan` - GPIO pin to control power to wireless card
 - `wlandev` - Wireless card driver
 - `wlanssid` - Wireless network name
 - `wlanpass` - wireless network password
