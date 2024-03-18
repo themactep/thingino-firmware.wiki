@@ -43,12 +43,13 @@ Getting the camera up and running requires some initial setup of bootloader envi
   - `I` or `I` - Input
 - `gpio_button` - GPIO pin for reset button
 - `gpio_led_r` - GPIO pin for red LED
+- `gpio_led_g` - GPIO pin for green LED
 - `gpio_led_b` - GPIO pin for blue LED
 - `gpio_led_y` - GPIO pin for yellow LED
 - `gpio_mmc_cd` - GPIO pin for MMC card detection
+- `gpio_mmc_power` - GPIO pin to control power to MMC
 - `gpio_usb_en` - GPIO pin to control power to USB 
 - `gpio_speaker` - GPIO pin to contol power to speaker
-- `gpio_mmc_power` - GPIO pin to control power to MMC
 
 *Night Mode
 
@@ -76,12 +77,15 @@ Getting the camera up and running requires some initial setup of bootloader envi
 *Ethernet networking
 
 - `ethaddr` - MAC address for Ethernet interface
+- `disable_eth` - Disable Ethernet networking for faster boot on Wi-Fi only cameras
 
 *Miscellaneous
 
+- `disable_watchdog` - Disable system watchdog
 - `enable_updates` - Enable virtual partitions used for firmware upgrades
-- `disable_eth` - Disable Ethernet networking for faster boot on Wi-Fi only cameras
 - `hostname` - Host name to use when connecting to a network
+- `timezone` - Timezone, set from Web UI so you don't need to edit it directly
+- `sshkey_ed25519` - backup of ssh key
 
 ## Camera configuration
 
