@@ -20,7 +20,7 @@ For U-Boot support for devices ranging from T10 to T31 using the Xburst1 archite
 
 ### Kernel Modules
 
-For kernel modules, please refer to the [OpenIngenic GitHub repository](https://github.com/themactep/openingenic).
+For kernel modules, including sensors, please refer to the [ingenic-sdk GitHub repository](https://github.com/themactep/ingenic-sdk).
 
 ---
 
