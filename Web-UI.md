@@ -6,7 +6,7 @@ Custom builds do not follow the usual OpenIPC partitioning patterns. Each new bu
 
 ### Majestic
 
-Majestic is proprietary software with a closed code base. We try to minimize the use of Majestic in our custom builds. If some functionality can be achieved without Majestic, then the functionality provided by Majestic will not be used.
+Majestic is proprietary software with a closed code base. Support has been deprecated and it is no longer included.
 
 ### Web Console
 
