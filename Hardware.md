@@ -96,7 +96,7 @@ disable_eth=true
 enable_updates=true
 ```
 
-### Cinnado D1 T31N
+### Cinnado D1 T31L
 ```
 gpio_default=7O 8O 9o 11o 14i 16I 17I 18O 47O 49o 50I 58o 46o
 gpio_button=14
