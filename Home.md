@@ -6,7 +6,8 @@ Thingino does not try to build a universal firmware that would be used on multip
 
 Thingino is young but develops fast. You should expect frequent updates, exciting new features, and occasional breaking changes.
 
-Thingino uses a pinned version of Majestic lite from OpenIPC as a go-to streamer while working on its own fully open modular solution - [Raptor][2].
+Thingino uses a custom version of [prudynt][2] as a go-to streamer while working on its own fully open modular solution - [Raptor][3].
 
 [1]: https://openipc.org/
-[2]: https://github.com/gtxaspec/raptor
+[2]: https://github.com/gtxaspec/prudynt-t
+[3]: https://github.com/gtxaspec/raptor
