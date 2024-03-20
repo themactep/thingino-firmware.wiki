@@ -47,5 +47,6 @@ and import the environment settings from the file on the card
 ```
 fatload mmc 0 ${baseaddr} uEnv.txt;
 env import -t ${baseaddr} ${filesize};
-saveenv
+saveenv;
+reset
 ```
