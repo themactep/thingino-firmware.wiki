@@ -18,10 +18,10 @@ Interrupt the boot process with `Ctrl-C` and get into the boot shell.
 Once in the shell, set the GPIO pin to power up MMC bus, and reinsert the card. 
 Make sure it is recognized correctly and you can access the files
 ```
-gpio clear 48
-mmc rescan
-mmcinfo
-fatls mmc 0
+gpio clear 48;
+mmc rescan;
+mmcinfo;
+fatls mmc 0;
 ```
 then install the firmware as follows
 ```
@@ -38,14 +38,14 @@ You will still need to set the correct environment for your hardware.
 Interrupt the boto process once again, set the GPIO pin for MMC,
 check the card is recognized
 ```
-gpio clear 48
-mmc rescan
-mmcinfo
-fatls mmc 0
+gpio clear 48;
+mmc rescan;
+mmcinfo;
+fatls mmc 0;
 ```
 and import the environment settings from the file on the card
 ```
-fatload mmc 0 ${baseaddr} uEnv.txt
-env import -t ${baseaddr} ${filesize}
+fatload mmc 0 ${baseaddr} uEnv.txt;
+env import -t ${baseaddr} ${filesize};
 saveenv
 ```
