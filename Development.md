@@ -94,7 +94,7 @@ sudo bash setup_thingino_lxc.sh
 
 This script will automatically generate an LXC container named 'thingino-development' and install all the necessary tools and software required for Thingino development, including various thingino related repositories.
 
-The script will automatically attach to the container after installation drop you to the command prompt.  You are now ready to start developing!
+The script will automatically attach to the container after installation, dropping you to the command prompt.  You are now ready to start developing!
 
 ### Accessing Your Development Environment
 
