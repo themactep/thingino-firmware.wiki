@@ -73,17 +73,8 @@ Are you looking to start development with Thingino but worried about cluttering 
 
 ### Getting Started with LXC
 
-**1. Install LXC:**  
-If you're on a Debian-based system (like Ubuntu), installing LXC is straightforward. Open your terminal and execute the following command:
-
-```bash
-apt install lxc
-```
-
-This command installs LXC, the platform we'll use to create and manage our isolated development environments.
-
-**2. Set Up Your Development Environment:**  
-Once LXC is installed, you can prepare your Thingino development environment. We've made this easy with a prepared setup script, which automates the creation and configuration of a new container specifically for Thingino development.
+**Set Up Your Development Environment:**  
+We've made installation easy with a prepared setup script, which automates the creation and configuration of a new container specifically for Thingino development. This script will prompt you to install LXC (if not installed), the platform we'll use to create and manage our isolated development environments.  Once LXC is installed, you can prepare your Thingino development environment. 
 
 Download and execute the setup script by entering these commands in your terminal (ensure you're in the directory where you wish to download the script):
 
