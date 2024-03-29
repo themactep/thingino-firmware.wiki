@@ -88,7 +88,7 @@ Once LXC is installed, you can prepare your Thingino development environment. We
 Download and execute the setup script by entering these commands in your terminal (ensure you're in the directory where you wish to download the script):
 
 ```bash
-wget https://gist.githubusercontent.com/gtxaspec/3b24eb69c2bef60ae7a00edc87ebafad/raw -O setup_thingino_lxc.sh
+wget https://raw.githubusercontent.com/gtxaspec/thingino-lxc/master/setup_thingino_lxc.sh -O setup_thingino_lxc.sh
 sudo bash setup_thingino_lxc.sh
 ```
 
