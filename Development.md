@@ -5,7 +5,7 @@ Thingino uses a slightly [modified version][3] of Buildroot, allowing to create 
 
 Thingino uses its own `Makefile` to do most of the pre-build configuration. It then passes the build command to Buildroot.
 
-Buildroot's native `make' directives are accessible from firmware using the `br-' prefix, e.g. `make br-help' will show help output from the Buildroot Makefile, while `make help' will only show help from the Thingino Makefile.
+Buildroot's native `make` directives are accessible from firmware using the `br-` prefix, e.g. `make br-help` will show help output from the Buildroot Makefile, while `make help' will only show help from the Thingino Makefile.
 
 ### Bulding a Package 
 
@@ -62,6 +62,57 @@ Thingino adds a few shortcut directives of its own:
 [1]: https://buildroot.org/
 [2]: https://buildroot.org/docs.html
 [3]: https://github.com/buildroot/buildroot/compare/master...themactep:buildroot:master
+
+---
+
+## Toolchains
+
+### Available Toolchains for XBurst Development
+
+These toolchains are designed to support various Ingenic SoC targets and leverage different versions of GCC (GNU Compiler Collection) and libc implementations (GNU and musl).
+
+#### Toolchain Overview
+
+The following toolchains are available for development:
+
+- **GNU GCC Toolchains for XBurst1:**
+  - `toolchain_xburst1_gnu_gcc12`
+  - `toolchain_xburst1_gnu_gcc13`
+- **Musl GCC Toolchains for XBurst1:**
+  - `toolchain_xburst1_musl_gcc12`
+  - `toolchain_xburst1_musl_gcc13`
+- **Musl GCC Toolchains for XBurst2:**
+  - `toolchain_xburst2_musl_gcc12`
+  - `toolchain_xburst2_musl_gcc13`
+
+#### Target SoCs
+
+- **XBurst1 Targets:**
+  - T10/T20/T21/T23/T30/T31 SoCs
+- **XBurst2 Targets:**
+  - A1/T40/T41 SoCs
+
+#### GCC Versions
+
+The toolchains are based on two versions of the GCC compiler:
+
+- GCC 12
+- GCC 13
+
+These versions ensure compatibility with a wide range of software, offering developers the flexibility to choose a toolchain that best suits their project's requirements.
+
+#### Choosing a Toolchain
+
+When selecting a toolchain for your project, consider the following:
+
+- **Target Architecture:** Ensure the toolchain supports your SoC (XBurst1 vs. XBurst2).
+- **Libc Implementation:** Decide between GNU libc and musl libc based on your project's needs. Musl libc is designed for static linking and simplicity, while GNU libc offers extensive features and dynamic linking support.  
+- `Musl is the default recommended toolchain for Thingino development.`
+- **GCC Version:** Newer versions of GCC may offer better optimizations and more features. However, compatibility with your codebase should be verified.
+
+#### Getting Started
+
+Up to date Toolchains releases are always available on the [releases](https://github.com/themactep/thingino-firmware/releases/tag/toolchain) page.  Toolchains are updated weekly.
 
 ---
 
