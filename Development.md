@@ -119,6 +119,8 @@ Up to date Toolchains releases are always available on the [releases](https://gi
 
 ## Container Development
 
+Are you looking to start development with Thingino but worried about cluttering your system with additional software? An efficient solution is to utilize containers for development! This approach gives you a fully operational Debian system contained within a virtual environment, already set up for your development needs.
+
 ### Docker
 -----------------------------------------------------------
 
@@ -133,9 +135,8 @@ cd ~/docker-worker
 
 ### LXC
 -----------------------------------------------------------
-**Start Developing with Thingino Using LXC**
 
-Are you looking to start development with Thingino but worried about cluttering your system with additional software? An efficient solution is to utilize an LXC container. This approach gives you a fully operational Debian system contained within a virtual environment, already set up for your development needs. LXC serves as a lightweight alternative to Docker and is quite straightforward to use, especially if you're accustomed to Debian-based systems.
+LXC serves as a lightweight alternative to Docker and is quite straightforward to use, especially if you're accustomed to Debian-based systems.
 
 #### Getting Started with LXC
 
