@@ -2,6 +2,7 @@
 Thingino is an external tree of the [Buildroot][1] tool. So the best possible documentation is available [here][2].
 
 Thingino uses a slightly [modified version][3] of Buildroot, allowing to create better symlinks for truely relocatable toolchain.
+[1]: https://github.com/themactep/thingino-firmware
 
 Thingino uses its own `Makefile` to do most of the pre-build configuration. It then passes the build command to Buildroot.
 
@@ -152,7 +153,7 @@ This script will automatically generate an LXC container named 'thingino-develop
 
 The script will automatically attach to the container after installation, dropping you to the command prompt.  You are now ready to start developing!
 
-### Accessing Your Development Environment
+#### Accessing Your Development Environment
 
 Whenever you're ready to start working, accessing your dedicated Thingino environment is simple:
 
@@ -185,4 +186,4 @@ Remember, your LXC container retains its state between sessions, allowing you to
 - **Reproducible:** Simplifies the process of replicating or deleting the development environment.
 - **Efficiency:** Containers typically use resources more sparingly than full virtual machines.
 
-Now, you're all set to enjoy hassle-free development with Thingino in a clean, organized LXC environment!
+Now, you're all set to enjoy hassle-free development with Thingino in a clean, organized environment!
