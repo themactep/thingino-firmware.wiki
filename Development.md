@@ -165,19 +165,14 @@ Launch your terminal to begin.
 Enter the following command to access your development environment:
 
 ```bash
-sudo lxc-attach -n thingino-development -- su - thingino-dev
+attach-thingino
 ```
-
-This command performs the following actions:
-- `sudo`: Runs the following command with administrative privileges, necessary for LXC container management.
-- `lxc-attach -n thingino-development`: Connects you to the 'thingino-development' container.
-- `-- su - thingino-dev`: Switches to the 'thingino-dev' user account within the container, where your development setup resides.
 
 By running this command, you'll be placed directly into your Thingino development workspace inside the container, where you can code, build, and test within an isolated and dedicated environment.
 
 **Exiting the Container**
 
-To finish your session and return to your host system's command line, type `exit` and press Enter. This command logs you out from the 'thingino-dev' user. If you're still inside the container, typing `exit` again will disconnect you from it.
+To finish your session and return to your host system's command line, type `exit` and press Enter. This command logs you out from the 'dev' user. If you're still inside the container, typing `exit` again will disconnect you from it.
 
 Remember, your LXC container retains its state between sessions, allowing you to pick up right where you left off by reattaching using the same command.
 
