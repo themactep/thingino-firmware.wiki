@@ -118,6 +118,20 @@ Up to date Toolchains releases are always available on the [releases](https://gi
 
 ## Container Development
 
+### Docker
+-----------------------------------------------------------
+
+Docker image for developing [Thingino][1] firmware
+in a standardized and reproducible environment across different machines.
+
+```
+git clone https://github.com/themactep/docker-worker.git ~/docker-worker
+cd ~/docker-worker
+./run.sh thingino
+```
+
+### LXC
+-----------------------------------------------------------
 **Start Developing with Thingino Using LXC**
 
 Are you looking to start development with Thingino but worried about cluttering your system with additional software? An efficient solution is to utilize an LXC container. This approach gives you a fully operational Debian system contained within a virtual environment, already set up for your development needs. LXC serves as a lightweight alternative to Docker and is quite straightforward to use, especially if you're accustomed to Debian-based systems.
