@@ -180,6 +180,8 @@ To finish your session and return to your host system's command line, type `exit
 
 Remember, your LXC container retains its state between sessions, allowing you to pick up right where you left off by reattaching using the same command.
 
+---
+
 ### Benefits of Using Containers for Development
 
 - **Isolation:** Keeps your primary operating system clean and unaffected.
