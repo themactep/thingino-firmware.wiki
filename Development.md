@@ -1,8 +1,8 @@
 ## Buildroot
+
 Thingino is an external tree of the [Buildroot][1] tool. So the best possible documentation is available [here][2].
 
 Thingino uses a slightly [modified version][3] of Buildroot, allowing to create better symlinks for truely relocatable toolchain.
-[1]: https://github.com/themactep/thingino-firmware
 
 Thingino uses its own `Makefile` to do most of the pre-build configuration. It then passes the build command to Buildroot.
 
@@ -59,10 +59,6 @@ Thingino adds a few shortcut directives of its own:
                                          - Upload and install firmware update, leave bootloader and most settings
 - `upgrade_ota CAMERA_IP_ADDRESS=192.168.1.10`
                                          - Upload and install full firmware including bootloader
-
-[1]: https://buildroot.org/
-[2]: https://buildroot.org/docs.html
-[3]: https://github.com/buildroot/buildroot/compare/master...themactep:buildroot:master
 
 ---
 
@@ -124,7 +120,7 @@ Are you looking to start development with Thingino but worried about cluttering 
 ### Docker
 -----------------------------------------------------------
 
-Docker image for developing [Thingino][1] firmware
+Docker image for developing [Thingino firmware][4]
 in a standardized and reproducible environment across different machines.
 
 ```
@@ -185,3 +181,9 @@ Remember, your LXC container retains its state between sessions, allowing you to
 - **Efficiency:** Containers typically use resources more sparingly than full virtual machines.
 
 Now, you're all set to enjoy hassle-free development with Thingino in a clean, organized environment!
+
+
+[1]: https://buildroot.org/
+[2]: https://buildroot.org/docs.html
+[3]: https://github.com/buildroot/buildroot/compare/master...themactep:buildroot:master
+[4]: https://github.com/themactep/thingino-firmware
