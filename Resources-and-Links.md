@@ -14,17 +14,17 @@ Easily build Thingino firmware using a Docker container.
 Check out the Docker Worker repository for details on how to get started.
 - https://github.com/themactep/docker-worker
 
-### U-Boot for Xburst1 SoC models (T10-T31)
+### U-Boot for T10-T31 (Xburst1)
 
 For U-Boot support for devices ranging from T10 to T31 using the Xburst1 architecture, visit the U-Boot Ingenic repository.
 - https://github.com/gtxaspec/u-boot-ingenic
 
-### Kernels for Xburst1 SoC models (T10-T31)
+### Kernels for T10-T31 (Xburst1)
 
 For kernels applicable to T10 through T31 devices using the Xburst1 architecture, visit the Linux repository on the _ingenic-t31_ branch.
 - https://github.com/gtxaspec/openipc_linux/tree/ingenic-t31
 
-### Kernels for Xburst2 SoC models (T40-T41)
+### Kernels for T40-T41 (Xburst2)
 
 For kernels designed for T40 to T41 devices utilizing the Xburst2 architecture, check out the [Linux repository on the _ingenic-t31-4.4.94_ branch. 
 - https://github.com/gtxaspec/openipc_linux/tree/ingenic-t31-4.4.94
