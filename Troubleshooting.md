@@ -1,3 +1,8 @@
+### What is the default login and password? ###
+
+Login: root
+Password: root
+
 ### SD card not recognized at boot
 
 There are two factors that can affect SD card detection during the boot sequence.
