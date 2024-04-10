@@ -1,6 +1,6 @@
 ### What is the default login and password? ###
 
-Login: root
+Login: root                                                                                                                                      
 Password: root
 
 ### SD card not recognized at boot
