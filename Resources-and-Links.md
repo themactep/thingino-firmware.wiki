@@ -1,14 +1,14 @@
-### Thingino Website
+### Web
 
 Visit the official Thingino website for more information about Thingino.
 - https://thingino.com/
 
-### Thingino Firmware
+### Firmware
 
 Check out the Thingino Firmware sources and build firmware locally.
 - https://github.com/themactep/thingino-firmware
 
-### Thingino Firmware Development Environment
+### Development Environment
 
 Easily build Thingino firmware using a Docker container.
 Check out the Docker Worker repository for details on how to get started.
