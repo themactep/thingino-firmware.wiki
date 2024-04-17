@@ -6,7 +6,7 @@
 | Cinnado D1               | T31L  | SC2336  | ATBM6031   |   8MB | t31l_sc2336_atbm6031
 | Litokam C1               | T31L  | SC2336  | ATBM6012B  |   8MB | t31l_sc2336_atbm6012b
 | PrimeCables 08361        | T21Z  | SC2300  | RTL8188FTV |   8MB | t21z_sc2300_rtl8188ftv
-| TeaCup Dev Board         | T31ZX | IMX327  | USB Option |  16MB | thingino-teacup_t31zx_imx327_eth
+| TeaCup Dev Board         | T31ZX | IMX327  | USB Option |  16MB | t31zx_imx327_eth
 | Wansview K5              | T21N  | OV2735b | MT7601STA  |   8MB | t21n_ov2735b_mt7601u
 | Wansview W7              | T31L  | SC2336  | ATBM6012B  |   8MB | t31n_sc2336_atbm6012b
 | Wyze Cam Pan 1           | T20X  | JXF22   | RTL8189ETV |  16MB | t20x_jxf22_rtl8189ftv
