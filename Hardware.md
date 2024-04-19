@@ -15,6 +15,7 @@
 | Wyze Cam 3               | T31AL | GC2053  | ATBM6031   |  16MB | t31al_gc2053_atbm6031
 | Wyze Cam 3               | T31X  | GC2053  | ATBM6031   |  16MB | t31x_gc2053_atbm6031
 | Wyze Cam 3               | T31X  | GC2053  | RTL8189FTV |  16MB | t31x_gc2053_rtl8189ftv
+| Wyze Cam Pan 3[^1]       | T31X  | GC2053  | ATBM6032   |  16MB | t31x_gc2053_atbm6032
 | Xiaomi MJSXJ03HL         | T31N  | JXQ03p  | RTL8189FTV |  16MB | t31n_jxq03p_rtl8189ftv
 
 ## Work-in-Progress Cameras
@@ -30,6 +31,8 @@
 | Xiaomi MJSXJ03HL         | T31L  | JXQ03p  | RTL8189FTV |  16MB | t31l_jxq03p_rtl8189ftv
 
 __Want to see more cameras on this list? Send us your hardware samples.__
+
+[^1]: Camera has secureboot in place and requires a SoC swap!
 
 [atomcam2]: https://www.atomtech.co.jp/products/atomcam2
 [cabpc08361]: https://www.primecables.ca/p-397950-cab-pc-08361-smart-security-camera-ptz-360-2-way-audio-night-vision-motion-detection-cloud-storage-sd-card
