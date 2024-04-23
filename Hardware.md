@@ -9,6 +9,7 @@
 | TeaCup Dev Board         | T31ZX | IMX327  | USB Option |  16MB | t31zx_imx327_eth
 | Wansview K5              | T21N  | OV2735b | MT7601STA  |   8MB | t21n_ov2735b_mt7601u
 | Wansview W7              | T31L  | SC2336  | ATBM6012B  |   8MB | t31n_sc2336_atbm6012b
+| WUUK Y0510               | T31X  | SC4336p | SSV6158    |  16MB | t31x_sc4336p_ssv6158
 | Wyze Cam Pan 1           | T20X  | JXF22   | RTL8189ETV |  16MB | t20x_jxf22_rtl8189ftv
 | Wyze Cam 2               | T20X  | JXF23   | RTL8189FTV |  16MB | t20x_jxf23_rtl8189ftv
 | Wyze Cam Pan 2           | T31X  | GC2053  | ATBM6032   |  16MB | t31x_gc2053_atbm6032
@@ -28,7 +29,6 @@
 | Galayou G7               | T31LC | SC2336  | ATBM6012B  |   8MB | 
 | PrimeCables 08361 PTZ    | T21Z  | SC2300  | RTL8188FTV |   8MB | t21z_sc2300_rtl8188ftv
 | Wansview W6              | T21N  | OV2735b | ETL8188FTV |   8MB | t21n_ov2735b_8188fu
-| WUUK Y0510               | T31X  | SC4336p | SSV6158    |  16MB | t31x_sc4336p_ssv6158
 | Xiaomi MJSXJ03HL         | T31L  | JXQ03p  | RTL8189FTV |  16MB | t31l_jxq03p_rtl8189ftv
 
 __Want to see more cameras on this list? Send us your hardware samples.__
