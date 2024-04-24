@@ -2,8 +2,10 @@
 
 | Camera Make and Model    | SoC   | Sensor  | Wi-Fi      | Flash | Profile
 |--------------------------|-------|---------|------------|-------|------------------------------------
+| AOSU C5L                 | T31L  | SC3336  | RTL8188FTV |  16MB | t31l_sc3336_rtl8188ftv
 | ATOM Cam 2               | T31X  | GC2053  | ATBM6031   |  16MB | t31x_gc2053_atbm6031
 | Cinnado D1               | T31L  | SC2336  | ATBM6031   |   8MB | t31l_sc2336_atbm6031
+| Decko DC5L               | T31L  | SC3336  | RTL8188FTV |  16MB | t31l_sc3336_rtl8188ftv
 | Litokam C1               | T31L  | SC2336  | ATBM6012B  |   8MB | t31l_sc2336_atbm6012b
 | PrimeCables 08361        | T21Z  | SC2300  | RTL8188FTV |   8MB | t21z_sc2300_rtl8188ftv
 | TeaCup Dev Board         | T31ZX | IMX327  | USB Option |  16MB | t31zx_imx327_eth
