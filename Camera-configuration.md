@@ -58,5 +58,7 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 - `hostname` - Host name to use when connecting to a network
 - `timezone` - Timezone, set from Web UI so you don't need to edit it directly
 - `sshkey_ed25519` - backup of ssh key
+- `devip` - IP address of developer's workstation
+- `debug` - Debug mode
 
 [envdir]: https://github.com/themactep/thingino-firmware/tree/master/environment
