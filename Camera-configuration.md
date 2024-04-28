@@ -29,7 +29,7 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 - `gpio_ircut` - GPIO pins for IRCUT driver, can be one or two pins, depending on drive type
 - `gpio_ir850` - GPIO pin for 850nm IR LEDs 
 - `gpio_ir940` - GPIO pin for 940nm IR LEDs
-- `gpio_whled` - GPIO pin for white light LEDs
+- `gpio_white` - GPIO pin for white light LEDs
 
 #### Pan and tilt motors
 
@@ -37,6 +37,7 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 - `gpio_motor_v` - GPIO pins for vertical motion (tilt) motors
 - `motor_maxstep_h` - Maximum number of microsteps for pan motor
 - `motor_maxstep_v` - Maximum number of microsteps for tilt motor
+- `disable_homing` - Set to `true` to disable homing of motors on boot
 
 #### Wireless networking
 
