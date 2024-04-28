@@ -68,3 +68,11 @@ fw_setenv -s env.txt
 ---
 
 ### Failsafe Mode
+
+Failsafe mode provides a safety net for systems that may encounter issues during the normal boot process. Accessible exclusively via UART console, this mode allows users to intervene manually before the system completes its regular startup sequence. 
+
+To enter failsafe mode, users must connect to the device through a UART interface. During the initial stages of boot, a prompt appears on the console: 
+
+`Press the [f] key to enter failsafe mode`
+
+By pressing 'f' within this window, the boot process is halted, and the user is granted access to a minimal emergency shell. This shell can be used to perform troubleshooting tasks, modify system configurations, or recover from errors that prevent the system from booting correctly. If the failsafe mode is not invoked within the given timeframe, the system proceeds to boot normally. This feature is crucial for enabling system accessibility during scenarios where the system may not be operating properly during a normal boot.
