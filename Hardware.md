@@ -32,7 +32,6 @@
 | Galayou G7               | T31LC | SC2336  | ATBM6012B  |   8MB | 
 | PrimeCables 08361 PTZ    | T21Z  | SC2300  | RTL8188FTV |   8MB | t21z_sc2300_rtl8188ftv
 | Wansview W6              | T21N  | OV2735b | ETL8188FTV |   8MB | t21n_ov2735b_8188fu
-| Xiaomi Xiaofang iSC5     | T20L  | JXF23   | RTL8189FTV |  16MB | t20l_jxf23_rtl8189ftv
 | Xiaomi MJSXJ03HL         | T31L  | JXQ03p  | RTL8189FTV |  16MB | t31l_jxq03p_rtl8189ftv
 
 __Want to see more cameras on this list? Send us your hardware samples.__
