@@ -60,3 +60,4 @@ Alternatively, import the enviroment settings from within Lunux:
 sed 's/=/ /' /mnt/mmcblk0p1/uEnv.txt > env.txt;
 fw_setenv -s env.txt
 ```
+### Failsafe Mode
