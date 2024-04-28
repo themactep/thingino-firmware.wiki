@@ -30,6 +30,9 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 - `gpio_ir850` - GPIO pin for 850nm IR LEDs 
 - `gpio_ir940` - GPIO pin for 940nm IR LEDs
 - `gpio_white` - GPIO pin for white light LEDs
+- `pwm_ch_ir850` - PWM Channel of 850nm IR LED
+- `pwm_ch_ir940` - PWM Channel of 490nm IR LED
+- `pwm_ch_white` - PWM Channel of white light LED
 
 #### Pan and tilt motors
 
