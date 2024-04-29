@@ -1,9 +1,13 @@
 Getting the camera up and running requires initial setup of the bootloader environment. 
 Most camera firmware images already have environment settings in them, and you only need to provide your wireless network credentials to get the camera online. However, if you are building firmware for a new camera, or if you are using a module firmware, you will need to provide the environment file yourself.
 
+### Configuration with an SD card
+
 Find your camera model in [/environment/][envdir] directory, copy its configuration file and save it as `uEnv.txt`.
 Replace the `wlanssid` and `wlanpass` values with your wireless network credentials.
 Copy the file to an SD card, insert the card into your camera and reboot.
+
+### Configuration via wireless network
 
 If your camera doesn't have an SD card slot and Wi-Fi is the only way to access it, you can use the default credentials that come with our firmware. Create a wireless network with a name _thingino_ and password _thingino_. Make sure it has a DHCP server to assign IP addresses to cameras. Boot the camera with the new firmware. Check the list of DHCP clients on the server. Find the client with hostname _thingino-<soc>_ where _<soc>_ is the SoC model of the camera. Check the assigned IP address and use it to connect to the camera via ssh. Once in shell, set your real wireless network credentials using the following commands:
 
