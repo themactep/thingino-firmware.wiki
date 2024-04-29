@@ -24,7 +24,24 @@ When `make` is run, the final configuration for a given camera is assembled from
 
 To recreate the `.config` file from the original camera configuration file and its includes, run `make defconfig`.
 
+## local.fragment and local.mk
 
+We provide a file for local changes to a shared configuration. The `config/fragments/local.fragment' file can contain settings that should be included in a common config on the developer's machine, but don't go into the upstream repository. You can add additional packages there or override the default settings:
+
+```
+BR2_PACKAGE_NANO=y
+BR2_PACKAGE_SCREEN=y
+BR2_REPRODUCIBLE=n
+```
+
+The `local.mk` file placed in the root of the firmware directory is a standard Buildroot feature that allows you to override package sources, including those from the Buildroot itself. This is an invaluable feature for local development. Read more about this in chapter 8.13.6 of <https://buildroot.org/downloads/manual/manual.html>.
+
+```
+LINUX_OVERRIDE_SRCDIR=$(HOME)/dev/thingino/linux
+LINUX_HEADERS_OVERRIDE_SRCDIR=$(HOME)/dev/thingino/linux
+INGENIC_SDK_OVERRIDE_SRCDIR=$(HOME)/dev/thingino/ingenic-sdk
+PRUDYNT_T_OVERRIDE_SRCDIR=$(HOME)/dev/thingino/prudynt-t
+```
 
 [1]: https://buildroot.org/
 [2]: https://github.com/buildroot/buildroot/compare/master...themactep:buildroot:master
