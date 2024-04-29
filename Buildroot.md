@@ -18,5 +18,13 @@ But these hardware configs have a lot of common, repetitive information related 
 
 This allows us to minimize the configuration steps required to add new hardware. And, if necessary, we can easily propagate changes to all dependent hardware.
 
+## Config for compilation
+
+When `make` is run, the final configuration for a given camera is assembled from the pieces and saved as a `~/output/<camera_config_name>/.config` file. It then runs `make olddefconfig`, which parses the file, resolves any conflicts and redundancies, and creates a new fully populated `.config' file, saving the previous version as `.config.old`, which gets overwritten with any new changes, so we also save the initial version of the `.config' file as `.config_original` for easier debugging.
+
+To recreate the `.config' file from the original camera configuration file and its includes, run `make defconfig'.
+
+
+
 [1]: https://buildroot.org/
 [2]: https://github.com/buildroot/buildroot/compare/master...themactep:buildroot:master
