@@ -10,8 +10,8 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 
 - `gpio_default` - List of default GPIO states on boot. each position consists of the GPIO number followed by the desired state:
   - `O` - Output, High
-  - `o` - output, Low
-  - `I` or `I` - Input
+  - `o` - Output, Low
+  - `i` or `I` - Input
 - `gpio_button` - GPIO pin for reset button
 - `gpio_led_r` - GPIO pin for red LED
 - `gpio_led_g` - GPIO pin for green LED
