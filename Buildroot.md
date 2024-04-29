@@ -1,4 +1,4 @@
-We use the latest available version of [Buildroot][1] with [slight modifications][2] allowing us to create a truely relocatable building environment.
+We use the latest available version of [Buildroot][1] with [slight modifications][2] that allow us to create a truly portable building environment.
 
 ## Cameras, Modules and Fragments
 
