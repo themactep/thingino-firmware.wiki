@@ -1,4 +1,4 @@
-## Compiling
+## Compiling Manually
 
 ### Prerequisites
 
@@ -85,3 +85,8 @@ For example:
 ### Conclusion
 
 Congratulations! You have successfully compiled and prepared the Thingino firmware for installation. Follow the above steps to recompile or update the firmware as needed.
+
+---
+
+## Precompiled Images
+
