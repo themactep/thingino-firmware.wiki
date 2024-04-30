@@ -3,6 +3,7 @@
 ### Prerequisites
 
 - A modern Linux distribution (e.g., Ubuntu, Fedora).
+  - If you are using an older OS or prefer not to install additional packages on your existing system, consider using Docker or LXC containers for a clean and isolated environment. Detailed instructions for setting up and using containers for firmware compilation can be found on our [Container Development page](https://github.com/themactep/thingino-firmware/wiki/Development#container-development).
 
 ### Step 1: Clone the Repository
 
