@@ -5,7 +5,7 @@ Most camera firmware images already have environment settings in them, and you o
 
 If your camera does not already have wireless credentials, it will launch an access point with a built-in portal that allows you to connect directly to the camera and enter credentials to connect to your wireless network. The portal will only stay up for 5 minutes, then it will shut down for security reasons and you will need to reboot the camera to restart it.
 
-To access the portal, turn on the camera and scan available wireless networks for an SSID called THINGINO-XXXX, where XXXX is a unique part of the camera's MAC address. Connect to this network (it's open, so you don't need any credentials) and navigate to _http://thingino.local/_ in your web browser. On the page, enter your wireless network SSID and password to access the network and click the _Save Credentials_ button.
+To access the portal, turn on the camera and scan available wireless networks for an SSID called THINGINO-XXXX, where XXXX is a unique part of the camera's MAC address. Connect to this network (it's open, so you don't need any credentials) and navigate to _http://thingino.local/_ or _http://172.16.0.1/_ in your web browser. On the page, enter your wireless network SSID and password to access the network and click the _Save Credentials_ button.
 The camera will reboot and attempt to connect to your wireless network using the credentials provided.
 
 ### Configuration with an SD card
