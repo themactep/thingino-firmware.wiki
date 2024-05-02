@@ -6,7 +6,7 @@ Thingino uses a slightly [modified version][3] of Buildroot, allowing to create 
 
 Thingino uses its own `Makefile` to do most of the pre-build configuration. It then passes the build command to Buildroot.
 
-Buildroot's native `make` directives are accessible from firmware using the `br-` prefix, e.g. `make br-help` will show help output from the Buildroot Makefile, while `make help' will only show help from the Thingino Makefile.
+Buildroot's native `make` directives are accessible from firmware using the `br-` prefix, e.g. `make br-help` will show help output from the Buildroot Makefile, while `make help` will only show help from the Thingino Makefile.
 
 ### Bulding a Package 
 
