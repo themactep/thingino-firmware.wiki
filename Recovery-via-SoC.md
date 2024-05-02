@@ -31,7 +31,8 @@ by the embossed or drawn dot next to it.
 
 ---
 
-### Download Cloner Bundle: [ingenic cloner bundle](https://github.com/gtxaspec/ingenic-cloner-profiles/releases/download/latest/cloner_profiles.ingenic)
+### Download Cloner Bundle
+- [ingenic cloner bundle](https://github.com/gtxaspec/ingenic-cloner-profiles/releases/download/latest/cloner_profiles.ingenic)
 
 ---
 
