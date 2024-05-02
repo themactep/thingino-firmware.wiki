@@ -1,6 +1,6 @@
 ### Ingenic Cloner Utility
 
-The ingenic cloner application is a PC side utility that interfaces with the "USB-Boot" mode built into Ingenic SOCs.  By placing the SOC into "USB-Boot" mode, you are able to use the ingenic cloner application to directly flash the firmware chip without physically removing, or interfacing to the flash chip.
+The Ingenic Cloner application is a PC side utility that interfaces with the "USB-Boot" mode built into Ingenic SOCs.  By placing the SOC into "USB-Boot" mode, you are able to use the Ingenic Cloner application to directly flash the firmware chip without physically removing, or interfacing to the flash chip.
 
 ### Blank Flash or Missing Bootloader
 
@@ -12,7 +12,7 @@ The first thing to do is locate the flash memory chip on the camera circuit
 board. Typically this is a square chip with 8 pins labeled 25Q64 or 25Q128,
 rarely 25L64 or 25L128. If you have trouble locating the chip, try taking
 some pictures of your board from both sides.
-.
+
 __Do not try to short-circuit any random chip! It will most likely burn your camera circuit.__
 
 Once you are ready to begin, short-circuit pins 5 and 6 of the flash chip with a small metal object,
