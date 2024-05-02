@@ -17,7 +17,7 @@ make update_ota IP=192.168.1.10
 Although you can skip the `make pack` part, the firmware is automatically packed to meet the `update_ota` requirements.
 
 
-### From a running Linux
+### From the camera itself
 
 When the camera is installed at its final location, the firmware can be upgraded to a newer version from within the camera Linux. Login to the system via `ssh` and use the `sysupgrade` script to install a newer version of the firmware. Using `sysupgrade` requires a parameter to tell it which version to install:
 
