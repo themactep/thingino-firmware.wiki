@@ -2,6 +2,10 @@
 
 The ingenic cloner application is a PC side utility that interfaces with the "USB-Boot" mode built into Ingenic SOCs.  By placing the SOC into "USB-Boot" mode, you are able to use the ingenic cloner application to directly flash the firmware chip without physically removing, or interfacing to the flash chip.
 
+### Blank Flash or Missing Bootloader
+
+If you are flashing a blank flash memory chip, or the bootloader is not installed, the Ingenic SOC will default to "USB-Boot" mode.  Shorting pins on the flash chip is **not** required in this case.
+
 #### Shorting pins on flash chip
 
 The first thing to do is locate the flash memory chip on the camera circuit
@@ -32,6 +36,10 @@ by the embossed or drawn dot next to it.
 ---
 
 **Ingenic Cloner Application Guide**
+
+1. **Connecting Device**:  Short the pins as described above, and plug the device into your computer, while holding the pins shorted. 
+2. **Removing short**: Wait 5 seconds after plugging the device in, and release the short.
+2. **Device Recognition**: Check your "Device Manager", or `dmesg` for the Ingenic Cloner device.  Once the device is seen, you may proceed to launch the cloner application.
 
 1. **Accessing Cloner**: 
    - Navigate to the "cloner-2.5.xx-ubuntu_alpha" directory, with "xx" indicating your downloaded version of Cloner.
