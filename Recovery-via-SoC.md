@@ -36,7 +36,7 @@ by the embossed or drawn dot next to it.
 
 ---
 
-**Ingenic Cloner Application Guide**
+### Ingenic Cloner Application Guide
 
 1. **Connecting Device**:  Short the pins as described above, and plug the device into your computer, while holding the pins shorted. 
 2. **Removing short**: Wait 5 seconds after plugging the device in, and release the short.
