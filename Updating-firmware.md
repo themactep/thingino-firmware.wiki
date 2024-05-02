@@ -14,6 +14,14 @@ make pack
 make update_ota IP=192.168.1.10
 ```
 
+or
+
+```
+make
+make pack
+make upgrade_ota IP=192.168.1.10
+```
+
 Although you can skip the `make pack` part, the firmware is automatically packed to meet the `update_ota` requirements.
 
 
