@@ -19,9 +19,8 @@ Although you can skip the `make pack` part, the firmware is automatically packed
 
 ### OTA upgrade from a running Linux shell
 
-- `sysupgrade -p`
-                                         - Update system minus uboot/env from github
-- `sysupgrade -f`
-                                         - Upgrade everything killing all your customization
-- `sysupgrade /path/to/local/file.bin`
-                                         - Install whatever you wish
+When the camera is installed at its final location, the firmware can be upgraded to a newer version from within the camera Linux. Login to the system via `ssh` and use the `sysupgrade` script to install a newer version of the firmware. Using `sysupgrade` requires a parameter to tell it which version to install:
+
+- `supgrade -p` - Updates the kernel and rootfs from GitHub releases, leaving the existing bootloader and environment intact.
+- `sysupgrade -f` - Upgrades bootloader, kernel and rootfs from GitHub releases, wiping the environment and destroying all your customizations.
+- `sysupgrade /path/to/file.bin` - Installs firmware from a local file, usually provided on an SD card, NFS share, or uploaded to the `/tmp/` directory on the camera.
