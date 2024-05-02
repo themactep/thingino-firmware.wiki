@@ -2,7 +2,7 @@
 
 Thingino is an external tree of the [Buildroot][1] tool. So the best possible documentation is available [here][2].
 
-Thingino uses a slightly [modified version][3] of Buildroot, allowing to create better symlinks for truely relocatable toolchain.
+Thingino uses a slightly [modified version][3] of Buildroot, allowing to create better symlinks for truly relocatable toolchain.
 
 Thingino uses its own `Makefile` to do most of the pre-build configuration. It then passes the build command to Buildroot.
 
