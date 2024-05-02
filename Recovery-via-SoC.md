@@ -6,7 +6,7 @@ The ingenic cloner application is a PC side utility that interfaces with the "US
 
 If you are flashing a blank flash memory chip, or the bootloader is not installed, the Ingenic SOC will default to "USB-Boot" mode.  Shorting pins on the flash chip is **not** required in this case.
 
-#### Shorting pins on flash chip
+### Shorting pins on flash chip
 
 The first thing to do is locate the flash memory chip on the camera circuit
 board. Typically this is a square chip with 8 pins labeled 25Q64 or 25Q128,
@@ -31,7 +31,7 @@ by the embossed or drawn dot next to it.
 
 ---
 
-#### Download Cloner Bundles: [ingenic cloner bundle](https://github.com/gtxaspec/ingenic-cloner-profiles/releases/download/latest/cloner_profiles.ingenic)
+### Download Cloner Bundle: [ingenic cloner bundle](https://github.com/gtxaspec/ingenic-cloner-profiles/releases/download/latest/cloner_profiles.ingenic)
 
 ---
 
