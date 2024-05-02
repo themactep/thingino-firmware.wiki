@@ -21,6 +21,8 @@ a screwdriver or tweezers.
 Pins 5 and 6 of the SOIC8 chip are on the opposite corner of pin 1, indicated
 by the embossed or drawn dot next to it.
 
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/e8696ffe-a754-4a6e-8a85-28e9fea079b1)
+
 ![image](https://github.com/themactep/thingino-firmware/assets/12115272/99b712c9-a703-4ab9-a36f-155322faaebd)
 ![image](https://github.com/themactep/thingino-firmware/assets/12115272/7fe91e38-561f-484e-bca5-9d3b91932404)
 
