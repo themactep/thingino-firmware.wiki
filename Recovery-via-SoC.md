@@ -40,10 +40,6 @@ by the embossed or drawn dot next to it.
 
 ### Ingenic Cloner Application Guide
 
-1. **Connecting Device**:  Short the pins as described above, and plug the device into your computer, while holding the pins shorted. 
-2. **Removing short**: Wait 5 seconds after plugging the device in, and release the short.
-2. **Device Recognition**: Check your "Device Manager", or `dmesg` for the Ingenic Cloner device.  Once the device is seen, you may proceed to launch the cloner application.
-
 1. **Accessing Cloner**: 
    - Navigate to the "cloner-2.5.xx-ubuntu_alpha" directory, with "xx" indicating your downloaded version of Cloner.
 
@@ -77,7 +73,7 @@ by the embossed or drawn dot next to it.
    - Plug the USB cable into the device, leaving the other end unplugged.
    - Short pins 5-6 ON THE FLASH CHIP, not SoC or any other chip, use the photos as a reference, as described earlier in this document.
    - While maintaining the short, connect the USB cable to the computer. Wait 2 seconds, then release the short.
-   - It may take up to 30 seconds for Cloner to recognize the device. Progress bars on the main screen will indicate ongoing operations.
+   - It may take up to 30 seconds for Cloner to recognize the device. Check your "Device Manager", or `dmesg` for the Ingenic Cloner device.  
 
 10. **Completion**: 
    - Once all progress bars turn green, the operations are complete.
