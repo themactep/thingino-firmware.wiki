@@ -2,8 +2,6 @@
 
 The ingenic cloner application is a PC side utility that interfaces with the "USB-Boot" mode built into Ingenic SOCs.  By placing the SOC into "USB-Boot" mode, you are able to use the ingenic cloner application to directly flash the firmware chip without physically removing, or interfacing to the flash chip.
 
-This guide is a work in progress.  
-
 #### Shorting pins on flash chip
 
 The first thing to do is locate the flash memory chip on the camera circuit
@@ -13,16 +11,14 @@ some pictures of your board from both sides.
 .
 __Do not try to short-circuit any random chip! It will most likely burn your camera circuit.__
 
-Short-circuit pins 5 and 6 of the flash chip with a small metal object,
-a screwdriver or tweezers, right after the bootloader starts but before it
-calls up the Linux kernel.
+Once you are ready to begin, short-circuit pins 5 and 6 of the flash chip with a small metal object,
+a screwdriver or tweezers.
 
 Pins 5 and 6 of the SOIC8 chip are on the opposite corner of pin 1, indicated
 by the embossed or drawn dot next to it.
 
 ![image](https://github.com/themactep/thingino-firmware/assets/12115272/99b712c9-a703-4ab9-a36f-155322faaebd)
 ![image](https://github.com/themactep/thingino-firmware/assets/12115272/7fe91e38-561f-484e-bca5-9d3b91932404)
-
 
 ![image](https://github.com/OpenIPC/wiki/assets/12115272/632e5cb9-0b5d-406b-a268-7c4b65781828)
 ![image](https://github.com/OpenIPC/wiki/assets/12115272/5b9fed70-031e-42ea-89b6-292cc2f34458)
