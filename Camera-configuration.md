@@ -1,6 +1,13 @@
 Getting the camera up and running requires initial setup of the bootloader environment. 
 Most camera firmware images already have environment settings in them, and you only need to provide your wireless network credentials to get the camera online. However, if you are building firmware for a new camera, or if you are using a module firmware, you will need to provide the environment file yourself.
 
+### Configuring via the camera's access point
+
+If your camera does not already have wireless credentials, it will launch an access point with a built-in portal that allows you to connect directly to the camera and enter credentials to connect to your wireless network. The portal will only stay up for 5 minutes, then it will shut down for security reasons and you will need to reboot the camera to restart it.
+
+To access the portal, turn on the camera and scan available wireless networks for an SSID called THINGINO-XXXX, where XXXX is a unique part of the camera's MAC address. Connect to this network (it's open, so you don't need any credentials) and navigate to _http://thingino.local/_ in your web browser. On the page, enter your wireless network SSID and password to access the network and click the _Save Credentials_ button.
+The camera will reboot and attempt to connect to your wireless network using the credentials provided.
+
 ### Configuration with an SD card
 
 Find your camera model in [/environment/][envdir] directory, copy its configuration file and save it as `uEnv.txt`.
