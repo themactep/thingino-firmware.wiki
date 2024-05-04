@@ -5,6 +5,9 @@ Visit the official Thingino website for more information about Thingino.
 
 ---
 
+### Telegram
+- https://t.me/thingino
+
 ### Discord
 
 - https://discord.gg/gFc9jR2eXV
