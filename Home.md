@@ -1,6 +1,6 @@
 # Introduction
 
-Thingino is an open source firmware for IP cameras built on an Ingenic SoC. Originally derived from [OpenIPC][1] it has branched to an independent project with a different vision and a different approach.
+Thingino is an open source firmware for IP cameras built on an Ingenic SoC. This independent project has a vision and approach that embraces the open source ideals.  
 
 Thingino does not try to build a universal firmware that would be used on multiple models. Instead, we build a firmware which is nicely tailored to the targeted hardware, with minimum overhead.
 
