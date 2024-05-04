@@ -142,7 +142,7 @@ We've made installation easy with a prepared setup script, which automates the c
 Download and execute the setup script by entering these commands in your terminal (ensure you're in the directory where you wish to download the script):
 
 ```bash
-wget https://raw.githubusercontent.com/gtxaspec/thingino-lxc/master/setup_thingino_lxc.sh -O setup_thingino_lxc.sh
+git clone https://github.com/gtxaspec/thingino-lxc && cd thingino-lxc
 sudo bash setup_thingino_lxc.sh
 ```
 
