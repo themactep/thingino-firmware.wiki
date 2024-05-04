@@ -146,6 +146,8 @@ wget https://raw.githubusercontent.com/gtxaspec/thingino-lxc/master/setup_thingi
 sudo bash setup_thingino_lxc.sh
 ```
 
+Full source code to the installer is available here: [thingino-lxc](https://github.com/gtxaspec/thingino-lxc)
+
 This script will automatically generate an LXC container named 'thingino-development' and install all the necessary tools and software required for Thingino development, including various thingino related repositories.
 
 The script will automatically attach to the container after installation, dropping you to the command prompt.  You are now ready to start developing!
