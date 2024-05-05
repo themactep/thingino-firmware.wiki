@@ -57,13 +57,6 @@ For kernel modules, including sensors, please refer to the ingenic-sdk GitHub re
 
 ---
 
-### Web Interface
-
-For the web interface component, see the Thingino WebUI GitHub repository.
-- https://github.com/themactep/thingino-webui
-
----
-
 ### Ingenic Development Samples
 
 For those interested in development, samples compatible with musl are available at Ingenic musl development samples repository.
