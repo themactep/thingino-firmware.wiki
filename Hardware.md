@@ -25,6 +25,8 @@
 | Xiaomi MJSXJ03HL         | T31N  | JXQ03p  | RTL8189FTV |  16MB | thingino-xiaomi_mjsxj03hl_t31n
 | Xiaomi Xiaofang iSC5     | T20L  | JXF23   | RTL8189FTV |  16MB | thingino-xiaomi_xiaofang_t20l
 
+---
+
 ## Work-in-Progress Cameras
 
 | Camera Make and Model    | SoC   | Sensor  | Wi-Fi      | Flash | Profile
@@ -36,9 +38,17 @@
 | PrimeCables 08361 PTZ    | T21Z  | SC2300  | RTL8188FTV |   8MB | thingino-primecables_08361
 | Xiaomi MJSXJ03HL         | T31L  | JXQ03p  | RTL8189FTV |  16MB | t31l_jxq03p_rtl8189ftv
 
-__Want to see more cameras on this list? Send us your hardware samples.__
+__Want to see more cameras on this list? Send us your hardware samples!__
 
 [^1]: Camera has secureboot in place and requires a SoC swap!
+
+---
+
+## Unsupported Cameras
+| Camera Make and Model    | SoC   | Sensor  | Wi-Fi      | Flash | Remarks
+|--------------------------|-------|---------|------------|-------|---------|
+| Wyze Doorbell V2         | T31X  | N/A     | ATBM6031   |  16MB | Secure Boot
+| Wyze 4                   | T41NQ | N/A     | ATBM6441   |  16MB | Secure Boot
 
 [atomcam2]: https://www.atomtech.co.jp/products/atomcam2
 [cabpc08361]: https://www.primecables.ca/p-397950-cab-pc-08361-smart-security-camera-ptz-360-2-way-audio-night-vision-motion-detection-cloud-storage-sd-card
