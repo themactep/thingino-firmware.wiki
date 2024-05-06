@@ -14,7 +14,7 @@
 | WUUK Y0510               | T31X  | SC4336p | SSV6158    |  16MB | t31x_sc4336p_ssv6158
 | Wyze Cam Pan 1           | T20X  | JXF22   | RTL8189ETV |  16MB | t20x_jxf22_rtl8189ftv
 | Wyze Cam 2               | T20X  | JXF23   | RTL8189FTV |  16MB | t20x_jxf23_rtl8189ftv
-| Wyze Cam Pan 2           | T31X  | GC2053  | ATBM6032   |  16MB | t31x_gc2053_atbm6032
+| Wyze Cam Pan 2           | T31X  | GC2053  | ATBM6031   |  16MB | t31x_gc2053_atbm6031
 | Wyze Cam 3               | T31AL | GC2053  | ATBM6031   |  16MB | t31al_gc2053_atbm6031
 | Wyze Cam 3               | T31X  | GC2053  | ATBM6031   |  16MB | t31x_gc2053_atbm6031
 | Wyze Cam 3               | T31X  | GC2053  | RTL8189FTV |  16MB | t31x_gc2053_rtl8189ftv
