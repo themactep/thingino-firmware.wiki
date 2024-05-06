@@ -14,12 +14,12 @@
 | Wansview W6              | T21N  | OV2735b | RTL8188FTV |   8MB | thingino-wansview_w6
 | Wansview W7              | T31L  | SC2336  | ATBM6012B  |   8MB | thingino-wansview_w7
 | WUUK Y0510               | T31X  | SC4336p | SSV6158    |  16MB | thingino-wuuk_y0510
-| Wyze Cam Pan 1           | T20X  | JXF22   | RTL8189ETV |  16MB | thingino-wyze_cp1
-| Wyze Cam 2               | T20X  | JXF23   | RTL8189FTV |  16MB | thingino-wyze_c2
-| Wyze Cam Pan 2           | T31X  | GC2053  | ATBM6031   |  16MB | thingino-wyze_cp2
-| Wyze Cam 3               | T31AL | GC2053  | ATBM6031   |  16MB | thingino-wyze_c3_t31al_atbm
-| Wyze Cam 3               | T31X  | GC2053  | ATBM6031   |  16MB | thingino-wyze_c3_t31x_atbm
-| Wyze Cam 3               | T31X  | GC2053  | RTL8189FTV |  16MB | thingino-wyze_c3_t31x_rtl
+| Wyze Cam Pan v1           | T20X  | JXF22   | RTL8189ETV |  16MB | thingino-wyze_cp1
+| Wyze Cam v2               | T20X  | JXF23   | RTL8189FTV |  16MB | thingino-wyze_c2
+| Wyze Cam Pan v2           | T31X  | GC2053  | ATBM6031   |  16MB | thingino-wyze_cp2
+| Wyze Cam v3               | T31AL | GC2053  | ATBM6031   |  16MB | thingino-wyze_c3_t31al_atbm
+| Wyze Cam v3               | T31X  | GC2053  | ATBM6031   |  16MB | thingino-wyze_c3_t31x_atbm
+| Wyze Cam vv3               | T31X  | GC2053  | RTL8189FTV |  16MB | thingino-wyze_c3_t31x_rtl
 | Wyze Cam Pan 3[^1]       | T31X  | GC2053  | ATBM6031   |  16MB | thingino-wyze_cp3
 | Wyze Doorbell v3         | T31ZX | SC4236  | RTL8189ETV |  16MB | thingino-wyze_db3
 | Xiaomi MJSXJ03HL         | T31N  | JXQ03p  | RTL8189FTV |  16MB | thingino-xiaomi_mjsxj03hl_t31n
