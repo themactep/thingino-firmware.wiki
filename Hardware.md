@@ -18,7 +18,7 @@
 | Wyze Cam 3               | T31AL | GC2053  | ATBM6031   |  16MB | t31al_gc2053_atbm6031
 | Wyze Cam 3               | T31X  | GC2053  | ATBM6031   |  16MB | t31x_gc2053_atbm6031
 | Wyze Cam 3               | T31X  | GC2053  | RTL8189FTV |  16MB | t31x_gc2053_rtl8189ftv
-| Wyze Cam Pan 3[^1]       | T31X  | GC2053  | ATBM6032   |  16MB | t31x_gc2053_atbm6032
+| Wyze Cam Pan 3[^1]       | T31X  | GC2053  | ATBM6031   |  16MB | t31x_gc2053_atbm6031
 | Wyze Doorbell v3         | T31ZX | SC4236  | RTL8189ETV |  16MB | t31x_sc4236_rtl8189ftv
 | Xiaomi Xiaofang iSC5     | T20L  | JXF23   | RTL8189FTV |  16MB | t20l_jxf23_rtl8189ftv
 | Xiaomi MJSXJ03HL         | T31N  | JXQ03p  | RTL8189FTV |  16MB | t31n_jxq03p_rtl8189ftv
