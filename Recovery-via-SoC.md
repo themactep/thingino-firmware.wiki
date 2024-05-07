@@ -43,6 +43,9 @@ by the embossed or drawn dot next to it.
 1. **Accessing Cloner**: 
    - Navigate to the "cloner-2.5.xx-ubuntu_alpha" directory, with "xx" indicating your downloaded version of Cloner.
 
+2. **Preparing Backup Directory**
+   - create a folder named `0_Firmware_Root` inside the cloner directory.
+
 2. **Launching Cloner**: 
    - Open the `cloner` application. Ensure you are using version 2.5.43 or later for compatibility.
 
