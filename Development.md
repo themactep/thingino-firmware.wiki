@@ -53,10 +53,8 @@ Thingino adds a few shortcut directives of its own:
 - `rebuild-[pkgname]`                    - Combine `dirclean` and `rebuild`
 - `pack_full`                            - Download a corresponding bootloader and create a full firmware file
 - `pack_update`                          - Create a firmware update file without a bootloader
-- `update_ota CAMERA_IP_ADDRESS=192.168.1.10`
-                                         - Upload and install firmware update, leave bootloader and most settings
-- `upgrade_ota CAMERA_IP_ADDRESS=192.168.1.10`
-                                         - Upload and install full firmware including bootloader
+- `update_ota IP=192.168.1.10`           - Upload and install firmware update, leave bootloader and most settings
+- `upgrade_ota IP=192.168.1.10`          - Upload and install full firmware including bootloader
 
 ---
 
