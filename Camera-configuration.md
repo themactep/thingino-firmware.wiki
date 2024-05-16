@@ -56,6 +56,7 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 
 - `gpio_wlan` - GPIO pin to control power to wireless card
 - `wlandev` - Wireless card driver
+- `wlandevopts` - Arguments to pass to wireless driver
 - `wlanssid` - Wireless network name
 - `wlanpass` - wireless network password
 
