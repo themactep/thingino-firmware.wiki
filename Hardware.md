@@ -16,12 +16,12 @@
 | Wansview W6              | T21N  | OV2735b | RTL8188FTV |   8MB | thingino-wansview_w6
 | Wansview W7              | T31L  | SC2336  | ATBM6012B  |   8MB | thingino-wansview_w7
 | WUUK Y0510               | T31X  | SC4336p | SSV6158    |  16MB | thingino-wuuk_y0510
-| Wyze Cam Pan v1           | T20X  | JXF22   | RTL8189ETV |  16MB | thingino-wyze_cp1
-| Wyze Cam v2               | T20X  | JXF23   | RTL8189FTV |  16MB | thingino-wyze_c2
-| Wyze Cam Pan v2           | T31X  | GC2053  | ATBM6031   |  16MB | thingino-wyze_cp2
-| Wyze Cam v3               | T31AL | GC2053  | ATBM6031   |  16MB | thingino-wyze_c3_t31al_atbm
-| Wyze Cam v3               | T31X  | GC2053  | ATBM6031   |  16MB | thingino-wyze_c3_t31x_atbm
-| Wyze Cam v3               | T31X  | GC2053  | RTL8189FTV |  16MB | thingino-wyze_c3_t31x_rtl
+| Wyze Cam Pan v1          | T20X  | JXF22   | RTL8189ETV |  16MB | thingino-wyze_cp1
+| Wyze Cam v2              | T20X  | JXF23   | RTL8189FTV |  16MB | thingino-wyze_c2
+| Wyze Cam Pan v2          | T31X  | GC2053  | ATBM6031   |  16MB | thingino-wyze_cp2
+| Wyze Cam v3              | T31AL | GC2053  | ATBM6031   |  16MB | thingino-wyze_c3_t31al_atbm
+| Wyze Cam v3              | T31X  | GC2053  | ATBM6031   |  16MB | thingino-wyze_c3_t31x_atbm
+| Wyze Cam v3              | T31X  | GC2053  | RTL8189FTV |  16MB | thingino-wyze_c3_t31x_rtl
 | Wyze Cam Pan 3[^1]       | T31X  | GC2053  | ATBM6031   |  16MB | thingino-wyze_cp3
 | Wyze Doorbell v3         | T31ZX | SC4236  | RTL8189ETV |  16MB | thingino-wyze_db3
 | Xiaomi MJSXJ03HL         | T31N  | JXQ03p  | RTL8189FTV |  16MB | thingino-xiaomi_mjsxj03hl_t31n
@@ -37,6 +37,7 @@
 | ESCAM G16                | T21N  | JXH62   | MT7601U    |   8MB | thingino-escam_g16
 | Galayou G2               | T31LC | SC2336  | ATBM6012B  |   8MB | 
 | Galayou G7               | T31LC | SC2336  | ATBM6012B  |   8MB | 
+| Galayou Y4               | T31N  | ??      | ATBM6012B  |   8MB | 
 | PrimeCables 08361 PTZ    | T21Z  | SC2300  | RTL8188FTV |   8MB | thingino-primecables_08361
 | Xiaomi MJSXJ03HL         | T31L  | JXQ03p  | RTL8189FTV |  16MB | t31l_jxq03p_rtl8189ftv
 
@@ -47,6 +48,7 @@ __Want to see more cameras on this list? Send us your hardware samples!__
 ---
 
 ## Unsupported Cameras
+
 | Camera Make and Model    | SoC   | Sensor  | Wi-Fi      | Flash | Remarks
 |--------------------------|-------|---------|------------|-------|---------|
 | Wyze Doorbell V2         | T31X  | N/A     | ATBM6031   |  16MB | Secure Boot
