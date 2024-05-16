@@ -37,7 +37,7 @@
 | ESCAM G16                | T21N  | JXH62   | MT7601U    |   8MB | thingino-escam_g16
 | Galayou G2               | T31LC | SC2336  | ATBM6012B  |   8MB | 
 | Galayou G7               | T31LC | SC2336  | ATBM6012B  |   8MB | 
-| Galayou Y4               | T31N  | ??      | ATBM6012B  |   8MB | 
+| Galayou Y4               | T31N  | SC2336  | ATBM6012B  |   8MB | 
 | PrimeCables 08361 PTZ    | T21Z  | SC2300  | RTL8188FTV |   8MB | thingino-primecables_08361
 | Xiaomi MJSXJ03HL         | T31L  | JXQ03p  | RTL8189FTV |  16MB | t31l_jxq03p_rtl8189ftv
 
