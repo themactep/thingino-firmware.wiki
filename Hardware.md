@@ -3,12 +3,14 @@
 | Camera Make and Model    | SoC   | Sensor  | Wi-Fi      | Flash | Profile
 |--------------------------|-------|---------|------------|-------|------------------------------------
 | AOSU C5L                 | T31L  | SC3336  | RTL8188FTV |  16MB | thingino-aosu_c5l
+| AT Personal Cam 3        | T31X  | GC2053  | ATBM6031   |  16MB | thingino-personalcam
 | ATOM Cam 2               | T31X  | GC2053  | ATBM6031   |  16MB | thingino-atom_cam_2
 | Cinnado D1               | T31L  | SC2336  | ATBM6031   |   8MB | thingino-cinnado_d1_t31l
 | Dekco DC5L               | T31L  | SC3336  | RTL8188FTV |  16MB | thingino-dekco_dc5l
 | Litokam C1               | T31L  | SC2336  | ATBM6012B  |   8MB | thingino-litokam_c1
 | PrimeCables 08360        | T21Z  | SC2300  | RTL8188FTV |   8MB | thingino-primecables_08360
 | TeaCup Dev Board         | T31ZX | IMX327  | USB Option |  16MB | thingino-teacup
+| Vanhua H33C              | T31L  | GC2083  | Ethernet   |   8MB | thingino-vanhua_h33c
 | Vanhua Z55I              | T31X  | GC4653  | Ethernet   |  16MB | thingino-vanhua_z55i
 | Wansview K5              | T21N  | OV2735b | MT7601STA  |   8MB | thingino-wansview_k5
 | Wansview W6              | T21N  | OV2735b | RTL8188FTV |   8MB | thingino-wansview_w6
