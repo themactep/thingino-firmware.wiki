@@ -67,6 +67,7 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 
 #### Miscellaneous
 
+- `disable_streamer` - Disable video streamer
 - `disable_watchdog` - Disable system watchdog
 - `enable_updates` - Enable virtual partitions used for firmware upgrades
 - `hostname` - Host name to use when connecting to a network
