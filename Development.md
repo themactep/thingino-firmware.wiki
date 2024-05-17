@@ -170,6 +170,10 @@ To finish your session and return to your host system's command line, type `exit
 
 Remember, your LXC container retains its state between sessions, allowing you to pick up right where you left off by reattaching using the same command.
 
+Demonstration Video:
+
+https://github.com/themactep/thingino-firmware/assets/12115272/c0048a88-3a68-4cc0-acee-ead9048e91f5
+
 ---
 
 ### Benefits of Using Containers for Development
