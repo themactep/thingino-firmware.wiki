@@ -172,7 +172,7 @@ Remember, your LXC container retains its state between sessions, allowing you to
 
 Installation Demonstration Video:
 
-https://github.com/themactep/thingino-firmware/assets/12115272/1dfde208-6bd7-4cfd-9f94-b68640107bfe
+https://github.com/themactep/thingino-firmware/assets/12115272/f50f91c6-338b-4eaf-ac51-0a7e3248fb3b
 
 ---
 
