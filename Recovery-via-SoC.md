@@ -26,10 +26,17 @@ by the embossed or drawn dot next to it.
 
 ![image](https://github.com/themactep/thingino-firmware/assets/12115272/e8696ffe-a754-4a6e-8a85-28e9fea079b1)
 
-![image](https://github.com/OpenIPC/wiki/assets/12115272/632e5cb9-0b5d-406b-a268-7c4b65781828)
-![image](https://github.com/OpenIPC/wiki/assets/12115272/5b9fed70-031e-42ea-89b6-292cc2f34458)
-![image](https://github.com/OpenIPC/wiki/assets/12115272/27f0d101-059d-41a1-a444-43bd137cf1b9)
-![image](https://github.com/OpenIPC/wiki/assets/12115272/69c6f79d-1c88-45d9-b6a7-003345d72e56)
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/85955dd9-558c-4be9-81e7-6edae7cf4548)
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/ea6aa375-2449-4383-96dc-0fd401acbd9c)
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/a8357081-5808-4006-af2d-61dd9c5cfdff)
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/4a61ac5b-4096-4098-aa16-401dd9a211a5)
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/10ece6f1-5bec-479b-9570-814620756b10)
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/abf5981b-d43f-4ac7-b108-d1fddc6fa217)
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/4d365132-66f5-4d77-bb3b-c633d188695b)
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/e0228539-a843-4b6a-a928-4c7b16ce2e0f)
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/2acdcbfa-4224-41e3-afff-476784ca6cf6)
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/a8c4fb03-9f27-4cd3-b767-aed777b44029)
+
 
 ---
 
