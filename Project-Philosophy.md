@@ -13,13 +13,17 @@ Help newcomers.
 
 ## Development
 
-> Less is More!
+Less is more!
 
-Try to achieve the best result using the smallest amount of code and the simplest tools.
+Try to get the best result with the least amount of code and the simplest tools.
 
-Any camera-specific configuration and customization should be done off-camera, if possible.
+Any camera-specific configuration and customization should be done outside the camera, if possible.
 
-Bad code is better than no code. But good code is better than bad code.
+Bad code is better than no code at all. But good code is better than bad code.
 
-Scripts comments, documentation and samples go to off-camera resources: project website, project wiki, etc.
+Scripts, comments, documentation, and examples should go to off-camera resources: project website, project wiki, etc.
 Remember that we only have so much space in embedded.
+
+Good readable code with little or no comments is better than bad obfuscated code with comments.
+
+Debug messages must include details: what happened, where it happened, what data came in, what data came out, etc. _"Shit happened!!!!"_ is not a good debug message.
