@@ -26,4 +26,6 @@ Remember that we only have so much space in embedded.
 
 Good readable code with little or no comments is better than bad obfuscated code with comments.
 
-Debug messages must include details: what happened, where it happened, what data came in, what data came out, etc. _"Shit happened!!!!"_ is not a good debug message.
+Debug messages must contain details: what happened, where it happened, what data came in, what data came out, etc. 
+_"Shit happened!!!!"_ is not a good debug message.
+While _"Shit happened while running make_it_good(a) with a=123. Got 567 when 987 was expected."_ is.
