@@ -1,0 +1,60 @@
+### Using cloner tool
+
+If your camera has a USB port, there is a good chance that you can install the firmware using [Ingenic USB Cloner Tool](Recovery-via-SoC).
+
+### From an SD card
+
+1. Compile or download the firmware file for your camera,
+2. Get an SD card and format it to FAT.
+3. Place the firmware file on the SD card as autoupdate-full.bin.
+4. Reboot the camera with the SD card inserted.
+5. If your camera already had the thingino bootloader installed, it should flash the new firmware automatically.
+
+If the auto-update fails, you can reflash the firmware manually from the bootloader shell.
+
+### From the U-Boot Shell
+
+1. Follow steps 1-4 from the previous chapter.
+2. While booting, press `Ctrl-c` to get into the bootloader shell.
+
+Make sure the card is readable by the bootloader. 
+Run `mmc rescan` followed by `mmcinfo` to verify the size of the card. 
+
+```
+ingenic_T31L# mmc rescan
+ingenic_T31L# mmcinfo   
+Device: msc
+Manufacturer ID: 0
+OEM: 3000
+Name: APPSD 
+Tran Speed: 50000000
+Rd Block Len: 512
+SD version 2.0
+High Capacity: No
+Capacity: 60 MiB
+Bus Width: 4-bit
+```
+
+Run `fatls mmc 0` to check the contents of the card.
+
+```
+ingenic_T31L# fatls mmc 0
+  8388608   autoupdate-full.bin 
+
+1 file(s), 0 dir(s)
+```
+
+Execute the following commands line by line.
+
+Use `setenv flashsize 0x800000;` for an 8MB flash chip,
+`setenv flashsize 0x100000000;` for a 16MB flash chip.
+
+```
+setenv flashsize 0x800000;
+setenv baseaddr 0x82000000;
+mw.b ${baseaddr} 0xff ${flashsize};
+fatload mmc 0:1 ${baseaddr} autoupdate-full.bin;
+sf probe 0; sf erase 0x0 ${flashsize};
+sf write ${baseaddr} 0x0 ${filesize};
+reset
+```
