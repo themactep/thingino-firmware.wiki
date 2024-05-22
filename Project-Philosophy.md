@@ -13,6 +13,8 @@ Help newcomers.
 
 ## Development
 
+We are hobbyists and we do things the way we know how. If you know better, come and teach us.
+
 Less is more!
 
 Try to get the best result with the least amount of code and the simplest tools.
