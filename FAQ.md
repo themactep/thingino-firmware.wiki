@@ -15,8 +15,8 @@ fw_setenv ethaddr 12:34:56:78:AB:CD
 fw_setenv wlanmac 12:34:56:78:AB:EF
 ```
 
-### Can thingino run on this unsupported camera?
+### Can Thingino run on this unsupported camera?
 
-If the camera in question has an Ingenic SoC, there is a good chance that thingino can run on it.
+If the camera in question has an Ingenic SoC, there is a good chance that Thingino can run on it.
 You can try to convert it using one of the prebuild module firmware files or build a new one yourself.
 Donate such a camera to the project to speed up the process.
