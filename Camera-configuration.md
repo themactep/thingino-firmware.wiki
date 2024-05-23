@@ -1,6 +1,12 @@
 Getting the camera up and running requires initial setup of the bootloader environment. 
 Most camera firmware images already have environment settings in them, and you only need to provide your wireless network credentials to get the camera online. However, if you are building firmware for a new camera, or if you are using a module firmware, you will need to provide the environment file yourself.
 
+### Networking MAC Addressing
+
+When the system is installed, it generates and assigns MAC addresses to the `ethaddr` and `wlanmac` environment variables. These MAC addresses are based on the SoC (System on Chip) serial number. They are unique to your device. If the serial number is not available, random MAC addresses are created instead. 
+
+You can change or clear these variables if needed. It's important to note that some WiFi modules might not provide a consistent MAC address without these generated values.
+
 ### Configuring via the camera's access point
 
 If your camera does not already have wireless credentials, it will launch an access point with a built-in portal that allows you to connect directly to the camera and enter credentials to connect to your wireless network. The portal will only stay up for 5 minutes, then it will shut down for security reasons and you will need to reboot the camera to restart it.
