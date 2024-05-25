@@ -58,3 +58,35 @@ sf probe 0; sf erase 0x0 ${flashsize};
 sf write ${baseaddr} 0x0 ${filesize};
 reset
 ```
+
+### From another firmware
+
+Update the installed firmware to the latest version.
+```
+root@openipc-t31:~# sysupgrade -r -k
+```
+
+After rebooting, download the U-Boot image for your camera from https://github.com/gtxaspec/u-boot-ingenic/releases/, flash it to the first partition (mtd0), wipe the existing environment (mtd1) and reboot.
+
+```
+root@openipc-t31:~# curl -L -s -o /tmp/uboot.bin https://github.com/gtxaspec/u-boot-ingenic/releases/download/latest/u-boot-t31l.bin
+root@openipc-t31:~# flashcp /tmp/uboot.bin /dev/mtd0
+root@openipc-t31:~# flash_eraseall /dev/mtd1
+root@openipc-t31:~# reboot
+```
+
+Update the boot arguments to replace the dynamic overlay size with a hard-coded value to overcome the limitations of the existing kernel, enable the updates, and reboot again.
+
+```
+root@openipc-t31:~# fw_setenv bootargs 'mem=${osmem} rmem=${rmem} console=${serialport},${baudrate}n8 panic=${panic_timeout} root=/dev/mtdblock3 rootfstype=squashfs init=/init mtdparts=jz_sfc:256k(boot),64k(env),${kern_size}(kernel),${rootfs_size}(rootfs),1024k(rootfs_data)${update}'
+root@openipc-t31:~# fw_setenv enable_updates true
+root@openipc-t31:~# reboot
+```
+
+Finally, download and flash the full thingino image for your camera. This will overwrite everything in the flash chip.
+
+```
+root@openipc-t31:~# curl -L -s -o /tmp/fw.bin https://github.com/themactep/thingino-firmware/releases/download/firmware/thingino-vanhua_l34.bin
+root@openipc-t31:~# flashcp /tmp/fw.bin /dev/mtd6
+root@openipc-t31:~# reboot
+```
