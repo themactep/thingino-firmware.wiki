@@ -47,7 +47,7 @@ ingenic_T31L# fatls mmc 0
 Execute the following commands line by line.
 
 Use `setenv flashsize 0x800000;` for an 8MB flash chip,
-`setenv flashsize 0x100000000;` for a 16MB flash chip.
+`setenv flashsize 0x1000000;` for a 16MB flash chip.
 
 ```
 setenv flashsize 0x800000;
