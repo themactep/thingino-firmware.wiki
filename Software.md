@@ -1,2 +1,2 @@
-thingino bundled software
+thingino bundled software  
 additional software available in buildroot setup
