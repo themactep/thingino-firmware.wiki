@@ -4,7 +4,7 @@ If your camera has a USB port, there is a good chance that you can install the f
 
 ### From an SD card
 
-1. Compile or download the firmware file for your camera,
+1. Compile or [download][1] the firmware file for your camera,
 2. Get an SD card and format it to FAT.
 3. Place the firmware file on the SD card as autoupdate-full.bin.
 4. Reboot the camera with the SD card inserted.
@@ -90,3 +90,6 @@ root@openipc-t31:~# curl -L -s -o /tmp/fw.bin https://github.com/themactep/thing
 root@openipc-t31:~# flashcp /tmp/fw.bin /dev/mtd6
 root@openipc-t31:~# reboot
 ```
+
+
+[1]: https://github.com/themactep/thingino-firmware/releases/tag/firmware
