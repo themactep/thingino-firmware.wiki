@@ -10,7 +10,7 @@
 | Litokam C1               | T31L  | SC2336  | ATBM6012B  |   8MB | thingino-litokam_c1
 | PrimeCables 08360        | T21Z  | SC2300  | RTL8188FTV |   8MB | thingino-primecables_08360
 | TeaCup Dev Board         | T31ZX | IMX327  | USB Option |  16MB | thingino-teacup
-| Vanhua AK54              | T31N  | GC2083  | Ethernet   |   8MB | thingino-vanhua_ak54
+| Vanhua AK54              | T31N  | GC2053  | Ethernet   |   8MB | thingino-vanhua_ak54
 | Vanhua H33C              | T31L  | GC2083  | Ethernet   |   8MB | thingino-vanhua_h33c
 | Vanhua Z55I              | T31X  | GC4653  | Ethernet   |  16MB | thingino-vanhua_z55i
 | Wansview K5              | T21N  | OV2735b | MT7601STA  |   8MB | thingino-wansview_k5
