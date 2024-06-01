@@ -2,9 +2,11 @@
 
 The default login is _root_ with the password _root_. 
 
+
 ### How to reset the root password?
 
 Turn off the camera's power. Press and hold the reset button, then turn the power back on. Keep holding the button for 5 seconds during boot. This should reset the camera to its default settings with _root_ as a password.
+
 
 ### How do I change the MAC address on an interface?
 
@@ -15,13 +17,20 @@ fw_setenv ethaddr 12:34:56:78:AB:CD
 fw_setenv wlanmac 12:34:56:78:AB:EF
 ```
 
+
+### Do you have a mobile app to view/control the camera?
+
+We recommend to use [tinyCam Monotor Pro](https://tinycammonitor.com/).
+
+
 ### Can Thingino run on this unsupported camera?
 
 If the camera in question has an Ingenic SoC, there is a good chance that Thingino can run on it.
 You can try to convert it using one of the prebuild module firmware files or build a new one yourself.
 Donate such a camera to the project to speed up the process.
 
-### Is it a fork of OpenIPC?
+
+### Is Thingino a fork of OpenIPC?
 
 Thingino was influenced by the ideas of the OpenIPC project, and core developers even collaborated
 with OpenIPC for a while, but then the differences became too deep and thingino was born.
