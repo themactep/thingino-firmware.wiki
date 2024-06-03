@@ -148,7 +148,7 @@ sudo bash setup_thingino_lxc.sh
 ```
 This script creates an LXC container named 'thingino-development', installs all necessary tools, and attaches you directly to the container for immediate development.
 
-### Accessing Your LXC Environment
+##### Accessing Your LXC Environment
 To access your dedicated Thingino LXC environment:
 1. Open your terminal.
 2. Run `attach-thingino` to enter your development container.
@@ -156,7 +156,7 @@ To access your dedicated Thingino LXC environment:
 **Exiting the Container:**
 Type `exit` to return to your host system. Your container retains its state, allowing seamless continuation of your work.
 
-### Installation Demo
+##### Installation Demo
 For a visual guide, view our setup demonstration:
 
 https://github.com/themactep/thingino-firmware/assets/12115272/f50f91c6-338b-4eaf-ac51-0a7e3248fb3b
