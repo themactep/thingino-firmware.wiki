@@ -87,10 +87,11 @@ The following toolchains are available for development:
 
 #### GCC Versions
 
-The toolchains are based on two versions of the GCC compiler:
+The toolchains are based on multiple versions of the GCC compiler:
 
 - GCC 12
 - GCC 13
+- GCC 14
 
 These versions ensure compatibility with a wide range of software, offering developers the flexibility to choose a toolchain that best suits their project's requirements.
 
@@ -109,7 +110,7 @@ Up to date Toolchains releases are always available on the [releases](https://gi
 
 ---
 
-## Container Development for Thingino
+## Containers
 
 ### Overview
 Are you interested in building or developing with Thingino but concerned about cluttering your system with additional software or needing to upgrade your operating system? Container technologies provide a streamlined solution to maintain a clean and efficient workspace. Whether you're building firmware or developing extensively, containers like Docker and LXC offer isolated environments tailored to your needs.
