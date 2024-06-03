@@ -156,11 +156,10 @@ To access your dedicated Thingino LXC environment:
 **Exiting the Container:**
 Type `exit` to return to your host system. Your container retains its state, allowing seamless continuation of your work.
 
-##### Installation Demo
+##### LXC Installation Demo
 For a visual guide, view our setup demonstration:
 
 https://github.com/themactep/thingino-firmware/assets/12115272/f50f91c6-338b-4eaf-ac51-0a7e3248fb3b
-
 
 ### Benefits of Containerized Development
 - **Isolation:** Keeps your main system pristine.
