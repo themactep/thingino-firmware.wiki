@@ -31,3 +31,35 @@ mount -t debugfs none /sys/kernel/debug; cat /sys/kernel/debug/gpio
 ```
 
 The stock firmware console is usually cluttered with debug messages from various processes, so be quick to copy the response before it disappears from the screen.
+
+### U-Boot Environment
+
+Using the information from the stock Linux, create a boot loader environment to provision your camera on boot.
+
+First, you need to convert the GPIO map of the stock Linux to the value for the gpio_default parameter. For example, this map
+
+```
+GPIOs 0-31, GPIO A:
+ gpio-6   (irled)              ) out hi
+ gpio-18  (sensor_reset        ) out hi
+
+GPIOs 32-63, GPIO B:
+ gpio-49  (ircut               ) out lo
+ gpio-50  (ircut               ) out lo
+ gpio-58  (mmc_detect          ) in  lo
+ gpio-60  (850nm               ) out hi
+
+GPIOs 64-95, GPIO C:
+```
+
+is changed to
+
+```
+gpio_default=6O 18O 49o 50o 58i 60O
+```
+
+where the letters following the pin numbers define the pin's direction and state:
+
+- uppercase `O` means _output, high_
+- lowercase `o` means _output, low_
+- `i` means _input (both high and low)_
