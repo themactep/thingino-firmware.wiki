@@ -2,8 +2,18 @@
 
 ### Prerequisites
 
-- A modern Linux distribution (e.g., Ubuntu, Fedora).
-  - If you are using an older OS or prefer not to install additional packages on your existing system, consider using Docker or LXC containers for a clean and isolated environment. Detailed instructions for setting up and using containers for firmware compilation can be found on our [Container Development page](https://github.com/themactep/thingino-firmware/wiki/Development#container-development).
+To successfully compile the firmware, you need a modern Linux distribution equipped with up-to-date system libraries and tools. Specifically:
+
+- **Required Distribution**: Recent versions such as Debian Trixie or Ubuntu 24, which support GCC 14.
+- **Essential Libraries and Tools**:
+  - **glibc 2.38 or newer**: Ensure your system's C library is up-to-date to avoid compatibility issues.
+  - **GNU awk**: Required for processing scripts during the build.
+
+If you are using an older operating system or prefer not to install additional packages on your existing system, consider using **Docker** or **LXC containers**. These provide a clean and isolated environment, ideal for ensuring compatibility and replicability of the build process.
+
+For detailed instructions on setting up and using containers to compile firmware, visit our [Container Development page](https://github.com/themactep/thingino-firmware/wiki/Development#container-development).
+
+---
 
 ### Step 1: Clone the Repository
 
