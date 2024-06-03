@@ -90,8 +90,8 @@ HOME FOLDER/output/<profile_name>/images
 ```
 
 For example:
-- `thingino-teacup-202404300333.bin` – This full image includes the bootloader and is used for fresh installations.
-- `thingino-teacup-202404300333-update.bin` – This image does not include the bootloader and is suitable for updating your device without erasing your bootloader or environment variables.
+- `thingino-teacup.bin` – This full image includes the bootloader and is used for fresh installations.
+- `thingino-teacup-update.bin` – This image does not include the bootloader and is suitable for updating your device without erasing your bootloader or environment variables.
 
 ### Conclusion
 
