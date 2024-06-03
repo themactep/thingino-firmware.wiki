@@ -63,3 +63,5 @@ where the letters following the pin numbers define the pin's direction and state
 - uppercase `O` means _output, high_
 - lowercase `o` means _output, low_
 - `i` means _input (both high and low)_
+
+After that, you need to define individual pins and create a configuration file as described on the [Camera Configuration] page.
