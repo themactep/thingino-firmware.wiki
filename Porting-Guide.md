@@ -18,7 +18,7 @@ Install the firmware on the camera using one of the available techniques. Reboot
 
 Look in the boot log of the stock Linux for hints about GPIO pins.
 
-Unpack the stock firmware dump file using `binwalk`. Analyze its contents for clues about GPIO pin settings. You may need to use [ghidra](https://github.com/NationalSecurityAgency/ghidra/) to read hardcoded values from appropriate drivers and applications.
+Unpack the stock firmware dump file using `binwalk`. Analyze its contents for clues about GPIO pin settings. You may need to use [Ghidra](https://github.com/NationalSecurityAgency/ghidra/) to read hardcoded values from appropriate drivers and applications.
 
 Alternatively, you may need to gain access to the stock Linux firmware to read the GPIO from a live system.
 
