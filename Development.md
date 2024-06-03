@@ -109,9 +109,17 @@ Up to date Toolchains releases are always available on the [releases](https://gi
 
 ---
 
-## Container Development
+## Linux Containers
 
-Are you looking to start development with Thingino but worried about cluttering your system with additional software? An efficient solution is to utilize containers for development! This approach gives you a fully operational Debian system contained within a virtual environment, already set up for your development needs.
+Are you interested in building or developing with Thingino but concerned about cluttering your system with additional software or needing to upgrade your operating system? Containers provide a streamlined and efficient solution, keeping your main system clean and uncluttered. Here's how you can leverage different types of container technologies to suit your development needs:
+
+### Docker for Firmware Building
+**Docker** is ideal for regular users who aim to build the firmware without permanent changes to their system configuration. It provides a lightweight, simple-to-manage virtual environment that replicates a fully operational Debian system. This setup minimizes setup time and gets you up and running quickly with the exact software dependencies required for compiling the firmware.
+
+### LXC for Comprehensive Development
+For developers requiring a more extensive and flexible development environment, **LXC (Linux Containers)** is recommended. LXC allows for a closer-to-metal operation than Docker, giving you more control over the environment and behaving more like a traditional VM. This is suitable for developers who need a full-blown Debian system that mimics a complete install, providing an environment that can handle not only firmware compilation but also detailed testing and debugging.
+
+Both options ensure that your development activities are isolated from your primary system, reducing risk and simplifying both setup and cleanup processes. Start your containerized development journey today to combine the efficiency of your development workflow with the integrity of your operating system.
 
 ### Docker
 -----------------------------------------------------------
