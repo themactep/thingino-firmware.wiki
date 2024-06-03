@@ -109,89 +109,64 @@ Up to date Toolchains releases are always available on the [releases](https://gi
 
 ---
 
-## Linux Containers
+## Container Development for Thingino
 
-Are you interested in building or developing with Thingino but concerned about cluttering your system with additional software or needing to upgrade your operating system? Containers provide a streamlined and efficient solution, keeping your main system clean and uncluttered. Here's how you can leverage different types of container technologies to suit your development needs:
+### Overview
+Are you interested in building or developing with Thingino but concerned about cluttering your system with additional software or needing to upgrade your operating system? Container technologies provide a streamlined solution to maintain a clean and efficient workspace. Whether you're building firmware or developing extensively, containers like Docker and LXC offer isolated environments tailored to your needs.
 
 ### Docker for Firmware Building
-**Docker** is ideal for regular users who aim to build the firmware without permanent changes to their system configuration. It provides a lightweight, simple-to-manage virtual environment that replicates a fully operational Debian system. This setup minimizes setup time and gets you up and running quickly with the exact software dependencies required for compiling the firmware.
+**Docker** provides a lightweight environment ideal for users focusing on firmware compilation without altering their system setup. It offers:
+- A Debian-based container that ensures consistency across different systems.
+- Minimal setup time with immediate readiness for firmware configuration.
+- A simple interface to facilitate the build process.
 
 ### LXC for Comprehensive Development
-For developers requiring a more extensive and flexible development environment, **LXC (Linux Containers)** is recommended. LXC allows for a closer-to-metal operation than Docker, giving you more control over the environment and behaving more like a traditional VM. This is suitable for developers who need a full-blown Debian system that mimics a complete install, providing an environment that can handle not only firmware compilation but also detailed testing and debugging.
+For a more in-depth development experience, **LXC (Linux Containers)** offers a robust environment:
+- Closer-to-metal operations that provide enhanced control over the workspace.
+- Traditional VM-like behavior suitable for detailed testing and debugging.
+- Provides an environment that can handle not only firmware compilation but also detailed testing and debugging.
+- An ideal choice for developers requiring a full Debian system setup.
 
-Both options ensure that your development activities are isolated from your primary system, reducing risk and simplifying both setup and cleanup processes. Start your containerized development journey today to combine the efficiency of your development workflow with the integrity of your operating system.
+Both technologies ensure that your development does not interfere with your primary system, enhancing both security and efficiency.
 
-### Docker
------------------------------------------------------------
+### Quick Start Guides
 
-Docker image for developing [Thingino firmware][4]
-in a standardized and reproducible environment across different machines.
-
-```
+#### Docker Setup
+To start with Docker, clone the Docker environment repository and run the setup script:
+```bash
 git clone https://github.com/themactep/docker-worker.git ~/docker-worker
 cd ~/docker-worker
 ./run.sh thingino
 ```
 
-### LXC
------------------------------------------------------------
-
-LXC serves as a lightweight alternative to Docker and is quite straightforward to use, especially if you're accustomed to Debian-based systems.
-
-#### Getting Started with LXC
-
-**Set Up Your Development Environment:**  
-We've made installation easy with a prepared setup script, which automates the creation and configuration of a new container specifically for Thingino development. This script will prompt you to install LXC (if not installed), the platform we'll use to create and manage our isolated development environments.  Once LXC is installed, you can prepare your Thingino development environment. 
-
-Download and execute the setup script by entering these commands in your terminal (ensure you're in the directory where you wish to download the script):
-
+#### LXC Setup
+LXC provides a Debian-like experience and is straightforward for users familiar with Debian systems. Here’s how to set it up:
 ```bash
 git clone https://github.com/gtxaspec/thingino-lxc && cd thingino-lxc
 sudo bash setup_thingino_lxc.sh
 ```
+This script creates an LXC container named 'thingino-development', installs all necessary tools, and attaches you directly to the container for immediate development.
 
-Full source code to the installer is available here: [thingino-lxc](https://github.com/gtxaspec/thingino-lxc)
+### Accessing Your LXC Environment
+To access your dedicated Thingino LXC environment:
+1. Open your terminal.
+2. Run `attach-thingino` to enter your development container.
 
-This script will automatically generate an LXC container named 'thingino-development' and install all the necessary tools and software required for Thingino development, including various thingino related repositories.
+**Exiting the Container:**
+Type `exit` to return to your host system. Your container retains its state, allowing seamless continuation of your work.
 
-The script will automatically attach to the container after installation, dropping you to the command prompt.  You are now ready to start developing!
-
-#### Accessing Your Development Environment
-
-Whenever you're ready to start working, accessing your dedicated Thingino environment is simple:
-
-**1. Open Your Terminal:**  
-Launch your terminal to begin.
-
-**2. Attach to Your Container:**  
-Enter the following command to access your development environment:
-
-```bash
-attach-thingino
-```
-
-By running this command, you'll be placed directly into your Thingino development workspace inside the container, where you can code, build, and test within an isolated and dedicated environment.
-
-**Exiting the Container**
-
-To finish your session and return to your host system's command line, type `exit` and press Enter. This command logs you out from the 'dev' user. If you're still inside the container, typing `exit` again will disconnect you from it.
-
-Remember, your LXC container retains its state between sessions, allowing you to pick up right where you left off by reattaching using the same command.
-
-Installation Demonstration Video:
+### Installation Demo
+For a visual guide, view our setup demonstration:
 
 https://github.com/themactep/thingino-firmware/assets/12115272/f50f91c6-338b-4eaf-ac51-0a7e3248fb3b
 
----
 
-### Benefits of Using Containers for Development
-
-- **Isolation:** Keeps your primary operating system clean and unaffected.
-- **Reproducible:** Simplifies the process of replicating or deleting the development environment.
-- **Efficiency:** Containers typically use resources more sparingly than full virtual machines.
+### Benefits of Containerized Development
+- **Isolation:** Keeps your main system pristine.
+- **Reproducible:** Easy to replicate or remove environments without residual impacts.
+- **Resource Efficiency:** Containers use fewer resources than full virtual machines, maintaining system performance.
 
 Now, you're all set to enjoy hassle-free development with Thingino in a clean, organized environment!
-
 
 [1]: https://buildroot.org/
 [2]: https://buildroot.org/docs.html
