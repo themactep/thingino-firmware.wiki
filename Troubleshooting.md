@@ -2,7 +2,7 @@
 
 Don't.
 
-### SD card not recognized at boot
+### SD card is not recognized at boot
 
 There are two factors that can affect SD card detection during the boot sequence.
 
