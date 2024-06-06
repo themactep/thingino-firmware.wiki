@@ -13,8 +13,6 @@ If you are using an older operating system or prefer not to install additional p
 
 For detailed instructions on setting up and using containers to compile firmware, visit our [Container Development page](https://github.com/themactep/thingino-firmware/wiki/Development#containers).
 
----
-
 ### Step 1: Clone the Repository
 
 Start by cloning the Thingino firmware repository to your local machine. Open a terminal and run the following command:
@@ -96,8 +94,6 @@ For example:
 ### Conclusion
 
 Congratulations! You have successfully compiled and prepared the Thingino firmware for installation. Follow the above steps to recompile or update the firmware as needed.
-
----
 
 ## Precompiled Images
 
