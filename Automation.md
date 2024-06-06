@@ -8,7 +8,7 @@ and reboot the camera with the card inserted. The image will be recognized on bo
 Upon successful flashing, a stop file named `autoupdate-full.done` will be created on the card to prevent cyclic reflashing.
 If you want to reflash another camera using the same card, remove this stop file first.
 
-You can also update the bootloader only. The procedure remains the same, but rename the bootloader image to `autoupdate-uboot.bin'.
+You can also update the bootloader only. The procedure remains the same, but rename the bootloader image to `autoupdate-uboot.bin` instead.
 
 ### U-Boot enviroment from an SD card
 
