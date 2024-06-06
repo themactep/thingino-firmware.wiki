@@ -1,3 +1,7 @@
+### I use Windows...
+
+Don't.
+
 ### What is the default login and password? ###
 
 Login: root                                                                                                                                      
