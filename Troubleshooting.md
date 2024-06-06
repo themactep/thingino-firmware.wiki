@@ -68,8 +68,6 @@ sed 's/=/ /' /mnt/mmcblk0p1/uEnv.txt > env.txt;
 fw_setenv -s env.txt
 ```
 
----
-
 ### Failsafe Mode
 
 Failsafe mode provides a safety net for systems that may encounter issues during the normal boot process. Accessible exclusively via UART console, this mode allows users to intervene manually before the system completes its regular startup sequence. 
