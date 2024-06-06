@@ -17,7 +17,6 @@ fw_setenv ethaddr 12:34:56:78:AB:CD
 fw_setenv wlanmac 12:34:56:78:AB:EF
 ```
 
-
 ### Do you have a mobile app to view/control the camera?
 
 We recommend to use [tinyCam Monotor Pro](https://tinycammonitor.com/).
@@ -29,7 +28,6 @@ We recommend to use [tinyCam Monotor Pro](https://tinycammonitor.com/).
 If the camera in question has an Ingenic SoC, there is a good chance that Thingino can run on it.
 You can try to convert it using one of the prebuild module firmware files or build a new one yourself.
 Donate such a camera to the project to speed up the process.
-
 
 ### Is Thingino a fork of OpenIPC?
 
