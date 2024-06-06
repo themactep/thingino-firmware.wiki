@@ -12,7 +12,16 @@ You can also update the bootloader only. The procedure remains the same, but ren
 
 ### U-Boot enviroment from an SD card
 
-- uEnv.txt
+Provisioning and updating the bootloader environment can be done using the `uEnv.txt` file in the root directory of an SD card.
+Create such a file in the following format:
+
+```
+parameter1=value
+parameter2=multiword value
+parameter3=
+```
+
+Insert the card and reboot the camera. New values will be imported into the bootloader environment, adding to or overwriting existing parameters in it.
 
 ### Running scripts from an SD card
 
