@@ -25,5 +25,7 @@ Insert the card and reboot the camera. New values will be imported into the boot
 
 ### Running scripts from an SD card
 
-- run.sh
-- runonce.sh
+Thingino recognizes two shell script names on an SD card that are executed on boot:
+
+- `run.sh` will be executed every time the system boots, as long as it is found on the card.
+- `runonce.sh` is executed the first time it's found, then a stop file `runonce.done` is created to prevent consecutive executions. Delete this stop file if you need to run the `runonce.sh` script again.
