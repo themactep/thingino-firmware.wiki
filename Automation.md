@@ -1,6 +1,6 @@
 Thingino has features that make it easy to upgrade and configure the camera using only an SD card.
 
-### Binary images from an SD card
+### Upgrade from binary images on SD card
 
 The Thingino bootloader can flash new firmware from an SD card during the boot process.
 Copy the new version of the firmware to the root directory of an SD card, rename the firmware file to `autoupdate-full.bin`,
@@ -10,7 +10,7 @@ If you want to reflash another camera using the same card, remove this stop file
 
 You can also update the bootloader only. The procedure remains the same, but rename the bootloader image to `autoupdate-uboot.bin` instead.
 
-### U-Boot enviroment from an SD card
+### Using a file on the SD card to change the U-Boot environment
 
 Provisioning and updating the bootloader environment can be done using the `uEnv.txt` file in the root directory of an SD card.
 Create such a file in the following format:
