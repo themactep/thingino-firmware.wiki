@@ -1,63 +1,15 @@
-### Web
+### Information
 
-Visit the official Thingino website for more information about Thingino.
-- https://thingino.com/
+- [Thingino website](https://thingino.com/). Visit it for more information about Thingino.
+- [Thingino Users Group](https://t.me/thingino) on Telegram.
+- [Hacker Homestead](https://discord.gg/gFc9jR2eXV) Discord server about Thingino, Teacup and more.
 
----
+### Code
 
-### Telegram
-- https://t.me/thingino
-
-### Discord
-
-- https://discord.gg/gFc9jR2eXV
-
----
-
-### Firmware
-
-Check out the Thingino Firmware sources and build firmware locally.
-- https://github.com/themactep/thingino-firmware
-
----
-
-### Development Environment
-
-Easily build Thingino firmware using a Docker container.
-Check out the Docker Worker repository for details on how to get started.
-- https://github.com/themactep/docker-worker
-
----
-
-### U-Boot for T10-T31 (Xburst1)
-
-For U-Boot support for devices ranging from T10 to T31 using the Xburst1 architecture, visit the U-Boot Ingenic repository.
-- https://github.com/gtxaspec/u-boot-ingenic
-
----
-
-### Kernels for T10-T31 (Xburst1)
-
-For kernels applicable to T10 through T31 devices using the Xburst1 architecture, visit the Linux repository on the _ingenic-t31_ branch.
-- https://github.com/gtxaspec/openipc_linux/tree/ingenic-t31
-
----
-
-### Kernels for T40-T41 (Xburst2)
-
-For kernels designed for T40 to T41 devices utilizing the Xburst2 architecture, check out the [Linux repository on the _ingenic-t31-4.4.94_ branch. 
-- https://github.com/gtxaspec/openipc_linux/tree/ingenic-t31-4.4.94
-
----
-
-### Kernel Modules
-
-For kernel modules, including sensors, please refer to the ingenic-sdk GitHub repository.
-- https://github.com/themactep/ingenic-sdk
-
----
-
-### Ingenic Development Samples
-
-For those interested in development, samples compatible with musl are available at Ingenic musl development samples repository.
-- https://github.com/gtxaspec/libimp-samples-musl
+- Thigino source files in [the project repository](https://github.com/themactep/thingino-firmware) on GitHub.
+- [Development environment](https://github.com/themactep/docker-worker) for building Thingino firmware in a container.
+- [U-Boot for Xburst1 architecture](https://github.com/gtxaspec/u-boot-ingenic), applicable to SoC from T10 to T31.
+- [Kernels for Xburst1 architecture](https://github.com/gtxaspec/openipc_linux/tree/ingenic-t31), applicable to SoC from T10 to T31.
+- [Kernels for Xburst2 architecture](https://github.com/gtxaspec/openipc_linux/tree/ingenic-t31-4.4.94), for T40 and T41 SoC, check out _ingenic-t31-4.4.94_ branch.
+- [Kernel modules](https://github.com/themactep/ingenic-sdk), including those for image sensors.
+- [Ingenic development samples](https://github.com/gtxaspec/libimp-samples-musl) compatible with musl.
