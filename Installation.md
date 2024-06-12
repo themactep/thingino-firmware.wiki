@@ -15,7 +15,7 @@ If the auto-update fails, you can reflash the firmware manually from the bootloa
 ### From the U-Boot Shell
 
 1. Follow steps 1-4 from the previous chapter.
-2. Create a serial connection to the UART port of the camera.
+2. Create a [serial connection to the UART port](UART-Connection) of the camera.
 3. While booting, press `Ctrl-c` to get into the bootloader shell.
 
 Make sure the card is readable by the bootloader. 
