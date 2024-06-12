@@ -1,6 +1,6 @@
 ### Using cloner tool
 
-If your camera has a USB port, there is a good chance that you can install the firmware using [Ingenic USB Cloner Tool](Recovery-via-SoC).
+If your camera has a USB port, there is a good chance that you can install the firmware using [Ingenic USB Cloner Tool](Ingenic-Cloner-Utility).
 
 ### From an SD card
 
