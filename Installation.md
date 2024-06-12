@@ -8,7 +8,7 @@ If your camera has a USB port, there is a good chance that you can install the f
 2. Get an SD card and format it to FAT.
 3. Place the firmware file on the SD card as autoupdate-full.bin.
 4. Reboot the camera with the SD card inserted.
-5. If your camera already had the thingino bootloader installed, it should flash the new firmware automatically.
+5. If your camera already had the Thingino bootloader installed, it should flash the new firmware automatically.
 
 If the auto-update fails, you can reflash the firmware manually from the bootloader shell.
 
