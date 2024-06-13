@@ -67,17 +67,9 @@ Select **"Step 3: Make Firmware"** to start the compilation process.
 
 ![image](https://github.com/themactep/thingino-firmware/assets/12115272/542d8b95-b18f-43db-b4ec-b458a60b19d8)
 
-Please wait while the firmware compiles; this may take some time.
+Please wait while the firmware compiles; this may take some time. This step also creates the necessary images to flash the firmware onto your device.
 
-### Step 7: Create the Firmware Image
-
-Once the compilation is complete, proceed to **"Step 4: Make Image"** to create the firmware image files.
-
-![image](https://github.com/themactep/thingino-firmware/assets/12115272/aa3901c6-4242-41d2-ad8d-6382b1b9d65c)
-
-This step creates the necessary images to flash the firmware onto your device.
-
-### Step 8: Retrieving the Compiled Firmware
+### Step 7: Retrieving the Compiled Firmware
 
 ![image](https://github.com/themactep/thingino-firmware/assets/12115272/be4a8911-9dfc-4659-9a1a-60bc985f4f30)
 
