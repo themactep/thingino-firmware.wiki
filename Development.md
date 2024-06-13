@@ -71,12 +71,13 @@ The following toolchains are available for development:
 - **GNU GCC Toolchains for XBurst1:**
   - `toolchain_xburst1_gnu_gcc12`
   - `toolchain_xburst1_gnu_gcc13`
+  - `toolchain_xburst1_gnu_gcc14`
 - **Musl GCC Toolchains for XBurst1:**
   - `toolchain_xburst1_musl_gcc12`
   - `toolchain_xburst1_musl_gcc13`
-- **Musl GCC Toolchains for XBurst2:**
-  - `toolchain_xburst2_musl_gcc12`
-  - `toolchain_xburst2_musl_gcc13`
+  - `toolchain_xburst1_musl_gcc14`
+- **Musl GCC Toolchains for XBurst1 (Kernel 4.4):**
+  - `toolchain_xburst1_musl_4_4_gcc12`
 
 #### Target SoCs
 
