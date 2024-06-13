@@ -4,9 +4,9 @@
 
 To successfully compile the firmware, you need a modern Linux distribution equipped with up-to-date system libraries and tools. Specifically:
 
-- **Required Distribution**: Recent versions such as Debian Trixie or Ubuntu 24, which support GCC 14.
+- **Required Distribution**: Recent versions such as Debian or Ubuntu, which support libc6 2.31 or greater.
 - **Essential Libraries and Tools**:
-  - **glibc 2.38 or newer**: Ensure your system's C library is up-to-date to avoid compatibility issues.
+  - **glibc 2.31 or newer**: Ensure your system's C library is up-to-date to avoid compatibility issues.
   - **GNU awk**: Required for processing scripts during the build.
 
 If you are using an older operating system or prefer not to install additional packages on your existing system, consider using **Podman**, **Docker** or **LXC** containers. These provide a clean and isolated environment, ideal for ensuring compatibility and replicability of the build process.
