@@ -43,7 +43,7 @@ Upon running the script, you will see the main menu:
 
 Select **"Guided Compilation"** from the menu.
 
-![image](https://github.com/themactep/thingino-firmware/assets/12115272/8226875d-c538-4876-9d0f-9392fc28e25e)
+![image](https://github.com/themactep/thingino-firmware/assets/12115272/98997b30-847b-4b4d-89ce-a3682aec636b)
 
 ### Step 4: Select Your Device Profile
 
