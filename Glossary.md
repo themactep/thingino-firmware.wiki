@@ -1,5 +1,6 @@
 ### \#
 
+- 3A - A set of 3A Algorithms (autoexposure, auto balance and autofocus) controls the camera exposure, white balance and focus.
 - 3D-DNR - 3D Digital Noise Reduction
  
 ### A
