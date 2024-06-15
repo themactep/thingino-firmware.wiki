@@ -150,6 +150,7 @@
 
 ### S
 
+- Sinter - Spatial noise reduction
 - SFC - Serial Flash Controller
 - SMD - Surface-mount Device
 - SMT - Surface-mount Technology
@@ -166,6 +167,7 @@
 ### T
 
 - TCP - Transmission Control Protocol
+- Temper - Temporal noise reduction
 - TFTP - Trivial File Transfer Protocol
 - TOPS - TeraOperations Per Second
 - TPM - Trusted Platform Module
