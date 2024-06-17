@@ -92,3 +92,12 @@ Congratulations! You have successfully compiled and prepared the Thingino firmwa
 ## Manual Compilation
 
 - Run `make` and select a device profile. 
+- Upon completion, a message will indicate that the process is done. You can find the firmware images in your home directory under:
+
+```
+HOME FOLDER/output/<profile_name>/images
+```
+
+For example:
+- `thingino-teacup.bin` – This full image includes the bootloader and is used for fresh installations.
+- `thingino-teacup-update.bin` – This image does not include the bootloader and is suitable for updating your device without erasing your bootloader or environment variables.
