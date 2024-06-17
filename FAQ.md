@@ -35,3 +35,7 @@ Thingino was influenced by the ideas of the OpenIPC project, and core developers
 with OpenIPC for a while, but then the differences became too deep and thingino was born.
 
 While there are some similarities, there are also significant differences between these two projects.
+
+### Is My Data Safe? Do You Collect Data Metrics or Telemetry?
+
+Thingino does not collect any data metrics or telemetry. Your data remains on your device and is entirely under your control! Thingino is fully open source, allowing you to audit the code and verify its operation.
