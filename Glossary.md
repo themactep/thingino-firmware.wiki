@@ -176,6 +176,7 @@
 ### T
 
 - TCP - Transmission Control Protocol
+- TCU - Timer/Counter Unit
 - Temper - Temporal noise reduction
 - TFTP - Trivial File Transfer Protocol
 - TOPS - TeraOperations Per Second
