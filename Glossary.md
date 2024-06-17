@@ -155,6 +155,7 @@
 
 ### S
 
+- SADC - Successive-approximation Analog-to-Digital conversion
 - Sinter - Spatial noise reduction
 - SFC - Serial Flash Controller
 - SMD - Surface-mount Device
