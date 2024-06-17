@@ -7,7 +7,7 @@
 
 - ADPLL - All-Digital Phase-Locked Loop
 - AE - Automatic Exposure
-- AF - Automatic Focus
+- AF - Automatic FocMultiMediaCard/SD Cardus
 - AHD - Analog High Definition
 - AI - Artificial Intellect
 - AM - Amplitude Modulated
@@ -114,6 +114,7 @@
 - MJPEG - Motion JPEG (video format)
 - MOSI - Master Output Slave Input
 - MPLL - Multipurpose Phase-Locked Loop
+- MSC - MultiMediaCard/SD Card Interface
 - MXU - Matrix Multiplication Unit
 
 ### N
