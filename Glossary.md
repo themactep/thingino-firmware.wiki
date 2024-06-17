@@ -111,6 +111,7 @@
 - MJPEG - Motion JPEG (video format)
 - MOSI - Master Output Slave Input
 - MPLL - Multipurpose Phase-Locked Loop
+- MXU - Matrix Multiplication Unit
 
 ### N
 
