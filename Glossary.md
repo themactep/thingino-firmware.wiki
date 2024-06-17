@@ -126,6 +126,7 @@
 - OEM  - Original Equipment Manufacturing
 - ONVIF - Open Network Video Interface Forum (standard)
 - OS - Operating System
+- OSD - On Screen Display
 
 ### P
 
