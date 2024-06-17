@@ -1,13 +1,13 @@
 ### \#
 
-- 3A - A set of 3A Algorithms (autoexposure, auto balance and autofocus) controls the camera exposure, white balance and focus.
+- 3A - Auto Exposure, Auto White Balance and Auto Focus (three major image quality algorithms)
 - 3D-DNR - 3D Digital Noise Reduction
  
 ### A
 
 - ADPLL - All-Digital Phase-Locked Loop
 - AE - Automatic Exposure
-- AF - Automatic FocMultiMediaCard/SD Cardus
+- AF - Automatic Focus
 - AHD - Analog High Definition
 - AI - Artificial Intellect
 - AM - Amplitude Modulated
@@ -76,14 +76,14 @@
 
 - HD - High Definition
 - HDR - High Dynamic Range
-- HEIF - High Efficiency Image File (Format) 
+- HEIF - High Efficiency Image File (format)
 - HLS - HTTP Live Streaming (protocol)
 - HSM - Hardware Security Modules
 - HTTP - Hypertext Transfer Protocol
 
 ### I
 
-- I2C - Inter-Integrated Circuit (Serial Protocol)
+- I2C - Inter-Integrated Circuit (serial protocol)
 - IC - Integrated Circuit
 - ICR - Infrared Cutfilter Removal
 - IMP - Ingenic Media Platform
@@ -92,7 +92,7 @@
 - IR - Infrared
 - ISP - Image Signal Processor
 - ISVP - Ingenic Smart Video Platform
-- IVS - Intelligent Video System ( Movement Detection, algorithms, etc. )
+- IVS - Intelligent Video System (Movement Detection, algorithms, etc.)
 
 ### J
 
@@ -101,7 +101,7 @@
 
 ### L
 
-- LCR (meter) - L (inductance), C (capacitance), and R (resistance)
+- LCR (meter) - L (Inductance), C (Capacitance), and R (Resistance)
 - LED - Light-Emitting Diode
 - LPLL - Linear Phase-Locked Loop
 
