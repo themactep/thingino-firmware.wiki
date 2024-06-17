@@ -11,6 +11,7 @@
 - AHD - Analog High Definition
 - AI - Artificial Intellect
 - AM - Amplitude Modulated
+- AMIC - Analog Microphone
 - APLL - Analog Phase-Locked Loop
 - ASIC - Application-Specific Integrated Circuit
 - AWB - Automatic White Balance
@@ -44,6 +45,7 @@
 - DLAP - Deep Learning Acceleration Platform
 - DLL - Delay-Locked Loop
 - DMC - Dynamic Memory Controller
+- DMIC - Digital Microphone
 - DNR - Digital Noise Reduction
 - DNS - Domain Name Service
 - DPC - Dead Pixel Compensation
