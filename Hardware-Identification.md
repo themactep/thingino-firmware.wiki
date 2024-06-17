@@ -24,7 +24,7 @@ Leg number one is represented by an embossed or engraved depression.
 
 NOR chips used in IP cameras are EEPROM type 25 and have `25` in their model names: `W25Q64`, `MX25L128`, and so on.
 
-Numbers `64` and `128` refer to the size of the chip in megabits, which are converted to megabytes by dividing by 8: 64/8 = 8 megabytes, 128/8 = 16 megabytes.
+Numbers `64` and `128` refer to the size of the chip in megabits, which are converted to megabytes by dividing by eight: 64/8 = 8 megabytes, 128/8 = 16 megabytes.
 
 ### UART
 
