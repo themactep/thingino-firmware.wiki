@@ -89,6 +89,7 @@
 - IPC - IP Camera
 - IR - Infrared
 - ISP - Image Signal Processor
+- ISVP - Ingenic Smart Video Platform
 
 ### J
 
