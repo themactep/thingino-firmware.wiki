@@ -90,6 +90,7 @@
 - IR - Infrared
 - ISP - Image Signal Processor
 - ISVP - Ingenic Smart Video Platform
+- IVS - Intelligent Video System ( Movement Detection, algorithms, etc. )
 
 ### J
 
