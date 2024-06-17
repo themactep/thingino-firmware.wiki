@@ -95,6 +95,7 @@
 ### J
 
 - JPEG - Joint Photographic Experts Group (file format)
+- JZDL - A software module in MAGIK, used for AI inference accelleration
 
 ### L
 
@@ -103,7 +104,7 @@
 - LPLL - Linear Phase-Locked Loop
 
 ### M
-
+- MAGIK - Igenic's deep learning neural network development kit
 - MBR - Master Boot Record
 - MII - Media-Independent Interface
 - MIPI - Mobile Industry Processor Interface
