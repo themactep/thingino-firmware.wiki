@@ -1,5 +1,3 @@
-# Thingino Technical Information
-
 ## Customized U-Boot 2013.07
 
 Thingino leverages a customized version of U-Boot 2013.07, which includes numerous improvements designed to facilitate ease of use, compatibility, installation, and bug fixes. These enhancements are unique to Thingino and are not present in other firmwares unless they specifically use the Thingino U-Boot version. The customizations make the bootloader more robust and user-friendly, addressing specific needs and issues encountered in the Thingino environment.
