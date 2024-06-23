@@ -27,6 +27,14 @@ Thingino also uses a customized version of the Linux kernel 3.10.14. This kernel
 - **Vendor Kernel Bugs:** Addressed various bugs found in the vendor-provided kernel to enhance overall system stability.
 - **Enhanced Logging:** Improved logging mechanisms to provide more detailed and useful diagnostic information.
 
----
+## Open Source Repositories
 
-Thingino's customizations to both U-Boot 2013.07 and the Linux kernel 3.10.14 demonstrate a commitment to creating a robust and user-friendly system. These enhancements ensure better performance, greater compatibility, and a smoother user experience for all supported devices.
+The repositories for both the customized U-Boot and the Linux kernel are publicly available. All the changes and improvements made by Thingino are accessible for everyone to enjoy, use, and learn from. By sharing these repositories, Thingino encourages collaboration and continuous learning within the community.
+
+### Access the Repositories:
+- **U-Boot Repository:** [GitHub U-Boot Repository](https://github.com/gtxaspec/u-boot-ingenic)
+- **Linux Kernel Repository:** [GitHub Kernel Repository](https://github.com/gtxaspec/thingino-linux)
+
+## Contributions
+
+Thingino's customizations to both U-Boot 2013.07 and the Linux kernel 3.10.14 demonstrate a commitment to creating a robust and user-friendly system. These enhancements ensure better performance, greater compatibility, and a smoother user experience for all supported devices. With the open-source repositories, Thingino invites everyone to explore, contribute, and benefit from the advancements made in these critical components.
