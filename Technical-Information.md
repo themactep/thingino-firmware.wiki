@@ -18,7 +18,7 @@ Thingino also uses a customized version of the Linux kernel 3.10.14. This kernel
 - T30
 - T31
 
-### Improvements and Fixes:
+### Improvements and Fixes
 
 - **Driver Issues:** Numerous fixes have been applied to resolve driver-related problems, ensuring stable and reliable operation of hardware components.
 - **Vendor Kernel Bugs:** Addressed various bugs found in the vendor-provided kernel to enhance overall system stability.
