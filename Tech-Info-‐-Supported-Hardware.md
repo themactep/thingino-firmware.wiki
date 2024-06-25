@@ -190,3 +190,39 @@ Note: Not all sensors supported on all SOC models
 157. sp2305
 158. sp2307
 159. tp2850
+
+
+## Wireless Modules  
+
+**Broadcom**  
+1  AP6181  
+2. AP6212[a]
+  
+**Atheros**  
+3. ATH9k  
+
+**Altobeam**  
+4. ATBM6012B  
+5. ATBM6031  
+6. ATBM6032  
+7. ATBM6041  
+8. ATBM6441  
+
+**Mediatek**  
+9. MT7601  
+
+**Realtek**  
+10. RTL8188EU  
+11. RTL8188FTV  
+12. RTL8189ES  
+13. RTL8189FTV  
+14. RTL8192eu  
+15. RTL8733  
+
+**iComm Semiconductor**  
+16. SSV6x5x  
+17. SSV6xxx  
+
+**Sigmastar**  
+18. SSW101B  
+
