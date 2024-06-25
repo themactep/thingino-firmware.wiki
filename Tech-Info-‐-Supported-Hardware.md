@@ -1,4 +1,4 @@
-## Supported SOC Models:
+## Supported SOC Models
 
 Ingenic:
 
@@ -29,7 +29,7 @@ Ingenic:
 25. T31ZX
 26. T31XL
 
-## Supported Sensors:
+## Supported Sensors (Not all sensors available on all SOC models)
 
 1. ar0130
 2. ar0230
