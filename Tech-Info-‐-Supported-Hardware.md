@@ -29,7 +29,8 @@ Ingenic:
 25. T31ZX
 26. T31XL
 
-## Supported Sensors (Not all sensors supported on all SOC models)
+## Supported Sensors 
+Note: Not all sensors supported on all SOC models
 
 1. ar0130
 2. ar0230
