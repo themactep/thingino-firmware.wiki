@@ -5,7 +5,7 @@ Installing software on hardware devices can vary widely between different vendor
 Off the top of my head, I can think of the following methods to replace the stock firmware on your camera:
 
 - Desolder the flash chip and reprogram it in a programmer (requires a soldering station, programmer with adapter, soldering skills).
-- Use Ingenic Cloner and reprogram via USB port (requires a USB OTG port on the camera, USB cable with data lines).
+- Use [Ingenic USB Cloner](https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner) and reprogram via USB port (requires a USB OTG port on the camera, USB cable with data lines).
 - Use programming clip on the chip on the board and re-program in place (requires a programmer and a clip).
 - Use SD cart and replace firmware from U-Boot shell (requires SD card slot, UART connection, access to U-Boot shell).
 - Use [wz_mini_hacks](https://github.com/gtxaspec/wz_mini_hacks) and get creative (requires SD card slot).
