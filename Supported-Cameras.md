@@ -20,7 +20,7 @@ Some camera brands use a security method to protect their devices by embedding a
 
 2. **Firmware Signing**: The device's firmware is digitally signed by the manufacturer using a key that matches the secret key stored in the OTP area.  Only the vendor has this secret key.
 
-3. **Verification Process**: When the evice boots up, it checks the firmware's digital signature using the OTP key. If the firmware is signed correctly, the device will boot. If not, the device will not start, rendering it unusable.  Without the secret key, new firmware can not be created to use on the device.
+3. **Verification Process**: When the device boots up, it checks the firmware's digital signature using the OTP key. If the firmware is signed correctly, the device will boot. If not, the device will not start, rendering it unusable.  Without the secret key, new firmware can not be created to use on the device.
 
 #### Implications
 
