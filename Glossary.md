@@ -87,6 +87,7 @@
 - I2C - Inter-Integrated Circuit (serial protocol)
 - IC - Integrated Circuit
 - ICR - Infrared Cutfilter Removal
+- Immortal - Ingenic Zeratul T20 Platform code name
 - IMP - Ingenic Media Platform
 - IP - Internet Protocol
 - IPC - IP Camera
@@ -186,6 +187,7 @@
 - TPM - Trusted Platform Module
 - TPU - Tensor Processing Unit
 - TTL - Transistor-Transistor Logic
+- Turret - Closed Source Zeratul Bootloader (U-Boot)
 
 ### U
 
