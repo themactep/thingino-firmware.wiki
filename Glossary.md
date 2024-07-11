@@ -12,6 +12,7 @@
 - AI - Artificial Intellect
 - AM - Amplitude Modulated
 - AMIC - Analog Microphone
+- Archon - Ingenic Zeratul T31 Platform code name
 - APLL - Analog Phase-Locked Loop
 - ASIC - Application-Specific Integrated Circuit
 - AWB - Automatic White Balance
