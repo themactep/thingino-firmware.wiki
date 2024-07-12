@@ -3,7 +3,7 @@
 Ingenic:  
 
 **T10 (Mango):**  
-1. T10L  
+1․ T10L  
 2. T10N  
 3. T10A  
 
@@ -206,7 +206,7 @@ Note: Not all sensors supported on all SOC models
 ## Wireless Modules  
 
 **Broadcom**  
-1  AP6181  
+1․ AP6181  
 2. AP6212[a]
   
 **Atheros**  
