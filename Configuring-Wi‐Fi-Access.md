@@ -27,8 +27,6 @@ Check the DHCP leases on your router to find the IP address assigned to the came
 
 ### Wireless Credentials on an SD Card
 
-### Wireless Credentials on an SD Card
-
 Create an `uenv.txt` file on a blank FAT formatted SD card with the following content
 
 ```
