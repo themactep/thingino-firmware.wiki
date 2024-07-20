@@ -1,1 +1,0 @@
-This page will have info on the G2
