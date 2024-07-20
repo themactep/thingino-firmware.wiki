@@ -25,8 +25,8 @@ The UART can be found here:
 
 <img src="https://github.com/user-attachments/assets/25fc9137-381d-49f1-9af3-0ffdf1bebeb3" width="400">
 
-To flash Thingino we can use the stock UBoot loader.  However, this vendor decided to remove that commands that would
-allow us to access the FAT file system.  For this reason, we need to write the as a raw sequence of blocks onto an
+To flash Thingino we can use the stock UBoot loader.  However, this vendor decided to remove the commands that would
+allow us to access the FAT file system.  For this reason, we need to write the image as a raw sequence of blocks onto an
 empty SD card, using the following steps. **Verify first that your SD card is in `/dev/sda` and not elsewhere**!
 ```
 wget https://github.com/themactep/thingino-firmware/releases/download/firmware/thingino-galayou_g2_t23n.bin
@@ -35,10 +35,11 @@ sudo dd seek=16 bs=512 if=thingino-galayou_g2_t23n.bin of=/dev/sda oflag=direct 
 This will write the 8MB image at offset 16 to the device (the offset is chosen so that the partition table is kept intact.)
 This will destroy any filesystem on the SD card.
 
-In step 1 insert the SD card into the card (ideally with it turned off).  If the camera is on while a card is inserted,
-it will try to mount it (which in this case will fail since the FAT filesystem was destroy).
+In step 1 insert the SD card into the camera (ideally with the camera turned off).  If the camera is on and running the
+stock firmware while a card is inserted, it will try to mount it (which in this case will fail since the FAT filesystem was destroyed).
 
-Now attach a terminal program (`screen` or `minicom`, as described under [[UART Commands|UART-Connection#commands-for-various-terminal-programs-with-session-logging]]) and turn on the device.  When you see a message hit any key.  You should see:
+Now attach a terminal program to your UART adapter (`screen` or `minicom`, as described under [[UART Commands|UART-Connection#commands-for-various-terminal-programs-with-session-logging]]) and turn on the camera.  When you see a message hit any key.  
+You would see:
 ```
 U-Boot SPL 2013.07 (Nov 18 2023 - 10:39:44)
 Board info: T23N
@@ -88,7 +89,7 @@ High Capacity: No
 Capacity: 121 MiB
 Bus Width: 1-bit
 ```
-Now you're reading to read the firmware from the SD card into RAM:
+Now you're ready to read the firmware from the SD card into RAM. We pick `0x82000000` as a free address.
 ```
 isvp_t23# mmc read 0x82000000 0x10 0x4000
 
