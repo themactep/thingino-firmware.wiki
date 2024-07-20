@@ -19,11 +19,136 @@ with Qiling's user mode emulation to determine the information above, in combina
 
 Unfortunately, this requires that the device be opened in order to install Thingino. Either in-circuit flashing can be attempted, or a UART connection must be made.
 
-## UART
+## Installation via UART + SDCard
 
 The UART can be found here:
 
 <img src="https://github.com/user-attachments/assets/25fc9137-381d-49f1-9af3-0ffdf1bebeb3" width="400">
+
+To flash Thingino we can use the stock UBoot loader.  However, this vendor decided to remove that commands that would
+allow us to access the FAT file system.  For this reason, we need to write the as a raw sequence of blocks onto an
+empty SD card, using the following steps. **Verify first that your SD card is in `/dev/sda` and not elsewhere**!
+```
+wget https://github.com/themactep/thingino-firmware/releases/download/firmware/thingino-galayou_g2_t23n.bin
+sudo dd seek=16 bs=512 if=thingino-galayou_g2_t23n.bin of=/dev/sda oflag=direct conv=fsync
+```
+This will write the 8MB image at offset 16 to the device (the offset is chosen so that the partition table is kept intact.)
+This will destroy any filesystem on the SD card.
+
+In step 1 insert the SD card into the card (ideally with it turned off).  If the camera is on while a card is inserted,
+it will try to mount it (which in this case will fail since the FAT filesystem was destroy).
+
+Now attach a terminal program (`screen` or `minicom`, as described under [[UART Commands|UART-Connection#commands-for-various-terminal-programs-with-session-logging]]) and turn on the device.  When you see a message hit any key.  You should see:
+```
+U-Boot SPL 2013.07 (Nov 18 2023 - 10:39:44)
+Board info: T23N
+
+apll_freq = 1188000000 
+mpll_freq = 1200000000 
+sdram init start
+DDR clk rate 600000000
+image entry point: 0x80100000
+
+
+U-Boot 2013.07 (Nov 18 2023 - 10:39:44)
+
+Board: ISVP (Ingenic XBurst T23 SoC)
+DRAM:  64 MiB
+Top of RAM usable for U-Boot at: 84000000
+Reserving 215k for U-Boot at: 83fc8000
+Reserving 32784k for malloc() at: 81fc4000
+Reserving 32 Bytes for Board Info at: 81fc3fe0
+Reserving 124 Bytes for Global Data at: 81fc3f64
+Reserving 128k for boot params() at: 81fa3f64
+Stack Pointer at: 81fa3f48
+Now running in RAM - U-Boot at: 83fc8000
+MMC:   msc: 0
+the manufacturer 85
+SF: Detected P25Q64H
+
+In:    serial
+Out:   serial
+Err:   serial
+Net:   ====>PHY not found!Jz4775-9161
+Hit any key to stop autoboot:  0 
+isvp_t23# 
+```
+Run `mmc rescan` and `mmcinfo` to make sure your card is recognized.
+```
+isvp_t23# mmc rescan
+isvp_t23# mmcinfo
+Device: msc
+Manufacturer ID: c8
+OEM: 55aa
+Name: APPSD 
+Tran Speed: 50000000
+Rd Block Len: 512
+SD version 2.0
+High Capacity: No
+Capacity: 121 MiB
+Bus Width: 1-bit
+```
+Now you're reading to read the firmware from the SD card into RAM:
+```
+isvp_t23# mmc read 0x82000000 0x10 0x4000
+
+MMC read: dev # 0, block # 16, count 16384 ... 16384 blocks read: OK
+```
+This will read `0x4000` (16384) sectors of size 512 into RAM at address `0x82000000`, starting at sector `0x10` (16).
+Verify that the data was read correctly by looking at the first eight words using `md`:
+```
+isvp_t23# md 0x82000000 8
+82000000: 03040506 55aa5502 00001daa 00003200    .....U.U.....2..
+82000010: 00000000 00000000 00000000 00000000    ................
+```
+Now you're ready to write this block of data to the flash.
+First, check that the flash is recognized with `sf probe 0`. You should see
+```
+isvp_t23# sf probe 0
+the manufacturer 85
+SF: Detected P25Q64H
+
+--->probe spend 4 ms
+```
+Then, erase the flash:
+```
+isvp_t23# sf erase 0x0 0x800000
+SF: 8388608 bytes @ 0x0 Erased: OK
+--->erase spend 278 ms
+```
+Now write the new image to the flash (takes 50s in this example):
+```
+isvp_t23# sf write 0x82000000 0x0 0x800000
+SF: 8388608 bytes @ 0x0 Written: OK
+--->write spend 51612 ms
+```
+Now type `reset` and the device should reboot into Thingino.
+You'll see it reboot twice before going into portal mode; see [[instructions here|Configuring-Wi‐Fi-Access#captive-portal]].
+
+Then, your Thingino should be on your network. If your router respects DHCP requested IP addresses, and if `192.168.1.10` is unused, it might be there. If not, get the IP address either from your router or log in as root and check `ip a`.
+
+Two steps remain which you can do via the WebUI:
+
+- Under Settings -> IMP Control, flip the image horizontally and vertically:
+
+![image](https://github.com/user-attachments/assets/541eefde-d94f-4888-adf7-c78821b49db7)
+
+- Under Settings -> Time, set your Timezone and reboot.
+
+Finally, you can remove the serial and log into the camera:
+```
+$ ssh root@192.168.1.10
+root@192.168.1.10's password: 
+
+  \\   _______ _     _ _____ __   _  ______ _____ __   _  _____
+  )\\     |    |_____|   |   | \  | |  ____   |   | \  | |     |
+ (  /     |    |     | __|__ |  \_| |_____| __|__ |  \_| |_____|
+ / /
+       galayou_g2_t23n
+       master+aa093d1, 2024-07-19 23:13:50 -0700
+
+[root@ing-galayou-g2-00cc ~]# 
+```
 
 ## In-circuit flashing
 
