@@ -1,4 +1,4 @@
-This page reflects some notes from the development of Thingino for devices sold under the Galayou G2 brand. It is accurate as of July 2024.
+This page reflects some notes from the development of Thingino for devices sold under the [Galayou G2](https://www.galayou-store.com) brand. It is accurate as of July 2024.
 
 The Galayou G2 comes in 2 variations. One uses a T31LC SoC and the 
 other a T23N SoC.  This page discusses only the T23N variant.
@@ -15,7 +15,7 @@ on the FAT partition of a SD card.  The format of these files appears to be:
 
 It appears to be using some kind of HMAC algorithm, perhaps a variation of HMAC-RS256.  
 There is also a program `/app/bin/update` whose purpose is to allow firmware updates from user mode. This program was reverse engineered
-with Qiling's user mode emulation to determine the information above, in combination with Ghidra.
+with [Qiling's user mode emulation to determine the information above](https://gist.github.com/godmar/bf05db4e6e014977ae3f4351d057c36d), in combination with [Ghidra](https://ghidra-sre.org/).
 
 Unfortunately, these facts require that the device must be opened in order to install Thingino. 
 Either in-circuit flashing of the flash chip can be attempted, or a UART connection must be made. Both will be explained in turn.
