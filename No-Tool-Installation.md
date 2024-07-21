@@ -4,6 +4,12 @@ Certain cameras allow the installation by leveraging the vendor's firmware updat
 Be aware that this process may be changed by the vendor, so there's no guarantee that this method will continue to work.  
 Nevertheless, we share instructions for certain devices.
 
+## Verifying the SoC Model from Connado D1
+
+![D1](https://github.com/user-attachments/assets/80766e30-c062-45f7-96e8-506066560639)
+
+To verify which of the known SoCs was used in the Cinnado D1 the case needs to be opened. The case is divided into two parts and the upper case is clipped into the bootom. You don´t need to unscrew your camera. Carefully remove the upper case perhaps with a small tool. After that you can adjust the camera to see the board and which chipset has been used.
+
 ## Cinnado D1 based on T23N SoC
 
 - last tested: 2024/7/21
