@@ -1,3 +1,13 @@
+### Thingino Firmware Support for Ingenic XBurst1 SoCs
+
+Thingino firmware currently supports devices using Ingenic XBurst1-based System-on-Chips (SoCs). For a detailed list of supported chip models, please refer to the [Supported Hardware wiki article](https://github.com/themactep/thingino-firmware/wiki/Tech-Info-%E2%80%90-Supported-Hardware).
+
+### Broad Compatibility
+
+Even if your specific device is not listed, there is a high likelihood that Thingino can support it. This is because Thingino firmware is designed to be highly adaptable. While a specific configuration profile for your device might not exist, the firmware can still be tailored to meet the requirements of your hardware. The reason your device may not be listed as supported is probably that we don't yet have the hardware on hand to test. If you have a device in mind that you would like to make work with Thingino but do not have the skills to do it yourself, please consider donating a copy of such a device to the project.
+
+### Porting
+
 Porting Thingino to a new camera is relatively easy.
 
 In our repo, we have what we call **modules**, starter firmware files designed to support a certain set of core elements: SoC, image sensor, and either a wireless module or Ethernet for networking. Such a file is not a complete **camera firmware**, but it would allow you to start your project and boot into thingino linux for further investigation.
