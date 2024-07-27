@@ -26,8 +26,10 @@ We recommend to use [tinyCam Monitor Pro](https://tinycammonitor.com/).
 ### Can Thingino run on this unsupported camera?
 
 If the camera in question has an Ingenic SoC, there is a good chance that Thingino can run on it.
-You can try to convert it using one of the prebuild module firmware files or build a new one yourself.
-Donate such a camera to the project to speed up the process.
+You can try to convert it using one of the prebuilt module firmware files or build a new one yourself.
+Donate such a camera to the project to speed up the process!  
+
+See our complete table of [Supported Hardware](https://github.com/themactep/thingino-firmware/wiki/Tech-Info-%E2%80%90-Supported-Hardware).
 
 ### Is Thingino a fork of OpenIPC?
 
