@@ -1,6 +1,7 @@
 ### What is the default login?
 
 The default login is _root_ with the password _root_. 
+The default streaming user is _thingino_ with the password _thingino_. This can be changed in /etc/prudynt.cfg
 
 
 ### How to reset the root password?
