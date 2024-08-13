@@ -34,6 +34,9 @@ The **Config** button should reappear.
 
 ![](https://thingino.com/a/cloner-0-5.png)
 
+> [!IMPORTANT]  
+> The options described in the screenshots will not match if you did not load the `cloner_profiles.ingenic` bundle as outlined in the previous steps.
+
 Click the **Config** button in the top-right corner.
 
 In the **Config** window, under the **INFO** tab, access various configuration menus.
