@@ -77,7 +77,8 @@ Once you are ready to begin, short-circuit pins 5 and 6 of the flash chip with a
 
 Short pins 5 and 6 ON THE FLASH CHIP, not SoC or any other chip, use the photos as a reference, as described in this document.
 
-__Do not try to short-circuit any random chip! It will most likely burn your camera circuit.__
+> [!CAUTION]
+> __Do not try to short-circuit any random chip! It will most likely burn your camera circuit.__
 
 ![](https://thingino.com/a/flash-chip-short.png)
 
