@@ -45,7 +45,7 @@ mount -t debugfs none /sys/kernel/debug; cat /sys/kernel/debug/gpio
 ```
 
 > [!NOTE]  
-> You may encounter a device where debugfs is disabled. As a result, viewing the GPIO map using /sys/kernel/debug/gpio won't be possible. In such cases, you'll need to identify GPIOs using alternative methods, such as decompiling and analyzing driver modules.
+> You may encounter a device where debugfs is disabled. As a result, viewing the GPIO map using `/sys/kernel/debug/gpio` won't be possible. In such cases, you'll need to identify GPIOs using alternative methods, such as decompiling and analyzing driver modules.
 
 This is your GPIO map. You will need it.
 
