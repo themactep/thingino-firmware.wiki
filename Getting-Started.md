@@ -28,7 +28,7 @@ Once you have your device, there are several methods to install Thingino dependi
 **c. Install via Chip Flash Programmer:**
    - For advanced users, or if other installation methods are not feasible, you can use a chip flash programmer to install Thingino. This method requires disassembling the device and connecting a programmer to the device's flash chip. It’s recommended for users with experience in hardware programming.
 
-### 3. How to Access Your Camera Running Thingino
+### How to Access Your Camera Running Thingino
 
 After successfully installing Thingino, you can access your camera through various methods:
 
