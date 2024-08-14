@@ -30,7 +30,7 @@ Once you have your device, there are several methods to install Thingino dependi
 
 ### How to Access Your Camera Running Thingino
 
-After successfully installing Thingino, you can access your camera through various methods:
+After successfully installing Thingino, you can access your camera through various methods after completing [Network Setup](https://github.com/themactep/thingino-firmware/wiki/Configuring-Wi%E2%80%90Fi-Access):
 
 **a. Via RTSP:**
    - Thingino supports RTSP (Real-Time Streaming Protocol), allowing you to stream video from your camera to any RTSP-compatible player or software. The RTSP stream URL can be found in the camera's preview page after installation.
