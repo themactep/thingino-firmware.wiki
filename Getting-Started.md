@@ -10,7 +10,7 @@ When selecting a device to use with Thingino, consider the following factors:
    - **Doorbell Cameras:** If you need a smart doorbell with camera functionality, look for doorbell camera models that are compatible with Thingino.
 
 **b. Confirmed Working Devices:**
-   - Visit [Thingino.com](https://thingino.com) for a list of devices that have been tested and confirmed to work with Thingino. This list is regularly updated based on community feedback and internal testing.
+   - Visit [Thingino.com](https://thingino.com) for a list of devices that have been thoroughly tested and confirmed to work with Thingino. This list is regularly updated based on community feedback and internal testing.
 
 **c. Choosing Your Own Ingenic-Based Device:**
    - If you choose to use a device that isn’t listed on Thingino.com, ensure it features an Ingenic processor, as Thingino is optimized for Ingenic-based devices commonly found in many affordable IP cameras. Before making a purchase, review the device’s specifications or consult the community to verify compatibility. Be prepared to undertake tasks such as disassembling the device, photographing and documenting the PCB, connecting to UART ports to access boot logs, and dumping the firmware. For detailed instructions, refer to the porting guide.
