@@ -1,4 +1,4 @@
-### Choosing Which Device to Purchase to Work with Thingino
+### How to Choose a Compatible Device for Thingino
 
 When selecting a device to use with Thingino, consider the following factors:
 
