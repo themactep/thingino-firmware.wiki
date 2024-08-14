@@ -1,6 +1,7 @@
 Thingino supports a variety of Wyze-branded devices.  
 
-However, beginning with the Wyze Cam Pan 3, Wyze has implemented secure boot on their SoC chips. For more details, please refer to the [Secure Boot](https://github.com/themactep/thingino-firmware/wiki/Supported-Cameras#secure-boot-and-camera-soc-security) section.  
+> [!CAUTION]
+> Beginning with the Wyze Cam Pan 3, Wyze has implemented secure boot on their SoC chips. For more details, please refer to the [Secure Boot](https://github.com/themactep/thingino-firmware/wiki/Supported-Cameras#secure-boot-and-camera-soc-security) section.  
 
 We have personally tested the following devices and can confirm their functionality. The documentation provided below is for reference:
 
