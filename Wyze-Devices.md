@@ -6,8 +6,6 @@ We have personally tested the following devices and can confirm their functional
 
 ### Device Info
 
-Hardware Documentation:
-
 | MODEL     | FCC ID         | PCB VER                           |  SoC  | WIFI             | MAC PREFIX |
 |-----------|----------------|-----------------------------------|-------|------------------|------------|
 | WYZEC2    | 2ANJHWYZEC2    | 2019-06-38                        | T20X  | SDIO: RTL8189FTV | 2C:AA:8E   |
