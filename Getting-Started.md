@@ -1,7 +1,7 @@
 ### How to Choose a Compatible Device for Thingino
 
 > [!IMPORTANT]
-> Thingino is a DIY project that may require disassembly and some advanced computer skills. While the developers strive to ensure that all procedures and software are safe, reliable, and as user-friendly as possible, users should be prepared for the technical nature of the project. It’s important to be aware that, in rare cases, unforeseen circumstances could lead to device damage or corruption. As such, users should proceed with caution and be prepared for potential challenges.
+> Thingino is a DIY project that may require disassembly and some advanced computer skills. While the developers strive to ensure that all procedures and software are safe, reliable, and as user-friendly as possible, users should be prepared for the technical nature of the project. It’s important to be aware that, in rare cases, unforeseen circumstances could lead to device damage or corruption. As such, users should proceed with caution and be preparehttps://github.com/themactep/thingino-firmware/wiki/Porting-Guided for potential challenges.
 
 When selecting a device to use with Thingino, consider the following factors:
 
@@ -16,7 +16,7 @@ When selecting a device to use with Thingino, consider the following factors:
    - Visit [Thingino.com](https://thingino.com) for a list of devices that have been thoroughly tested and confirmed to work with Thingino. This list is regularly updated based on community feedback and internal testing.
 
 **c. Choosing Your Own Ingenic-Based Device:**
-   - If you choose to use a device that isn’t listed on Thingino.com, ensure it features an Ingenic processor, as Thingino is optimized for Ingenic-based devices commonly found in many affordable IP cameras. Before making a purchase, review the device’s specifications or consult the community to verify compatibility. Be prepared to undertake tasks such as disassembling the device, photographing and documenting the PCB, connecting to UART ports to access boot logs, and dumping the firmware. For detailed instructions, refer to the porting guide.
+   - If you choose to use a device that isn’t listed on Thingino.com, ensure it features an Ingenic processor, as Thingino is optimized for Ingenic-based devices commonly found in many affordable IP cameras. Before making a purchase, review the device’s specifications or consult the community to verify compatibility. Be prepared to undertake tasks such as disassembling the device, photographing and documenting the PCB, connecting to UART ports to access boot logs, and dumping the firmware. For detailed instructions, refer to the [porting guide.](https://github.com/themactep/thingino-firmware/wiki/Porting-Guide).
 
 ### Determining How to Install Thingino
 
