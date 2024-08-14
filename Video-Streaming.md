@@ -2,9 +2,9 @@
 
 Thingino provides several video streaming endpoints that you can use to access your camera feeds:
 
-**RTSP Endpoints:**
-- **1080p Feed:** `rtsp://user:password@ip/ch0`
-- **360p Feed:** `rtsp://user:password@ip/ch1`
+**Default RTSP Endpoints:**
+- **1080p Feed:** `rtsp://thingino:thingino@ip/ch0`
+- **360p Feed:** `rtsp://thingino:thingino@ip/ch1`
 
 You can adjust video settings by editing the configuration file located at `/etc/prudynt.conf`.
 
@@ -19,3 +19,11 @@ Thingino also supports ONVIF for integrating with network video recorders (NVRs)
 - **Port:** `80`
 
 To modify the ONVIF settings, you can edit the configuration file located at `/etc/onvif.conf`.
+
+**Still Image Snapshot:**
+
+You can capture a still image snapshot from your camera using the following URL:
+
+`http://ip/cgi-bin/image.cgi`
+
+Replace `ip` with the actual IP address of your camera.
