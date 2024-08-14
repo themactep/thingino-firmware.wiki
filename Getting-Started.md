@@ -1,4 +1,4 @@
-### 1. Choosing Which Device to Purchase to Work with Thingino
+### Choosing Which Device to Purchase to Work with Thingino
 
 When selecting a device to use with Thingino, consider the following factors:
 
@@ -15,7 +15,7 @@ When selecting a device to use with Thingino, consider the following factors:
 **c. Choosing Your Own Ingenic-Based Device:**
    - If you choose to use a device that isn’t listed on Thingino.com, ensure it features an Ingenic processor, as Thingino is optimized for Ingenic-based devices commonly found in many affordable IP cameras. Before making a purchase, review the device’s specifications or consult the community to verify compatibility. Be prepared to undertake tasks such as disassembling the device, photographing and documenting the PCB, connecting to UART ports to access boot logs, and dumping the firmware. For detailed instructions, refer to the porting guide.
 
-### 2. Determining How to Install Thingino
+### Determining How to Install Thingino
 
 Once you have your device, there are several methods to install Thingino depending on your device's capabilities:
 
