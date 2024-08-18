@@ -8,12 +8,13 @@ Instead, we build a firmware which is nicely tailored to the targeted hardware, 
 
 Thingino is young but develops fast. You should expect frequent updates, exciting new features, and occasional breaking changes.
 
-Thingino uses a custom version of [prudynt][1] as a go-to streamer while working on its own fully open modular solution - [Raptor][2].
+Thingino uses a custom version of [prudyhttps://github.com/themactep/thingino-firmware/wiki/Getting-Startednt][1] as a go-to streamer while working on its own fully open modular solution - [Raptor][2].
 
 For more details on our project philosophy, please see the [Project Philosophy](https://github.com/themactep/thingino-firmware/wiki/Project-Philosophy) page.
 
 Please join our [Telegram channel][3] and [Discord server][4] for realtime conversation with developers and users of the firmware. 
 
+New users can begin by visiting the [[Getting Started|getting-started]] entry.  
 
 [1]: https://github.com/gtxaspec/prudynt-t
 [2]: https://github.com/gtxaspec/raptor
