@@ -39,15 +39,15 @@ Enter **_!@#_** (_exclamation mark_, _"at" symbol_, _number sign_) as the passwo
 
 ![](https://thingino.com/a/cloner-0-4.png)
 
-The **Config** button should now appear.
-
-![](https://thingino.com/a/cloner-0-5.png)
+The **Config** button should now appear in the main screen.
 
 > [!IMPORTANT]  
 > The options described in the screenshots will not match if you did not load the `cloner_profiles.ingenic` bundle as outlined in the previous steps.
 
 ## Cloner configuration
 Click the **Config** button in the top-right corner.
+
+![](https://thingino.com/a/cloner-0-5.png)
 
 In the **Config** window, under the **INFO** tab, access various configuration menus.
 
