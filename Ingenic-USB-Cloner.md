@@ -87,7 +87,8 @@ Click **Save** button to return to the main screen.
 
 Click **Start** button on the main screen.
 
-![](https://thingino.com/a/cloner-0-11.png)
+![](https://github.com/user-attachments/assets/53da8e51-4263-45a9-80b5-6729e0126036)
+
 
 Plug the USB cable into the device, leaving the other end unplugged.
 
@@ -123,3 +124,4 @@ Carefully follow these steps to ensure the Cloner application is set up correctl
 
 ====
 ![cloner writer full profile](https://thingino.com/a/cloner-0-7.png)
+![](https://thingino.com/a/cloner-0-11.png)
