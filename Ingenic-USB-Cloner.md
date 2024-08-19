@@ -61,14 +61,15 @@ In the **Platform** dropdown menu, select _T_. Choose the appropriate SOC versio
 > [!WARNING]  
 > We **strongly recommend** using Cloner to create a **full backup** of the existing stock firmware. This is an essential step if you ever need to restore the original functionality or analyze the stock firmware for compatibility.
 
-In the **Board** dropdown menu, choose the appropriate backup operation based on your device's flash chip size. The available options are 8MB, 16MB, and 32MB.
+In the **Board** dropdown menu, choose the appropriate _**reader**_ operation based on your device's flash chip size. The available options are 8MB, 16MB, and 32MB.
 
 For the example below, we will select: _sfc_nor_reader_16M.cfg_ for the specific SoC.
 
 ![](https://github.com/user-attachments/assets/ced87cec-5ae5-407f-ad43-a4f5d89bcf0f)
 
+Click the **Save** button to save your choice and return to the main menu.
 
-![](https://thingino.com/a/cloner-0-7.png)
+### Writer operations
 
 On the **POLICY** tab, click "..." (_three dot_) button in the setting column and select the firmware image file you want to write.
 
@@ -114,3 +115,7 @@ Once all progress bars turn green, the operations are complete.
 Carefully follow these steps to ensure the Cloner application is set up correctly and operates as expected.
 
 [Quick Guide PDF](https://thingino.com/dl/USBCloner_The_Burn_tool_Quick_Guide.pdf)
+
+
+====
+![cloner writer full profile](https://thingino.com/a/cloner-0-7.png)
