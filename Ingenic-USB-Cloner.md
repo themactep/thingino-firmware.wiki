@@ -15,6 +15,8 @@ Navigate to the `cloner-2.5.xx-ubuntu_alpha` directory, with "xx" indicating you
 
 Create a folder named `0_Firmware_Root` inside the Cloner directory.
 
+![](https://github.com/user-attachments/assets/28584a28-394c-47ac-9fd7-14b8e9120be3)
+
 > [!CAUTION]
 > The `0_Firmware_Root` directory **MUST** be created and correctly named to ensure backups are completed successfully.  
 
