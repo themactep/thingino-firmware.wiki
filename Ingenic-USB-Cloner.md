@@ -6,7 +6,7 @@ This guide provides step-by-step instructions for completing a full backup and w
 
 ## Downloading Cloner  
 > [!TIP]
-> For better success and compatibility, we suggest using the Linux version of Cloner.
+> For better success and compatibility, we strongly recommend using the Linux version of Ingenic USB Cloner.
 
 Download the Cloner application for your operating system using the links below. Extract the program to a working directory on your computer.
 
