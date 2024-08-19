@@ -28,7 +28,10 @@ or [from here](https://github.com/gtxaspec/ingenic-cloner-profiles/releases/down
 Click **Load Image** and select the downloaded `cloner_profiles.ingenic` file.
  
 ![](https://thingino.com/a/cloner-0-2.png)
-**2**
+
+> [!IMPORTANT]  
+> The options described in the screenshots will not match if you did not load the `cloner_profiles.ingenic` bundle as outlined in the previous steps.
+
 ## Enable configuration mode  
 
 Change the **Lock Level** from **2**, to **0**
@@ -38,9 +41,6 @@ Change the **Lock Level** from **2**, to **0**
 Enter **_!@#_** (_exclamation mark_, _"at" symbol_, _number sign_) as the password.  Click OK.
 
 ![](https://thingino.com/a/cloner-0-4.png)
-
-> [!IMPORTANT]  
-> The options described in the screenshots will not match if you did not load the `cloner_profiles.ingenic` bundle as outlined in the previous steps.
 
 ## Cloner configuration
 
