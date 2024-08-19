@@ -91,6 +91,8 @@ Click **Save** button to return to the main screen.
 
 Click **Start** button on the main screen.
 
+![image](https://github.com/user-attachments/assets/af05e268-060d-4ccc-aea1-d9a047302e2f)
+
 At this stage, ensure your device is unplugged from your computer.
 
 Connect the USB cable to the device, but leave the other end disconnected.
