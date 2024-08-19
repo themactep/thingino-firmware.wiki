@@ -44,9 +44,7 @@ Enter **_!@#_** (_exclamation mark_, _"at" symbol_, _number sign_) as the passwo
 
 ## Cloner configuration
 
-The **Config** button should now appear in the main screen.
-
-Click the **Config** button in the top-right corner.
+After entering the password in the previous step, the **Config** button should now appear in the main screen. Click the **Config** button in the top-right corner.
 
 ![](https://thingino.com/a/cloner-0-5.png)
 
