@@ -56,7 +56,10 @@ In the **Platform** dropdown menu, select _T_. Choose the appropriate SOC versio
 
 ## Cloner Function Setup
 
-### backup
+### Backup
+
+> [!WARNING]  
+> We **strongly recommend** using Cloner to create a **full backup** of the existing stock firmware. This is an essential step if you ever need to restore the original functionality or analyze the stock firmware for compatibility.
 
 In the **Board** dropdown menu, select the relevant operation: _sfc_nor_writer_full.cfg_ for the selected SoC.
 
