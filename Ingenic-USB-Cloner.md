@@ -2,12 +2,15 @@ The Ingenic USB Cloner application is a PC side utility that interfaces with the
 By placing the SOC into "USB-Boot" mode, you are able to use the Ingenic USB Cloner to directly flash the firmware chip
 without physically removing, or interfacing to the flash chip.
 
+> [!TIP]
+> For better success and compatibility, we suggest using the Linux version of Cloner.
+
 ## Downloading Cloner  
 
 Download Cloner bundle for your operating system using the links below. Extract the bundle to a working directory on your computer.
 
-- [Ingenic Cloner for Linux](https://thingino.com/dl/cloner-2.5.43-ubuntu_alpha_thingino.tar.gz) (recommended)
-- [Ingenic Cloner for Windows](https://thingino.com/dl/cloner-2.5.43-windows_alpha_thingino.zip) (not recommended)
+- [Ingenic Cloner for Linux](https://thingino.com/dl/cloner-2.5.43-ubuntu_alpha_thingino.tar.gz)
+- [Ingenic Cloner for Windows](https://thingino.com/dl/cloner-2.5.43-windows_alpha_thingino.zip)
 
 Navigate to the `cloner-2.5.xx-ubuntu_alpha` directory, with "xx" indicating your downloaded version of Cloner.
 
