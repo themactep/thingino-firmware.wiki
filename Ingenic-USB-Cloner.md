@@ -77,10 +77,10 @@ You may now begin [[the backup operation.|ingenic-usb-cloner#starting-cloner-ope
 
 ### Writing Firmware
 
-In the **Board** dropdown menu, choose the appropriate _**writer**_ operation based on your desired needs. The available options are:
-**_sfc_nor_writer.cfg**: for writing individual partitions
-or 
-**_sfc_nor_writer_full.cfg**: for writing full firmware images
+In the **Board** dropdown menu, select the appropriate _**writer**_ operation based on your specific needs. The available options are:
+
+- **_sfc_nor_writer.cfg**: for writing individual partitions  
+- **_sfc_nor_writer_full.cfg**: for writing full firmware images
 
 ![cloner writer full profile](https://thingino.com/a/cloner-0-7.png)
 
@@ -132,7 +132,4 @@ Once all progress bars turn green, the operations are complete.
 
 Carefully follow these steps to ensure the Cloner application is set up correctly and operates as expected.
 
-[Quick Guide PDF](https://thingino.com/dl/USBCloner_The_Burn_tool_Quick_Guide.pdf)
-
-====
-![](https://thingino.com/a/cloner-0-11.png)
+Vendor Documentation: [Quick Guide PDF](https://thingino.com/dl/USBCloner_The_Burn_tool_Quick_Guide.pdf)
