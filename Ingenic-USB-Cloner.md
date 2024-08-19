@@ -54,6 +54,8 @@ In the **Platform** dropdown menu, select _T_. Choose the appropriate SOC versio
 
 ![](https://thingino.com/a/cloner-0-6.png)
 
+From here, the next steps would be either performing a [[backup|Ingenic-USB-Cloner#backup]], or [[writing firmware|Ingenic-USB-Cloner#writing-firmware]]
+
 ## Cloner Function Setup
 
 ### Backup
