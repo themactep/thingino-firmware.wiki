@@ -138,4 +138,8 @@ Once the device is recognized, the progress bars will change from purple to gree
 
 Carefully follow these steps to ensure the Cloner application is set up correctly and operates as expected.
 
-Vendor Documentation: [Quick Guide PDF](https://thingino.com/dl/USBCloner_The_Burn_tool_Quick_Guide.pdf)
+## Vendor Documentation
+
+Refer to the vendor documentation for additional in-depth information.  
+
+[Quick Guide PDF](https://thingino.com/dl/USBCloner_The_Burn_tool_Quick_Guide.pdf)
