@@ -1,5 +1,3 @@
-### Thingino Features
-
 Thingino is packed with features that make it a versatile and powerful platform for managing your devices. Below is a comprehensive list of the key features that Thingino offers:
 
 #### Standard Embedded Linux Environment
