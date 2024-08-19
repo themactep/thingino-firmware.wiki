@@ -71,7 +71,7 @@ For the example below, we will select: _sfc_nor_reader_16M.cfg_ for the specific
 
 Click the **Save** button to save your choice and return to the main menu.
 
-![](https://github.com/user-attachments/assets/53da8e51-4263-45a9-80b5-6729e0126036)
+![](https://github.com/user-attachments/assets/a5db14c8-b688-4f52-a3b2-af1fb63d9b14)
 
 You may now begin [[the backup operation.|ingenic-usb-cloner#starting-cloner-operations]]
 
