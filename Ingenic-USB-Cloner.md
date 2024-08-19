@@ -2,6 +2,8 @@ The Ingenic USB Cloner application is a PC side utility that interfaces with the
 By placing the SOC into "USB-Boot" mode, you are able to use the Ingenic USB Cloner to directly flash the firmware chip
 without physically removing, or interfacing to the flash chip.
 
+## Downloading Cloner  
+
 Download Cloner bundle for your operating system using the links below. Extract the bundle to a working directory on your computer.
 
 - [Ingenic Cloner for Linux](https://thingino.com/dl/cloner-2.5.43-ubuntu_alpha_thingino.tar.gz) (recommended)
@@ -15,11 +17,15 @@ Open the Cloner application. Ensure you are using version 2.5.43 for compatibili
 
 ![](https://thingino.com/a/cloner-0-1.png)
 
-- Download extra configuration files [from here](https://thingino.com/dl/cloner_profiles.ingenic)
+## Installing configuration bundle 
+
+- Download the configuration bundle [from here](https://thingino.com/dl/cloner_profiles.ingenic)
 or [from here](https://github.com/gtxaspec/ingenic-cloner-profiles/releases/download/latest/cloner_profiles.ingenic).
 
 Click "Load Image" and select the downloaded `cloner_profiles.ingenic` file.
 
+## Enable configuration mode  
+ 
 ![](https://thingino.com/a/cloner-0-2.png)
 
 If the lock level became "2", change it back to "0".
