@@ -73,7 +73,7 @@ Click the **Save** button to save your choice and return to the main menu.
 
 You may now begin [[the backup operation.|ingenic-usb-cloner#starting-cloner-operations]]
 
-### Writer operations
+### Writing Firmware
 
 On the **POLICY** tab, click "..." (_three dot_) button in the setting column and select the firmware image file you want to write.
 
