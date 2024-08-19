@@ -29,8 +29,7 @@ Open the Cloner application. Ensure you are using version 2.5.43 for compatibili
 
 ## Installing configuration bundle 
 
-- Download the configuration bundle [from here](https://thingino.com/dl/cloner_profiles.ingenic)
-or [from here](https://github.com/gtxaspec/ingenic-cloner-profiles/releases/download/latest/cloner_profiles.ingenic).
+- Download the latest configuration bundle [from here](https://github.com/gtxaspec/ingenic-cloner-profiles/releases/download/latest/cloner_profiles.ingenic).
 
 Click **Load Image** and select the downloaded `cloner_profiles.ingenic` file.
  
