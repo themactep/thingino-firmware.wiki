@@ -61,7 +61,12 @@ In the **Platform** dropdown menu, select _T_. Choose the appropriate SOC versio
 > [!WARNING]  
 > We **strongly recommend** using Cloner to create a **full backup** of the existing stock firmware. This is an essential step if you ever need to restore the original functionality or analyze the stock firmware for compatibility.
 
-In the **Board** dropdown menu, select the relevant operation: _sfc_nor_writer_full.cfg_ for the selected SoC.
+In the **Board** dropdown menu, choose the appropriate backup operation based on your device's flash chip size. The available options are 8MB, 16MB, and 32MB.
+
+For the example below, we will select: _sfc_nor_reader_16M.cfg_ for the specific SoC.
+
+![](https://github.com/user-attachments/assets/ced87cec-5ae5-407f-ad43-a4f5d89bcf0f)
+
 
 ![](https://thingino.com/a/cloner-0-7.png)
 
