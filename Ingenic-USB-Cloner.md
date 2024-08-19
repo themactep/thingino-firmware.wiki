@@ -96,7 +96,7 @@ Select the firmware image file you want to write, and click Open.
 
 ![](https://thingino.com/a/cloner-0-9.png)
 
-Click **Save** button to return to the main screen.
+Once you have selected your firmware image file for writiing, click the **Save** button to return to the main screen.
 
 ![](https://thingino.com/a/cloner-0-10.png)
 
