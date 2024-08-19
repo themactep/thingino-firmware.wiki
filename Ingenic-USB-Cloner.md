@@ -22,17 +22,17 @@ Open the Cloner application. Ensure you are using version 2.5.43 for compatibili
 - Download the configuration bundle [from here](https://thingino.com/dl/cloner_profiles.ingenic)
 or [from here](https://github.com/gtxaspec/ingenic-cloner-profiles/releases/download/latest/cloner_profiles.ingenic).
 
-Click "Load Image" and select the downloaded `cloner_profiles.ingenic` file.
-
-## Enable configuration mode  
+Click **Load Image** and select the downloaded `cloner_profiles.ingenic` file.
  
 ![](https://thingino.com/a/cloner-0-2.png)
+**2**
+## Enable configuration mode  
 
-If the lock level became "2", change it back to "0".
+Change the **Lock Level** from **2**, to **0**
 
 ![](https://thingino.com/a/cloner-0-3.png)
 
-Enter _!@#_ (_exclamation mark_, _"at" symbol_, _number sign_) as the password.
+Enter **_!@#_** (_exclamation mark_, _"at" symbol_, _number sign_) as the password.  Click OK.
 
 ![](https://thingino.com/a/cloner-0-4.png)
 
