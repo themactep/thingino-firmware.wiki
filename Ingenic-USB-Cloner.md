@@ -89,12 +89,14 @@ Click **Start** button on the main screen.
 
 ![](https://github.com/user-attachments/assets/53da8e51-4263-45a9-80b5-6729e0126036)
 
+At this stage, ensure your device is unplugged from your computer.
 
-Plug the USB cable into the device, leaving the other end unplugged.
+Connect the USB cable to the device, but leave the other end disconnected.
 
-If you are flashing a blank flash memory chip, or the bootloader is not installed, the Ingenic SoC will default to "USB-Boot" mode. Shorting pins on the flash chip is **not** required in this case.
+> [!IMPORTANT]  
+> If you are flashing a blank flash memory chip, or the bootloader is not installed, the Ingenic SoC will default to "USB-Boot" mode. Shorting pins on the flash chip is **not** required in this case.
 
-Otherwise, locate the flash memory chip on the camera circuit board. Typically this is a square chip with 8 pins labeled _25Q64_ or _25Q128_, rarely _25L64_ or _25L128_. If you have trouble locating the chip, try taking some pictures of your board from both sides.
+Locate the flash memory chip on the camera circuit board. Typically this is a square chip with 8 pins labeled _25Q64_ or _25Q128_, rarely _25L64_ or _25L128_. If you have trouble locating the chip, try taking some pictures of your board from both sides.  You can then try and reach out to our [[community|Resources-and-Links#information]] for further assistance.
 
 Pins 5 and 6 of the SOIC8 chip are on the opposite corner of pin 1, indicated by the embossed or drawn dot next to it.
 
@@ -109,7 +111,7 @@ Short pins 5 and 6 ON THE FLASH CHIP, not SoC or any other chip, use the photos 
 
 ![](https://thingino.com/a/flash-chip-short.png)
 
-While maintaining the short, connect the USB cable to the computer. Wait 2 seconds, then release the short.
+While maintaining the short, connect the USB cable to the computer. Wait 5 seconds, then release the short.
 
 It may take up to 30 seconds for Cloner to recognize the device. Check your Device Manager, or `dmesg` for the Ingenic Cloner device.
 
@@ -120,7 +122,6 @@ Once all progress bars turn green, the operations are complete.
 Carefully follow these steps to ensure the Cloner application is set up correctly and operates as expected.
 
 [Quick Guide PDF](https://thingino.com/dl/USBCloner_The_Burn_tool_Quick_Guide.pdf)
-
 
 ====
 ![cloner writer full profile](https://thingino.com/a/cloner-0-7.png)
