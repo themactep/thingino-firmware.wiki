@@ -88,9 +88,11 @@ In the **Board** dropdown menu, select the appropriate _**writer**_ operation ba
 
 ![cloner writer full profile](https://thingino.com/a/cloner-0-7.png)
 
-Find and click on the **POLICY** tab, then click **...** (_three dot_) button in the setting column and select the firmware image file you want to write.
+Find and click on the **POLICY** tab, then click **...** (_three dot_) button in the setting column to open the file selection dialog.
 
 ![](https://thingino.com/a/cloner-0-8.png)
+
+Select the firmware image file you want to write, and click Open.
 
 ![](https://thingino.com/a/cloner-0-9.png)
 
