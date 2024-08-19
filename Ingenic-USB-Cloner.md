@@ -75,7 +75,7 @@ You may now begin [[the backup operation.|ingenic-usb-cloner#starting-cloner-ope
 
 ### Writing Firmware
 
-On the **POLICY** tab, click "..." (_three dot_) button in the setting column and select the firmware image file you want to write.
+Find and click on the **POLICY** tab, then click "..." (_three dot_) button in the setting column and select the firmware image file you want to write.
 
 ![](https://thingino.com/a/cloner-0-8.png)
 
