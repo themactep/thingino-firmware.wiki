@@ -69,6 +69,8 @@ For the example below, we will select: _sfc_nor_reader_16M.cfg_ for the specific
 
 Click the **Save** button to save your choice and return to the main menu.
 
+You may now begin [[the cloner operations|ingenic-usb-cloner#starting-cloner-operations]]
+
 ### Writer operations
 
 On the **POLICY** tab, click "..." (_three dot_) button in the setting column and select the firmware image file you want to write.
@@ -80,6 +82,8 @@ On the **POLICY** tab, click "..." (_three dot_) button in the setting column an
 Click **Save** button to return to the main screen.
 
 ![](https://thingino.com/a/cloner-0-10.png)
+
+### Starting Cloner Operations
 
 Click **Start** button on the main screen.
 
