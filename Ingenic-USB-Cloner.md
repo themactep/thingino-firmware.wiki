@@ -6,7 +6,7 @@ without physically removing, or interfacing to the flash chip.
 > For better success and compatibility, we suggest using the Linux version of Cloner.
 
 ## Downloading Cloner  
-
+**...**
 Download Cloner bundle for your operating system using the links below. Extract the bundle to a working directory on your computer.
 
 - [Ingenic Cloner for Linux](https://thingino.com/dl/cloner-2.5.43-ubuntu_alpha_thingino.tar.gz)
@@ -71,6 +71,8 @@ For the example below, we will select: _sfc_nor_reader_16M.cfg_ for the specific
 
 Click the **Save** button to save your choice and return to the main menu.
 
+![](https://github.com/user-attachments/assets/53da8e51-4263-45a9-80b5-6729e0126036)
+
 You may now begin [[the backup operation.|ingenic-usb-cloner#starting-cloner-operations]]
 
 ### Writing Firmware
@@ -88,8 +90,6 @@ Click **Save** button to return to the main screen.
 ### Starting Cloner Operations
 
 Click **Start** button on the main screen.
-
-![](https://github.com/user-attachments/assets/53da8e51-4263-45a9-80b5-6729e0126036)
 
 At this stage, ensure your device is unplugged from your computer.
 
