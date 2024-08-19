@@ -141,7 +141,7 @@ It may take up to 30 seconds for Cloner to recognize the device. On Windows, you
 Once the device is recognized, the progress bars will change from purple to green. When all bars are green, the operations are complete.
 
 > [!IMPORTANT]  
-> We strongly recommend running the backup process at least twice to ensure data integrity. After completing a backup, be sure to copy **all** files from the `0_Firmware_Root` directory to a secure location.  Keep both backup copies for safekeeping and future reference.  
+> We strongly recommend running the backup process at least _**twice**_ to ensure data integrity. After completing a backup, be sure to copy **all** files from the `0_Firmware_Root` directory to a secure location, otherwise they **_will_** be overwritten!  Keep _**both**_ backup copies for safekeeping and future reference.  
 
 Carefully follow these steps to ensure the Cloner application is set up correctly and operates as expected.
 
