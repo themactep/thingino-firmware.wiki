@@ -1,6 +1,6 @@
 The Ingenic USB Cloner application is a PC side utility that interfaces with the "USB-Boot" mode built into Ingenic SOCs.
 By placing the SOC into "USB-Boot" mode, you are able to use the Ingenic USB Cloner to directly flash the firmware chip
-without physically removing, or interfacing to the flash chip.
+without physically removing, or interfacing to the flash chip.  This method simplifies firmware backup and installation on capable devices.
 
 ## Downloading Cloner  
 > [!TIP]
