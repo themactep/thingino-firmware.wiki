@@ -54,6 +54,10 @@ In the **Platform** dropdown menu, select _T_. Choose the appropriate SOC versio
 
 ![](https://thingino.com/a/cloner-0-6.png)
 
+## Cloner Function Setup
+
+### backup
+
 In the **Board** dropdown menu, select the relevant operation: _sfc_nor_writer_full.cfg_ for the selected SoC.
 
 ![](https://thingino.com/a/cloner-0-7.png)
