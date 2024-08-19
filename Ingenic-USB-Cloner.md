@@ -130,11 +130,11 @@ Short pins 5 and 6 ON THE FLASH CHIP, not SoC or any other chip, use the photos 
 
 While maintaining the short, connect the USB cable to the computer. Wait 5 seconds, then release the short.
 
-It may take up to 30 seconds for Cloner to recognize the device. Check your Device Manager, or `dmesg` for the Ingenic Cloner device.
+It may take up to 30 seconds for Cloner to recognize the device. On Windows, you can check if the device is detected via Device Manager, and on Linux, you can use dmesg to verify detection of the Ingenic Cloner device.
 
 ![](https://thingino.com/a/windows-device-manager-libusb.png)
 
-Once all progress bars turn green, the operations are complete.
+Once the device is recognized, the progress bars will change from purple to green. When all bars are green, the operations are complete.
 
 Carefully follow these steps to ensure the Cloner application is set up correctly and operates as expected.
 
