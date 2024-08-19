@@ -69,7 +69,7 @@ For the example below, we will select: _sfc_nor_reader_16M.cfg_ for the specific
 
 Click the **Save** button to save your choice and return to the main menu.
 
-You may now begin [[the cloner operations|ingenic-usb-cloner#starting-cloner-operations]]
+You may now begin [[the backup operation.|ingenic-usb-cloner#starting-cloner-operations]]
 
 ### Writer operations
 
