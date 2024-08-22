@@ -32,7 +32,9 @@ We are hobbyists and we do things the way we know how. If you know better, come 
 
 ## Approach
 
-In Thingino, common sense is the foundation of our development decisions. While it's easy to get lost in technical details and complex solutions, we believe that simplicity and practicality should guide our work. Embedded development often lacks this straightforward approach, but we strive to change that.
+In Thingino, common sense is the foundation of our development decisions. While it's easy to get lost in technical details and complex solutions, we believe that simplicity and practicality should guide our work.  
+
+Embedded development often lacks this straightforward approach, but we strive to change that.
 
 We prioritize clear, effective solutions over unnecessary complexity. This means thinking critically about what truly needs to be done and finding the most efficient way to achieve it. If a solution is obvious and works well, we embrace it — prioritizing simplicity and effectiveness over complexity.
 
