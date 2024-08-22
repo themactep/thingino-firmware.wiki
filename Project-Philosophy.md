@@ -1,15 +1,12 @@
 ## Community
 
-We are open and friendly, but not woke, tolerant, or inclusive. Do not expect a special attitude _just because_. Respect must be earned and is never guaranteed.
+We are a welcoming and friendly group of embedded development enthusiasts. However, respect must be earned — it is not given automatically, and special treatment should not be expected.
 
-Do not just come to the open table and ask for goods. Bring something and share.
+When you join the conversation, don't just come to take — bring something to share with others.
 
-We have many resources and a long history of discussion. Use the knowledge base, read the wiki, use search before you ask questions.
+We have a wealth of resources and a rich history of discussions. Before asking questions, explore the knowledge base, read the wiki, and use the search function.
 
-Spread the word.
-
-Help newcomers.
-
+Spread the word, and help newcomers find their way.
 
 ## Development
 
@@ -31,4 +28,12 @@ Debug messages must contain details: what happened, where it happened, what data
 _"Shit happened!!!!"_ is not a good debug message.
 While _"Shit happened while running make_it_good(a) with a=123. Got 567 when 987 was expected."_ is.
 
-We are hobbyists and we do things the way we know how. If you know better, come and teach us.
+We are hobbyists and we do things the way we know how. If you know better, come and teach us!
+
+## Approach
+
+In Thingino, common sense is the foundation of our development decisions. While it's easy to get lost in technical details and complex solutions, we believe that simplicity and practicality should guide our work. Embedded development often lacks this straightforward approach, but we strive to change that.
+
+We prioritize clear, effective solutions over unnecessary complexity. This means thinking critically about what truly needs to be done and finding the most efficient way to achieve it. If a solution is obvious and works well, we embrace it — prioritizing simplicity and effectiveness over complexity.
+
+In a field where over-engineering is common, we stand by the principle that good development is driven by a balance of knowledge, experience, and simple, practical thinking. **_Let common sense lead the way._**
