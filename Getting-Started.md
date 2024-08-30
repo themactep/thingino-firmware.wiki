@@ -57,11 +57,14 @@ For advanced configuration, connect via SSH:
 
 #### Accessing via RTSP
 
-- **RTSP Stream URL**: Found on the camera's preview page after installation. RTSP provides better performance and lower bandwidth usage.
+- **RTSP Stream URL**: Found on the camera's preview page after installation. RTSP provides better performance and lower bandwidth usage. 
+ 
+  - See the [[Video Streaming Endpoints|Video-Streaming]] article for more information.
 
 #### Accessing via Built-in Web-UI Preview Page
 
-- **Preview Page**: Allows you to view the camera feed in MJPEG format directly in a web browser. Note that this method consumes more bandwidth and provides lower framerates compared to RTSP.
+- **Preview Page**: Allows you to view the camera feed in MJPEG format directly in a web browser. Note that this method provides lower framerates compared to RTSP.
+  - See the [[Web UI|Web-UI]] article for more information.
 
 #### Accessing via ONVIF
 
