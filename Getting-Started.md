@@ -48,7 +48,7 @@ After successfully installing Thingino and completing network setup, you can acc
 - **Hostname**: `http://hostname.local`
 - **IP Address**: `http://192.168.1.100` (replace with your actual IP address)
 
-For detailed instructions on using the Web UI, see the [Web UI article](#web-ui).
+For detailed instructions on using the Web UI, see the [Web UI article](#Web-UI).
 
 #### Accessing via SSH
 
