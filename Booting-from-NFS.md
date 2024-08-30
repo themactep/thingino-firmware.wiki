@@ -76,7 +76,7 @@ boot
 ```
 This setup ensures both the kernel and the root filesystem are loaded over NFS.
 
-## Saving Configuration
+### Saving Configuration
 
 To retain the setup across reboots, save the environment variables by running `saveenv`.
 
