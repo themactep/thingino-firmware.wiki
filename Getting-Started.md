@@ -4,7 +4,7 @@ Welcome to Thingino! Whether you're an experienced DIY enthusiast or just starti
 
 In simple terms, you'll be erasing the manufacturer's software and installing Thingino instead. While this might sound a bit intimidating, we've created detailed guides and tools to make the process as straightforward as possible, even for those new to this kind of project. Our goal is to empower you to customize your device safely, reliably, and easily.
 
-If you're ready to dive in, you'll find great support from our community every step of the way. Let's get started on transforming your device with Thingino!
+If you're ready to dive in, you'll find great information from our wiki. Let's get started on transforming your device with Thingino!
 
 ### How to Choose a Compatible Device for Thingino
 
