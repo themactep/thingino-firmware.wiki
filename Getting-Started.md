@@ -1,6 +1,6 @@
 ### Introduction to Thingino
 
-Welcome to Thingino! Whether you're an experienced DIY enthusiast or just starting out, Thingino is designed to help you get the most out of your devices. At its core, Thingino involves replacing your device's original factory firmware—essentially its operating system—with our custom-built Thingino firmware. This process unlocks new features, improves performance, and gives you greater control over how your device functions.
+Welcome to Thingino! Thingino is designed to help you get the most out of your devices. At its core, Thingino involves replacing your device's original factory firmware—essentially its operating system—with our custom-built Thingino firmware. This process unlocks new features, improves performance, and gives you greater control over how your device functions.
 
 In simple terms, you'll be erasing the manufacturer's software and installing Thingino instead. While this might sound a bit intimidating, we've created detailed guides and tools to make the process as straightforward as possible, even for those new to this kind of project. Our goal is to empower you to customize your device safely, reliably, and easily.
 
