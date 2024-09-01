@@ -1,7 +1,7 @@
-### Introduction to Thingino
-
 > [!WARNING]
 > Thingino is a DIY project that may require disassembly and some advanced computer skills. While the developers strive to ensure that all procedures and software are safe, reliable, and as user-friendly as possible, users should be prepared for the technical nature of the project. It’s important to be aware that, in rare cases, unforeseen circumstances could lead to device damage or corruption. As such, users should proceed with caution and be prepared for potential challenges.
+
+### Introduction to Thingino
 
 Welcome to Thingino! Thingino is designed to help you get the most out of your devices. At its core, Thingino involves replacing your device's original factory firmware—essentially its operating system—with our custom-built firmware. This process unlocks new features, improves performance, and gives you greater control over how your device functions.
 
