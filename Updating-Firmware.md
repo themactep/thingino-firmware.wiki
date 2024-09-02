@@ -1,6 +1,6 @@
 ## Updating Thingino Firmware
 
-When it comes to installing a newer version of the firmware, there are several ways to do it. Some methods are easier than others, and some are more appropriate for different situations. On this page, we will try to cover all of them.
+When it comes to installing a newer version of the firmware, there are several ways to do it. Some methods are easier than others, and some are more appropriate for different situations.
 
 ### Update vs. Upgrade
 
