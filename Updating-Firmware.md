@@ -57,7 +57,7 @@ sysupgrade <filename> | [-f | -p] | <URL>
 - **Full Upgrade (`-f`)**: Use this option only when you need to perform a complete system overhaul, including the bootloader. Be aware that this will reset your U-Boot environment, so you may need to reconfigure your Wi-Fi and other settings afterward.
 
 > [!IMPORTANT]
-> After a full upgrade is complete, the system may take up to 60 seconds to complete provisioning and be ready for use.
+> After a full upgrade is complete, the system may take up to 60 seconds to complete provisioning and be ready for use.  Be patient.
 
 #### How It Works
 
