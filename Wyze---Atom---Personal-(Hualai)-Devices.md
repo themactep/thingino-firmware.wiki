@@ -1,4 +1,4 @@
-Thingino supports a variety of Wyze-branded devices. 
+Thingino supports a variety of Wyze / Atom / Personal branded Hualai based ODM devices. 
 
 ## Supported Devices
 
