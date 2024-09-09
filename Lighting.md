@@ -29,7 +29,7 @@ GPIO 60 = PWM3 (PB28)
 ```
 
 ### GPIO Compatibility
-It is important to note that PWM control can only be applied to GPIOs that support PWM functionality. Attempting to use the pwm-ctrl command on non-PWM-capable GPIOs will not work, as these pins do not support the modulation necessary for varying power outputs.
+It is important to note that PWM control can only be applied to GPIOs that support PWM functionality. Attempting to use the `pwm-ctrl` command on non-PWM-capable GPIOs will not work, as these pins do not support the function necessary for varying power outputs.
 
 ### Controlling Brightness
 Once you have identified the correct GPIO pin from the list, you can control the brightness by specifying the GPIO number and the desired brightness level. For example, to set the brightness of GPIO 46 to 50%:
