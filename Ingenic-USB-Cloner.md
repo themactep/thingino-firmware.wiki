@@ -56,7 +56,7 @@ After entering the password in the previous step, the **Config** button should n
 
 ![](https://thingino.com/a/cloner-0-5.png)
 
-In the **Config** window, under the **INFO** tab, access various configuration menus.
+In the **Config** window, under the **INFO** tab, you have various configuration menus available:
 
 In the **Platform** dropdown menu, select **_T_**. Choose the appropriate SOC version for your device next to **_Platform T_**.
 
