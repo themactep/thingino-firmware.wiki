@@ -1,5 +1,3 @@
-### USB Networking with Thingino
-
 **Thingino** supports USB networking out of the box, making it easy to connect and configure network adapters for various devices. Here's a guide on using USB networking with Thingino and the types of adapters supported.
 
 #### Supported USB Adapters
