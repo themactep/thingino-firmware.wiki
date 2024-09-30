@@ -2,6 +2,10 @@
 
 Don't.
 
+### RTSP is choppy and/or wifi connection seems worse.
+
+ssh into the camera and check `iwconfig` for "Link Quality".  
+
 ### SD card is not recognized at boot
 
 There are two factors that can affect SD card detection during the boot sequence.
