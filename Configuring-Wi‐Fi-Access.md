@@ -39,3 +39,8 @@ wlanpass=yourwirelessnetworkpass
 
 Reboot the camera with the card inserted. The information provided will be added to the environment and reused to log on to the wireless network.
 
+
+### Reset Camera
+
+Hold down the reset button for 10 seconds while powering the camera up. This will reset the unit.
+Repeat the configuration from the beginning using proper wireless network credentials.
