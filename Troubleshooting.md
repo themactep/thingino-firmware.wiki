@@ -96,6 +96,9 @@ Read the values from the environment and then save them in the reverse order as 
 [root@wyze-v3-test ~]# fw_saveenv gpio_ircut 26 25
 ```
 
+### Collecting logs from thingino:
+`thingino-diag`
+
 ### Collecting logs from prudynt:
 You need to stop prudynt as a daemon and run it in foreground in console. Logging will go directly to the console. Level of logging is set in /etc/prudynt.cfg.  
 Look for the loglevel line.
