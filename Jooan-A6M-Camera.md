@@ -1,7 +1,7 @@
 # Installation
 
 ## Recommended method
-Use programming clip on the chip on the board and re-program in place (requires a programmer and a clip).
+Use programming clip on the flash chip on the board and re-program in place (requires a programmer and a clip).
 
 ## Alternative methods
 
