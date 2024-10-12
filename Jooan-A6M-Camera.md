@@ -22,14 +22,14 @@ Use programming clip on the flash chip on the board and re-program in place (req
 * Optical resolution: vertical 420 TVL, horizontal 550 TVL
 * WIFI module, variant 1: Altobeam ATBM6012BX, 802.11n 20MHz only, 2.4GHz only, BLE
 * WIFI module, variant 2: SSV6355
-* Microphone
-* Speaker
-* SD card slot
-* reset button
+* Microphone: Yes
+* Speaker: Yes
+* SD card slot: Yes
+* reset button: Yes
 * Illumination: 2x white LEDs + 2x IR 850nm LEDs
 * Power consumption: 5V 2A 7.5W (claimed on the box) or 5V 1.5A (supplied adapter in the box)
 * FCC ID: 2BBQ4-A6M-U
-* Pan and Tilt motor: No
+* Pan and Tilt motors: No
 * Ethernet interface: No
 * IR940 LED: No
 * USB port: Power only, no Data lines
