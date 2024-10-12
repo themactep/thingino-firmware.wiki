@@ -4,6 +4,7 @@ Thingino is packed with features that make it a versatile and powerful platform 
 - **SSH Server**: Securely access your device via SSH for command-line control and configuration.
 - **Mosquitto MQTT Client Built-In**: Communicate with MQTT brokers for IoT integration and real-time messaging.
 - **Telegram Bot**: Control your camera interactively through Telegram messages, offering a convenient way to manage your device remotely.
+- **DHCPv6 and SLAAC**: Built-In support for both DHCPv6 and SLAAC for IPv6 network configuration.
 
 #### Web UI
 - **Resource Monitoring**: Track your device's resource usage directly from the web interface.
