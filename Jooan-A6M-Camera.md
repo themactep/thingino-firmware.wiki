@@ -44,6 +44,6 @@ Use programming clip on the flash chip on the board and re-program in place (req
 
 # Serial UART
 
-115200 baud
+115200 baud, 3.3V
 
 <img src="https://github.com/user-attachments/assets/9a6e8be6-7fcd-47e5-9981-fa0878d46bcd" width="400">
