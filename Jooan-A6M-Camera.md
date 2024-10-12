@@ -8,19 +8,20 @@ Use programming clip on the flash chip on the board and re-program in place (req
 * Desolder the flash chip and reprogram it in a programmer.
 * Use a [No Tool Installation](https://github.com/themactep/thingino-firmware/wiki/No-Tool-Installation) method. Doesn't exists for this camera
 * Use SD cart and replace firmware from vendor U-Boot shell. Not possible, vendor uboot is password locked.
-* Use [Ingenic USB Cloner](https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner) and reprogram via USB port. USB Port not available for this camera.
+* Use [Ingenic USB Cloner](https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner) and reprogram via USB port. USB data lines not available for this camera.
 * Get access to the linux shell from UART. Not possible: UART is disabled on vendor linux
 
 # Specifications
 
-* Type: waterproof IP65 outdoor camera 
+* Type: outdoor camera
+* Environment: IP65 (claimed)
 * CPU: Ingenic T23, 1188MHz
 * RAM: 64MB
 * Flash: 8MB, chip: Z 25V064CSJG
 * Sensor: SmartSens SC1A4T, 1280 x 720p, 15FPS only, RGGB Bayer filter
 * IR cut: Yes, switchable mechanical shutter with solenoid
 * Optical resolution: vertical 420 TVL, horizontal 550 TVL
-* WIFI module, variant 1: SSV6355
+* WIFI module, variant 1: SV6355
 * WIFI module, variant 2: Altobeam ATBM6012BX, 802.11n 20MHz only, 2.4GHz only, BLE
 * Microphone: Yes
 * Speaker: Yes
@@ -32,7 +33,7 @@ Use programming clip on the flash chip on the board and re-program in place (req
 * Pan and Tilt motors: No
 * Ethernet interface: No
 * IR940 LED: No
-* USB port: Power only, no Data lines
+* USB: Yes, USB-C, Power only, no data lines
 
 # Pictures
 
@@ -46,7 +47,7 @@ Use programming clip on the flash chip on the board and re-program in place (req
 
 <img src="https://github.com/user-attachments/assets/5e51bc3a-8cd7-4be3-b281-b354d7a31b0c" width="400">
 
-### SSV6355 Variant
+### SV6355 Variant
 <img src="https://github.com/user-attachments/assets/68ef5fa4-dd7a-41e7-a948-2ba1c92269a4" width="400">
 
 # Serial UART
