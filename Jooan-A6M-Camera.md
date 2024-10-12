@@ -17,7 +17,7 @@ Use programming clip on the flash chip on the board and re-program in place (req
 * CPU: Ingenic T23, 1188MHz
 * RAM: 64MB
 * Flash: 8MB, chip: Z 25V064CSJG
-* Sensor: SmartSens SC1A4T, 1280 x 720p, 15FPS only
+* Sensor: SmartSens SC1A4T, 1280 x 720p, 15FPS only, RGGB Bayer filter
 * IR cut: Yes, switchable mechanical shutter with solenoid
 * Optical resolution: vertical 420 TVL, horizontal 550 TVL
 * WIFI module, variant 1: Altobeam ATBM6012BX, 802.11n 20MHz only, 2.4GHz only, BLE
