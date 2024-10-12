@@ -29,6 +29,10 @@ Use programming clip on the flash chip on the board and re-program in place (req
 * Illumination: 2x white LEDs + 2x IR 850nm LEDs
 * Power consumption: 5V 2A 7.5W (claimed on the box) or 5V 1.5A (supplied adapter in the box)
 * FCC ID: 2BBQ4-A6M-U
+* Pan and Tilt motor: No
+* Ethernet interface: No
+* IR940 LED: No
+* USB port: No
 
 # Pictures
 
