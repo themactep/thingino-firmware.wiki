@@ -32,4 +32,13 @@ Use programming clip on the flash chip on the board and re-program in place (req
 
 # Pictures
 
-TODO
+<img src="https://github.com/user-attachments/assets/fb1c4480-971f-4291-b4ff-86693097bb1c" width="400">
+
+<img src="https://github.com/user-attachments/assets/ea2ee0a5-e593-4e12-8a36-23be3771bf13" width="400">
+
+<img src="https://github.com/user-attachments/assets/5c1d651f-0398-40ca-8a3a-15adba113ee4" width="400">
+
+<img src="https://github.com/user-attachments/assets/2d791426-e71d-4029-9106-1959756b1994" width="400">
+
+<img src="https://github.com/user-attachments/assets/5e51bc3a-8cd7-4be3-b281-b354d7a31b0c" width="400">
+
