@@ -13,7 +13,7 @@ Use programming clip on the flash chip on the board and re-program in place (req
 
 # Specifications
 
-* Type: outdoor camera 
+* Type: waterproof IP65 outdoor camera 
 * CPU: Ingenic T23, 1188MHz
 * RAM: 64MB
 * Flash: 8MB, chip: Z 25V064CSJG
