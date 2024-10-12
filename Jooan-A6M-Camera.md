@@ -32,7 +32,7 @@ Use programming clip on the flash chip on the board and re-program in place (req
 * Pan and Tilt motor: No
 * Ethernet interface: No
 * IR940 LED: No
-* USB port: No
+* USB port: Power only, no Data lines
 
 # Pictures
 
