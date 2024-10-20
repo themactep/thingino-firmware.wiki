@@ -1,6 +1,6 @@
 # Background
 
-I had previously flashed a camera with Dafang and also flashed the boot loader in order to unable 1080 video feeds.  When I came to replace Dafang with Thingino I found that the normal install process of putting in an SD card and holding down the button didn't work.
+I had previously flashed a camera with Dafang and also flashed the boot loader in order to enable 1080 video feeds.  When I came to replace Dafang with Thingino I found that the normal install process of putting in an SD card and holding down the button didn't work.
 
 With the help of the developers on Discord I was able to get the camera working again and here is what I had to do.  Your mileage may vary.
 
