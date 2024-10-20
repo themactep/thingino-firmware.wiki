@@ -59,7 +59,7 @@ To do that, in a shell:
 
 ```bash
 cd /system/sdcard
-chmod u+x uniflaser.sh`
+chmod u+x uniflaser.sh
 ./uniflasher thingino-wyze_c2_jxf23.bin
 ```
 
