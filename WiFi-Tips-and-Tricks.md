@@ -15,6 +15,14 @@
 To find the signal strength on devices with an Altobeam chipset, use the following command:
 
 ```
+$ iwpriv wlan0 common get_rssi
+wlan0     common:
+rssi=-25
+```
+
+Alternative:
+
+```
 find /sys/module/ -name 'atbm_cmd' -exec sh -c 'echo ap_info > {}; cat {}' \;
 ```
 
