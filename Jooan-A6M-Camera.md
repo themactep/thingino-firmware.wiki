@@ -9,6 +9,23 @@ Use programming clip on the flash chip on the board and re-program in place (req
 
 3. Download firmware from thingino.com, Use `snander -e && snander -w <filename> -v` to erase the flash chip clean and write a new firmware to it with verification of the result.
 
+### Programming Jooan A6M with a clip, pt.1
+
+Youtube:
+
+[![Programming Jooan A6M with a clip, pt.1](http://img.youtube.com/vi/lDzk7r3xyGE/0.jpg)](http://www.youtube.com/watch?v=lDzk7r3xyGE "Programming Jooan A6M with a clip, pt.1")
+
+### CH341a programmer, pt. 1.5
+
+Youtube:
+
+[![CH341a programmer](http://img.youtube.com/vi/qXLmrmb0BJc/0.jpg)](http://www.youtube.com/watch?v=qXLmrmb0BJc "CH341a programmer")
+
+### Programming Jooan A6M with a clip, pt.2
+
+Youtube:
+
+[![Programming Jooan A6M with a clip, pt.2](http://img.youtube.com/vi/zWBrI0DF35U/0.jpg)](http://www.youtube.com/watch?v=zWBrI0DF35U "Programming Jooan A6M with a clip, pt.2")
 
 ## Alternative methods
 
