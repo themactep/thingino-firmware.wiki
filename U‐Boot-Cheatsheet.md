@@ -1,6 +1,3 @@
-U-Boot Cheatsheet
-=================
-
 ### Save 8MB firmware image to SD card
 
 ```
