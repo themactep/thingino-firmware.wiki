@@ -8,7 +8,7 @@ There are several versions of the popular, inexpensive, and versatile 24/25 seri
 ![image](https://github.com/user-attachments/assets/a3c8fb22-236b-4282-9b92-2dad08301850)
 ![image](https://github.com/user-attachments/assets/9282a191-ab3b-4426-a9d5-a32a7c8d57dd)
 
-Older model, the black one with the gold edge (rarely green with a silver edge), is the cheapest. But it has a nasty hardware quirk which [must be fixed](ch341a-voltage-fix.md) before you can use the programmer with any 3.3V flash chip.
+Older model, the black one with the gold edge (rarely green with a silver edge), is the cheapest. But it has a nasty hardware quirk which [must be fixed](#fixing-higher-than-needed-dataline-voltage-bug) before you can use the programmer with any 3.3V flash chip.
 
 
 Software
