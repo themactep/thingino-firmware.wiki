@@ -89,19 +89,24 @@ In the **Board** dropdown menu, select the appropriate _**writer**_ operation ba
 - **_sfc_nor_writer.cfg**: for writing individual partitions  
 - **_sfc_nor_writer_full.cfg**: for writing full firmware images
 
-![cloner writer full profile](https://thingino.com/a/cloner-0-7.png)
+<a href="https://github.com/user-attachments/assets/d97a57f8-41e4-4423-b5ab-e43a635df577">
+  <img src="https://github.com/user-attachments/assets/d97a57f8-41e4-4423-b5ab-e43a635df577" width="720" alt="Cloner Board Selection Menu">
+</a>
 
 Find and click on the **POLICY** tab, then click **...** (_three dot_) button in the setting column to open the file selection dialog.
 
-![](https://thingino.com/a/cloner-0-8.png)
+<a href="https://github.com/user-attachments/assets/7ba05397-ae87-4dbe-9f48-ec86029eec22">
+  <img src="https://github.com/user-attachments/assets/7ba05397-ae87-4dbe-9f48-ec86029eec22" width="720" alt="Cloner Policy Firmware File Select Button">
+</a>
 
-Select the firmware image file you want to write, and click Open.
+Select the firmware image file you want to write, and click Open.  
 
-![](https://thingino.com/a/cloner-0-9.png)
-
+![image](https://camo.githubusercontent.com/6693f348a02a45c5ec826867e415febfb0542fd7ca6698c6635f73511c6d1a5f/68747470733a2f2f7468696e67696e6f2e636f6d2f612f636c6f6e65722d302d392e706e67)  
 Once you have selected your firmware image file for writiing, click the **Save** button to return to the main screen.
 
-![](https://thingino.com/a/cloner-0-10.png)
+<a href="https://github.com/user-attachments/assets/73ad4ded-7ab4-42ca-bcfb-e7965d7c42db">
+  <img src="https://github.com/user-attachments/assets/73ad4ded-7ab4-42ca-bcfb-e7965d7c42db" width="720" alt="Cloner Policy Firmware File Select Button">
+</a>  
 
 ### Starting Cloner Operations
 
