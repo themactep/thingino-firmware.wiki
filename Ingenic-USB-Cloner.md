@@ -67,7 +67,7 @@ Next, you can proceed with either performing a [[backup|Ingenic-USB-Cloner#backu
 > [!WARNING]  
 > We **strongly recommend** using Cloner to create a **full backup** of the existing stock firmware. This is an essential step if you ever need to restore the original functionality or analyze the stock firmware for compatibility.
 
-In the **Board** dropdown menu, choose the appropriate _**reader**_ operation based on your device's flash chip size. The available options are 8MB, 16MB, and 32MB.
+In the **Board** dropdown menu, choose the appropriate _**reader**_ operation based on your device's SoC submodel (t31a, t31nl, t31x for example) and flash chip size. The available options are 8MB, 16MB, and 32MB.
 
 For the example below, we will select: _sfc_nor_reader_16M.cfg_ for the specific SoC.
 <a href="https://github.com/user-attachments/assets/e8c5c62f-560c-4a2b-8efd-43aa8e7fc975">
@@ -84,7 +84,7 @@ You may now begin [[the backup operation.|ingenic-usb-cloner#starting-cloner-ope
 
 ### Writing Firmware
 
-In the **Board** dropdown menu, select the appropriate _**writer**_ operation based on your specific needs. The available options are:
+In the **Board** dropdown menu, select the appropriate _**writer**_ operation based on your device's device's SoC submodel (t31a, t31nl, t31x for example) and specific needs. The available options are:
 
 - **_sfc_nor_writer.cfg**: for writing individual partitions  
 - **_sfc_nor_writer_full.cfg**: for writing full firmware images
