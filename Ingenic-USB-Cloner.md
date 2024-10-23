@@ -20,7 +20,9 @@ Navigate to the `cloner-2.5.xx-yyyyy_thingino` directory, with "xx" indicating y
 
 Open the Cloner application.
 
-![](https://thingino.com/a/cloner-0-1.png)
+<a href="https://github.com/user-attachments/assets/4b187183-f176-405c-81b8-ae7f616f3075">
+  <img src="https://github.com/user-attachments/assets/4b187183-f176-405c-81b8-ae7f616f3075" width="720" alt="Cloner Main Window">
+</a>
 
 > [!IMPORTANT]  
 > The options described in the screenshots will not match if you did not load the `cloner` bundle as outlined in the previous steps.
@@ -29,7 +31,9 @@ Open the Cloner application.
 
 If the **Lock Level** is not 0, change the **Lock Level** from **2**, to **0**
 
-![](https://thingino.com/a/cloner-0-3.png)
+<a href="https://github.com/user-attachments/assets/3e67b890-d8ab-46a4-b60d-48f26ae1e645">
+  <img src="https://github.com/user-attachments/assets/3e67b890-d8ab-46a4-b60d-48f26ae1e645" width="720" alt="Cloner Main Window Lock Menu">
+</a>
 
 Enter **_!@#_** (_exclamation mark_, _"at" symbol_, _number sign_) as the password.  Click OK.
 
@@ -39,7 +43,9 @@ Enter **_!@#_** (_exclamation mark_, _"at" symbol_, _number sign_) as the passwo
 
 After entering the password in the previous step, the **Config** button should now appear in the main screen. Click the **Config** button in the top-right corner.
 
-![](https://thingino.com/a/cloner-0-5.png)
+<a href="https://github.com/user-attachments/assets/b7316719-9cfe-4d43-9eb8-f17a12630a3a">
+  <img src="https://github.com/user-attachments/assets/b7316719-9cfe-4d43-9eb8-f17a12630a3a" width="720" alt="Cloner Main Window Lock Menu">
+</a>
 
 In the **Config** window, under the **INFO** tab, you have various configuration menus available:
 
@@ -48,7 +54,9 @@ In the **Platform** dropdown menu, select **_T_**. Choose the appropriate SOC ve
 > [!IMPORTANT]  
 > Selecting the correct SOC for your device is crucial. If you choose incorrectly, the cloner program won't recognize your device, halting the process. Be sure to accurately identify and select the appropriate version (e.g., t20, t21, t23, t30, t31) for your specific hardware. This step is essential for the cloner to function properly and allow you to proceed with the operation.
 
-![](https://thingino.com/a/cloner-0-6.png)
+<a href="https://github.com/user-attachments/assets/8101f416-0951-4c33-b0f0-195a8e1a439b">
+  <img src="https://github.com/user-attachments/assets/8101f416-0951-4c33-b0f0-195a8e1a439b" width="720" alt="Cloner Main Window Lock Menu">
+</a>
 
 Next, you can proceed with either performing a [[backup|Ingenic-USB-Cloner#backup]] or [[writing firmware|Ingenic-USB-Cloner#writing-firmware]].
 
