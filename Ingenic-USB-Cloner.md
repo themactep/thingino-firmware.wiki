@@ -84,7 +84,7 @@ You may now begin [[the backup operation.|ingenic-usb-cloner#starting-cloner-ope
 
 ### Writing Firmware
 
-In the **Board** dropdown menu, select the appropriate _**writer**_ operation based on your device's device's SoC submodel (t31a, t31nl, t31x for example) and specific needs. The available options are:
+In the **Board** dropdown menu, select the appropriate _**writer**_ operation based on your device's SoC submodel (t31a, t31nl, t31x for example) and specific needs. The available options are:
 
 - **_sfc_nor_writer.cfg**: for writing individual partitions  
 - **_sfc_nor_writer_full.cfg**: for writing full firmware images
