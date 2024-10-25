@@ -90,11 +90,6 @@ Pictures
 
 <img src="https://github.com/user-attachments/assets/9a6e8be6-7fcd-47e5-9981-fa0878d46bcd" width="400">
 
-### Jooan A6M TX-RX Pinout:
-
-![jooan-a6m](https://github.com/user-attachments/assets/af52c554-9f64-491a-becc-11c9ddad78d1)
-![unknown-T23](https://github.com/user-attachments/assets/15669ca8-8995-410f-b9ca-9aded561fc45)
-
 Logs
 ----
 
