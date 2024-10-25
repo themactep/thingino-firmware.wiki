@@ -43,7 +43,7 @@ Specifications
 
 * Model: Jooan A6M-U
 * Type: outdoor camera
-* Environment: IP65 (claimed)
+* Weather resistance: IP65 (claimed)
 * CPU: Ingenic T23, 1.2GHz
 * RAM: 64MB
 * Flash: 8MB, chip: Z 25V064CSJG
