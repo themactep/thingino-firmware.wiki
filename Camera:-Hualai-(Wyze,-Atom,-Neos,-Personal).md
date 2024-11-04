@@ -11,6 +11,7 @@ Thingino supports a variety of Wyze / Atom / Personal branded Hualai based ODM d
 > Beginning with the Wyze Cam Pan 3, Wyze has implemented secure boot on their SoC chips. For more details, please refer to the [Secure Boot](https://github.com/themactep/thingino-firmware/wiki/Supported-Cameras#secure-boot-and-camera-soc-security) section.  
 
 ### Installation
+
 Thingino has great support for the Wyze Cam V2 and Wyze Cam V3.
 
 > [!CAUTION]
