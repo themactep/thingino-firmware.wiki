@@ -44,7 +44,7 @@ Eject the card, put it in the camera, turn it on and wait two minutes, then foll
 
 Josh from [WLTechBlog](https://www.youtube.com/@wltechblog) published a number of videos describing the process for multiple cameras:
 
-- [Wyze Cam V2](https://www.youtube.com/watch?v=1pSx_jaXfoE)
+- [Wyze Cam V2](https://www.youtube.com/watch?v=1pSx_jaXfoE) Docs: https://github.com/wltechblog/thingino-installers/tree/main/wyze-cam-2
 - [Wyze Cam V3](https://www.youtube.com/watch?v=SX637mrp0R0)
 - [Wansview W7](https://www.youtube.com/watch?v=jCRiIljSWlw)
 - [WUUK Y0510](https://www.youtube.com/watch?v=PhXbeY-PBgg)
