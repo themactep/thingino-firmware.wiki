@@ -31,7 +31,7 @@ Thingino is packed with features that make it a versatile and powerful platform 
 
 #### Advanced Features
 - **Basic Motion Detection**: Region-based motion detection processed directly on the device.
-- **PWM Illumination Configuration**: Adjust and control PWM-based illumination settings.
+- **PWM Illumination Configuration**: Adjust and control PWM-based lights for advanced dimming control!
 - **LED Indicator Configuration**: Customize LED indicators to suit your needs.
 
 #### Snapshot Sending Options
