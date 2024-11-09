@@ -8,8 +8,8 @@ Thingino is packed with features that make it a versatile and powerful platform 
 - **WireGuard Built-In**: Securely connect your device to VPNs using WireGuard.
 - **Customizable Crontab**: Schedule and automate tasks with a user-configurable crontab.
 - **NTP Time Sync**: Ensure accurate timekeeping with built-in NTP synchronization.
-- **Wi-Fi Module Support**: Supports various Wi-Fi modules, including SDIO and USB-based options.
-- **USB Ethernet Adapter Support**: Extend network connectivity with external USB Ethernet adapters, including PoE adapter support.
+- **Wi-Fi Module Support**: Supports [various](https://github.com/themactep/thingino-firmware/wiki/Tech-Info-%E2%80%90-Supported-Hardware#wireless-modules) Wi-Fi modules, including SDIO and USB-based options.
+- **USB Ethernet Adapter Support**: Extend network connectivity with external [USB Ethernet Adapters](https://github.com/themactep/thingino-firmware/wiki/USB-Ethernet-Networking), including PoE adapter support.
 - **Self Hosted AP Mode**: Allow the device to function without an internet connection, broadcasts a wireless access point for connectivity.
 
 #### Web UI
