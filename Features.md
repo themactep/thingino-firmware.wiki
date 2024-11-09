@@ -27,6 +27,7 @@ Thingino is packed with features that make it a versatile and powerful platform 
 - **Motor Control Disable**: Option to disable motor controls when not needed.
 - **ONVIF Server**: Seamlessly integrate with ONVIF-compatible devices and systems.
 - **Real-Time ISP Image Adjustments**: Fine-tune image settings such as contrast, brightness, color temperature, and more in real time.
+- **Timelapse Recording**: Easily capture videos over time to create timelapse footage.
 
 #### Advanced Features
 - **Basic Motion Detection**: Region-based motion detection processed directly on the device.
