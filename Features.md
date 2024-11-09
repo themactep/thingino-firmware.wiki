@@ -10,6 +10,7 @@ Thingino is packed with features that make it a versatile and powerful platform 
 - **NTP Time Sync**: Ensure accurate timekeeping with built-in NTP synchronization.
 - **Wi-Fi Module Support**: Supports various Wi-Fi modules, including SDIO and USB-based options.
 - **USB Ethernet Adapter Support**: Extend network connectivity with external USB Ethernet adapters, including PoE adapter support.
+- **Self Hosted AP Mode**: Allow the device to function without an internet connection, broadcasts a wireless access point for connectivity.
 
 #### Web UI
 - **Resource Monitoring**: Track your device's resource usage directly from the web interface.
