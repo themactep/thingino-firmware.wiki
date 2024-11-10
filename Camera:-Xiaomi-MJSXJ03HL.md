@@ -44,5 +44,5 @@ First, dismantle camera to access flash chip, then use either cloner or CH341 to
 * FCC ID: unk
 * Pan / Tilt / Zoom motors: No
 * Ethernet interface: No
-* USB: Yes, USB type C
+* USB: Yes, USB type C, with data lines
 * Vendor app: [Mi Home](https://play.google.com/store/apps/details?id=com.xiaomi.smarthome) (not compatible with thingino)
