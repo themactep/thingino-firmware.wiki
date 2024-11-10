@@ -25,7 +25,7 @@ First, dismantle camera to access flash chip, then use either cloner or CH341 to
 * Flash: 16MB
 * Video encoding: H.264, H.265, MJPG
 * Sensor: SOI (Silicon Optronics Inc) JX-Q03P, 2304 x 1296 @ 30FPS, RGGB Bayer filter
-* Sensor optical format: 1/unk", active area: unk mm x unk mm, pixel: unk um x unk um
+* Sensor optical format: 1/2.7", active area: 5.76 mm x 3.24 mm, pixel: 2.5 um x 2.5 um
 * Lens: unk mm, unk mount, total length (sensor to lens edge): unk mm
 * Field of View: Horizontal 125 degrees
 * Optical resolution: unk TVL
