@@ -42,7 +42,11 @@ To disable a lighting group, clear the pin value of the group and save the form.
 
 ### Infrared Cut Filter
 
-IR Cut is a mechanical infrared filter placed between the camera lens and the image sensor to eliminate light waves that, while invisible to the naked eye, can interfere with the captured image. Infrared rays cause the image to take on a reddish-purple hue.
+IR Cut is a mechanical infrared filter placed between the camera lens and the image sensor to eliminate infrared light waves.
+
+![image](https://github.com/user-attachments/assets/9ee9d281-fd26-48a6-b8af-01e378002036)
+
+Infrared light waves while invisible to the naked eye, can interfere with the captured image. Infrared rays cause the image to take on a reddish-purple hue.
 
 ![ircut-off](https://github.com/user-attachments/assets/ead57eba-7bd4-4ed6-8106-9179f27dcfc8)
 
