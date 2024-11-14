@@ -46,10 +46,9 @@ You generally should not need to use Cloner with the Wyze v3, since a bootloader
 ![image](https://github.com/user-attachments/assets/9d027e16-2eaa-43d2-86e6-d2e50ab5e0bf)
 
 2. Launch Cloner
-  a. select the appropriate Thingino image, and click start.
-  b. plug in the camera while shorting the pins
-![image](https://github.com/user-attachments/assets/2765eacf-236d-4c2f-9b71-19f47ec474b7)
-![image](https://github.com/user-attachments/assets/75203442-2652-4de8-8f0e-aa42c6667904)
+  a. Follow the instructions at https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner#writing-firmware
+  b. Should look like:
+![image](https://github.com/user-attachments/assets/32c69808-49a9-4e59-a912-0cdbb238460c)
 
 
 
