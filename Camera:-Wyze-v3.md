@@ -6,6 +6,7 @@ The `FCC ID` on the label may be used to identify the correct image.  Full detai
 # General Tooling and Resources
 * [Sample camera breakdown](https://github.com/themactep/thingino-firmware/wiki/Hardware-Identification)
 * [Ingenic USB Cloner](https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner)
+  *  [Flashing with Cloner (video)](https://www.youtube.com/watch?v=SJgadXkdwzw)
 
 # Troubleshooting
 
