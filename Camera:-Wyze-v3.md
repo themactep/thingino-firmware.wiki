@@ -26,7 +26,7 @@ The `FCC ID` on the label may be used to identify the correct image.  Full detai
 
 # Troubleshooting
 
-## "Camera is Dead"
+## Scenario: "Camera is Dead"
 
 ### Unknown Case A: (TBD)
 #### Symptoms:
@@ -36,3 +36,20 @@ The `FCC ID` on the label may be used to identify the correct image.  Full detai
 #### Resolution: (TBD)
 * [Re-flash the camera with `autoupdate-full.bin`](https://github.com/themactep/thingino-firmware/wiki/Automation#upgrade-from-binary-images-on-sd-card)
   * Failed
+
+## Remediation: Cloner:
+You generally should not need to use Cloner with the Wyze v3, since a bootloader failure *should* force the camera into Cloner mode.
+
+[Realtime video](https://www.youtube.com/watch?v=SJgadXkdwzw)
+
+1. Identify these pins for shorting
+![image](https://github.com/user-attachments/assets/9d027e16-2eaa-43d2-86e6-d2e50ab5e0bf)
+
+2. Launch Cloner
+  a. select the appropriate Thingino image, and click start.
+  b. plug in the camera while shorting the pins
+![image](https://github.com/user-attachments/assets/2765eacf-236d-4c2f-9b71-19f47ec474b7)
+![image](https://github.com/user-attachments/assets/75203442-2652-4de8-8f0e-aa42c6667904)
+
+
+
