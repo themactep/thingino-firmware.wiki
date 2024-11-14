@@ -12,7 +12,11 @@ The `FCC ID` on the label may be used to identify the correct image.  Full detai
 
 ## "Camera is Dead"
 
-### Unknown Case A (TBD)
-Symptoms:
+### Unknown Case A: (TBD)
+#### Symptoms:
 * IR LEDs illuminate immediately at boot
 * Blue LED remains illuminated solidly 
+
+#### Resolution: (TBD)
+* [Re-flash the camera with `autoupdate-full.bin`](https://github.com/themactep/thingino-firmware/wiki/Automation#upgrade-from-binary-images-on-sd-card)
+  * Failed
