@@ -20,8 +20,9 @@ The `FCC ID` on the label may be used to identify the correct image.  Full detai
 - possibly corrupt bootloader or system image
 
 ### Thingino Booting
-* Blue LED fast blinking: failsafe mode
-* Blue LED slow blinking:  loading init scripts
+1. All LEDs off (about 5-10 seconds)
+2. Blue LED fast blinking: failsafe mode (about 5-10 seconds)
+3. Blue LED slow blinking: loading init scripts (about 20-30 seconds)
 
 # Troubleshooting
 
