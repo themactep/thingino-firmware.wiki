@@ -34,7 +34,7 @@ For in-place programming, it is necessary to cut pin 8 of the programming adapte
 * Desolder the flash chip and reprogram it in a programmer.
 * Use a [No Tool Installation](https://github.com/themactep/thingino-firmware/wiki/No-Tool-Installation) method. Doesn't exist for this camera
 * Use SD cart and replace firmware from vendor U-Boot shell. Not possible, vendor uboot is password locked.
-* Use [Ingenic USB Cloner](https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner) and reprogram via USB port. USB data lines easily accessible for this camera.
+* Use [Ingenic USB Cloner](https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner) and reprogram via USB port. USB data lines not easily accessible for this camera.
 * Get access to the linux shell from UART. Not possible: UART is disabled on vendor linux
 
 
