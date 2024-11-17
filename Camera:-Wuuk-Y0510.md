@@ -1,14 +1,12 @@
-# Wuuk Y0510
-
 The Wuuk Y0510 is an inexpensive camera with a great price point for the quality of the camera.  It's currently seen with two different sensors, either the original, SC4336p or the less common SC401AI. 
 
-## Flashing the device
+# Flashing the device
 
-### Formatting
+## Formatting
 You **must** use a MBR type formatted sd-card, this will not work with a GPT formatted card.
 
 
-### Installation script 
+## Installation script 
 Once your sd card is formatted then your should create a directory called `FACTORY` in the root of the sd card, and in the `FACTORY` directory place this [script](https://gist.github.com/wltechblog/bcc30aca647ee8eac5cb80c6b7368b98), naming it`factory_install.sh`.   
 
 At the time of writing the script is as follows, but I'd recommend checking the link above for the upstream source.
@@ -54,7 +52,7 @@ else
 fi
 ```
 
-### Firmware
+## Firmware
 
 As mentioned above this camera comes with two different sensor varieties.  Don't worry too much about this, the easiest thing to do is pick a firmware, flash it, and get into the web interface of Thingino, if you happen to have picked the wrong one, you won't get any preview video stream and just repeat the process from this point using the alternative firmware.
 
@@ -88,7 +86,7 @@ The sequence I observed was as follows:
 
 When I had an unsuccessful flash (due to using a GPT formatted SD card I would observe slowly flashing blue lights (I had never paired the camera to the Wuuk app or services)
 
-### Accessing the camera
+## Accessing the camera
 
 You should now see a wireless access point available with the format:
 
