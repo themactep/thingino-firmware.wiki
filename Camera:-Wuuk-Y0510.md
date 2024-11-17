@@ -403,9 +403,11 @@ cameras:
       hwaccel_args: preset-vaapi #Change appropriate to your host hardware
       inputs:
         - path: rtsp://thingino:thingino@IP-ADDRESS-OF-WUUK:554/ch0
+          input_args: preset-rtsp-udp
           roles:
             - record
         - path: rtsp://thingino:thingino@IP-ADDRESS-OF-WUUK:554/ch1
+          input_args: preset-rtsp-udp
           roles:
             - detect
       output_args:
