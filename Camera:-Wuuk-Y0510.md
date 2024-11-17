@@ -64,7 +64,7 @@ Links to the two versions to download from the Thingino website, are included he
 
 In the root folder of the sd card place the `.bin` you download, having renamed it `autoupdate-full.bin` 
 
-### Final check & Flashing
+## Final check & Flashing
 
 Your SD card should be MBR formatted and contain the following
 ```                                             
