@@ -80,4 +80,7 @@ cameras:
 ### Optional: Integrate with Scrypted for HKSV
 
 - Use Scrypted to bridge Frigate feeds to HomeKit Secure Video (HKSV).
+   1. Note the go2rtc IP address and name of each go2rtc camera and register in Scripted as an RTSP Camera Plugin:
+      1. Main RTSP Stream URL: `rtsp://192.168.0.12:8554/cam1`
+      1. Substream RTSP Stream URL: `rtsp://192.168.0.12:8554/cam1_sub`
 - [Dummy MQTT switches](https://www.reddit.com/r/Scrypted/comments/ycmyyv/how_do_i_add_motion_sensor_trigger_via_mqtt/) can be configured in Scrypted to listen to Frigate MQTT motion events.
