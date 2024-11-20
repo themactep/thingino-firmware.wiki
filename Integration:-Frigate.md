@@ -12,14 +12,14 @@ This guide explains how to set up the Thingino open-source camera firmware to wo
 ## Configuration Steps
 
 1. Set AAC Audio on the Thingino Camera
-  1. Access the Thingino camera's web interface or configuration tool.
-  1. Confirm the RTSP server is enabled.
-  1. Set the audio codec to AAC.
-    - This is a mandatory requirement for compatibility with go2rtc.
-    - Ensure that both the main stream (ch0) and substream (ch1) have AAC audio enabled.
+   1. Access the Thingino camera's web interface or configuration tool.
+   1. Confirm the RTSP server is enabled.
+   1. Set the audio codec to AAC.
+      - This is a mandatory requirement for compatibility with go2rtc.
+      - Ensure that both the main stream (ch0) and substream (ch1) have AAC audio enabled.
 1. Note the RTSP endpoints and Camera IP address of each camera:
-  - Main stream: rtsp://thingino:thingino@[CAMERA_IP]/ch0
-  - Substream: rtsp://thingino:thingino@[CAMERA_IP]/ch1
+   1. Main stream: rtsp://thingino:thingino@[CAMERA_IP]/ch0
+   1. Substream: rtsp://thingino:thingino@[CAMERA_IP]/ch1
 
 ## Configure go2rtc
 Add the RTSP streams to your go2rtc configuration, replacing the `[CAMERA_IP]` with that of your Camera, and `cam1` stream name with any other appropriate name. Example configuration:
@@ -60,14 +60,14 @@ cameras:
 
 - Ensure the preset-record-generic-audio-copy output argument is used to retain AAC audio.
 - Define roles for each stream:
-  - record: For video and audio recording.
-  - detect: For motion detection and analytics.
+   - record: For video and audio recording.
+   - detect: For motion detection and analytics.
 
 ## Test and Verify Configuration
 1. Restart the go2rtc and Frigate services.
 1. Open the Frigate Web UI and verify:
-  - Both streams are displayed correctly.
-  - Audio is functioning.
+   - Both streams are displayed correctly.
+   - Audio is functioning.
 1. Use logs to check for errors like timeouts or audio codec mismatches.
 
 ## Optional: Advanced Features
