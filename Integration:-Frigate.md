@@ -74,8 +74,7 @@ cameras:
 ### Optimize Connectivity
 
 - Increase timeout values if you encounter connectivity issues with the Thingino camera.
-- Ensure stable Wi-Fi or wired connections for the cameras.
-- Consider switching to ethernet where available
+- Consider switching to ethernet where available to improve connectivity.
 
 ### Optional: Integrate with Scrypted for HKSV
 
