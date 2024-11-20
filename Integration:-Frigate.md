@@ -42,7 +42,7 @@ Edit the Frigate configuration file (frigate.yml) to link the go2rtc streams:
 
 ```
 cameras:
-  backyard:
+  cam1:
     enabled: true
     ffmpeg:
       output_args:
