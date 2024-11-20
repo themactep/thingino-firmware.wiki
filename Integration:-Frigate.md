@@ -67,7 +67,7 @@ cameras:
 1. Restart the go2rtc and Frigate services.
 1. Open the Frigate Web UI and verify:
   - Both streams are displayed correctly.
-  - Audio is functioning and encoded in AAC.
+  - Audio is functioning.
 1. Use logs to check for errors like timeouts or audio codec mismatches.
 
 ## Optional: Advanced Features
