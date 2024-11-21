@@ -17,6 +17,9 @@ WebRTC allows you to connect with your Thingino device via a browser without the
 ## 5. **Home Assistant and Other Integrations (e.g., Frigate)**
 You can also integrate Thingino with smart home platforms such as **Home Assistant** or other applications like **Frigate**. These platforms allow you to remotely monitor and control your Thingino device with user-friendly interfaces.
 
+## 6. **Mobile Access via Apps (e.g., TinyCam)**
+Once you have set up any of the above remote access methods, you can also use mobile apps such as **TinyCam** to view and control your Thingino device from your smartphone or tablet. TinyCam is a popular app that supports many IP cameras and provides an easy way to remotely monitor your device on the go. 
+
 ---
 
 There are many guides available to help configure the various methods described above. Searching the web for setup instructions is a great way to find the resources you need to get started and make the most out of your remote access configuration.
