@@ -26,8 +26,6 @@ Alternatively, we have personally tested the following devices and can confirm t
 
 ### Device Info
 
-All models use the GC2053/GC2063 sensor.
-
 | MODEL     | FCC ID         | PCB VER                           |  SoC  | WIFI             |
 |-----------|----------------|-----------------------------------|-------|------------------|
 | WYZEC2    | 2ANJHWYZEC2    | 2019-06-38                        | T20X  | SDIO: RTL8189FTV |
@@ -40,6 +38,7 @@ All models use the GC2053/GC2063 sensor.
 | WYZEC3    | 2AUIUWYZEC3B   | WYZEV3_T31GC2053 V2.03_20211206   | T31X  | SDIO: RTL8189FTV |
 | WYZEC3    | 2AUIUWYZEC3F   | WYZEV3_T31AGC2053 V3.2_20210714   | T31AL | SDIO: ATBM6031   |
 | WVDBV1    | 2AUIUWVDB1A    | WYZEDB3_MB_T31_2.2                | T31X  | SDIO: RTL8189FTV |
+| WVDWDV2   | 2AUIUWVDWDV2   | N/A                               | T31X  | SDIO: ATBM6031 |
 | WYZECP2   | 2AUIUWYZECP2   | DF3-MCU-S01-V2.2                  | T31X  | SDIO: ATBM6031   |
 | WYZECPAN3 | 2AUIUWYZECPAN3 | WYZE PAN V3 MB V 1.3              | T31X  | SDIO: ATBM6031   |
 | ATOMCAM2  |                | V3C_T31GC2063 V1.1_202001110      | T31ZX | SDIO: ATBM6031   |
