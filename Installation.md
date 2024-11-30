@@ -1,8 +1,5 @@
-Installation
-============
-
-Methods
--------
+Installation Methods
+--------------------
 
 There are lots of ways to install firmware on hardware devices, and different vendors and hardware designs have different approaches.
 Below is a list of methods to replace the stock firmware on your camera, listed from the most reliable to the easiest:
