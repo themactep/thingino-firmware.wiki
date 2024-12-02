@@ -61,9 +61,9 @@ Visit the [[Porting Guide|Porting-Guide]] on information on porting a new device
 See our complete table of [[Supported Hardware|Tech-Info-‐-Supported-Hardware]].
 
 
-### Is My Data Safe? Do You Collect Data Metrics or Telemetry?
+### Is my data safe? Do you collect data, metrics or telemetry?
 
-Thingino does not collect any data metrics or telemetry, ensuring your data remains solely on your device and entirely under your control. Being fully open source, Thingino allows you to audit the code and verify its operations, providing full transparency and peace of mind.  
+Thingino does not collect any data, metrics, or telemetry, ensuring your data remains solely on your device and entirely under your control. Being fully open source, Thingino allows you to audit the code and verify its operations, providing full transparency and peace of mind.  
 
 :no_entry_sign:**_We Don't Want Your Data!_**:no_entry_sign:
 
