@@ -48,9 +48,9 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 - `day_night_ircut` - Whether to enable IRCUT on night mode and disable on day mode, defaults to `false`
 - `day_night_white` - Whether to enable the white light LED on night mode and disable on day mode, defaults to `false`
 - `gpio_ircut` - GPIO pins for IRCUT driver, can be one or two pins, depending on drive type
-- `gpio_ir850` - GPIO pin for enabling/disabling 850nm IR LEDs
-- `gpio_ir940` - GPIO pin for enabling/disabling 940nm IR LEDs
-- `gpio_white` - GPIO pin for enabling/disabling white light LEDs
+- `gpio_ir850` - GPIO pin for 850nm IR LEDs
+- `gpio_ir940` - GPIO pin for 940nm IR LEDs
+- `gpio_white` - GPIO pin for white light LEDs
 - `pwm_ch_ir850` - PWM Channel of 850nm IR LED
 - `pwm_ch_ir940` - PWM Channel of 940nm IR LED
 - `pwm_ch_white` - PWM Channel of white light LED
