@@ -40,7 +40,7 @@ For example, a camera placed behind a window will be blinded by IR LEDs reflecti
 
 The camera can have several illumination groups: IR LEDs of different wavelengths and/or white light LED. Infrared light of 850 nm can be seen with the naked eye, 940 nm is not seen by most people, but you can see it with a cell phone camera.
 
-![Screenshot-1731360972](https://github.com/user-attachments/assets/14800aba-3f1a-4020-96f1-ee2a3fd08e77)
+![image](https://github.com/user-attachments/assets/7728342d-f895-495b-807c-c25bc0dfd06e)
 
 `irled` controls the infrared illumination (IR LED) by setting a corresponding GPIO pin to a high or low state. Different cameras can have different schematics, and the LED can be activated either in high pin state or in low pin state. The correct control variant can be set in the form above with the `active low` checkbox for pins that activate the lighting in low state. If you want the lighting group to be active on boot, check the `lit on boot` checkbox and save the form.
 
