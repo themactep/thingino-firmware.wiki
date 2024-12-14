@@ -8,7 +8,7 @@ Switching between night and day mode is controlled by the `/sbin/nightmode` scri
 
 The `nightmode` script reads the current gain value from the image sensor and compares it to two threshold values stored in the environment: `day_night_max` and `day_night_min`.
 
-![Screenshot-1731360180](https://github.com/user-attachments/assets/a01407c1-519c-4642-a721-17656b46d36d)
+![image](https://github.com/user-attachments/assets/11cb282d-eab6-47f5-b0c8-ab87dcda18e9)
 
 The gain value is opposite to the brightness of the scene. It is the amount of gain needed to normalize the image.
 
@@ -29,6 +29,12 @@ Night Mode:
     Black & White Mode
 
 Each of the three components can be controlled separately by its own script.
+
+The `daynight` script toggles multiple components at once. You can choose which parameters to leave unchanged.
+For example, a camera placed behind a window will be blinded by IR LEDs reflecting off the glass, so you may want to uncheck the IR LED options in the form below.
+
+![image](https://github.com/user-attachments/assets/4c8c37fe-0f67-40a7-9d7d-e58d191936b3)
+
 
 ### Infrared/White Illumination
 
