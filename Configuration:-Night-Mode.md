@@ -81,7 +81,7 @@ An example of controlling the direction of a switcher with two GPIO pins:
 
 GPIO pins are set in the form below:
 
-![Screenshot-1731362654](https://github.com/user-attachments/assets/89e064a9-c9d9-4d1e-b15d-efa7ba9f161f)
+![image](https://github.com/user-attachments/assets/f3a428b3-9446-4d84-9281-d045ee8438d6)
 
 The voltage applied to the switch is controlled by the opposite states of the GPIO pins. The driver solenoid is a robust but fragile component that converts energy into motion. If the solenoid does not convert energy into motion, it will generate heat and may overheat or even burn.
 
