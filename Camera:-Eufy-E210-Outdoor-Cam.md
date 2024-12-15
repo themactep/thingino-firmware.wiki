@@ -7,7 +7,7 @@ FCCID: `2AOKB-T8441`
 | Component      | Details          |
 |----------------|------------------|
 | **SoC**        | Ingenic T31X     |
-| **Sensor**     | SC3336           |
+| **Sensor**     | SC3338           |
 | **Flash**      | 32MB             |
 | **WiFi**       | bcm43438a1       |
 | **Ethernet**   | None             |
