@@ -1,6 +1,23 @@
 Eufy E210 Outdoor Cam  
 FCCID: `2AOKB-T8441`
 
+## Device Specifications
+
+### Hardware
+| Component      | Details          |
+|----------------|------------------|
+| **SoC**        | Ingenic T31X     |
+| **Sensor**     | SC3336           |
+| **Flash**      | 32MB             |
+| **WiFi**       | bcm43438a1       |
+
+### LEDs
+| Type           | Details          |
+|----------------|------------------|
+| **Status LED** | Blue / Red       |
+| **White LEDs** | 2x White LEDs    |
+| **IR LEDs**    | 850nm x4         |
+
 ![image](https://github.com/user-attachments/assets/a31a1c05-d041-4058-bffa-afd266151ae4)
 
 ---
