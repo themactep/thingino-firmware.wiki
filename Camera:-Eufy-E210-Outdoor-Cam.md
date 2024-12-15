@@ -10,6 +10,9 @@ FCCID: `2AOKB-T8441`
 | **Sensor**     | SC3336           |
 | **Flash**      | 32MB             |
 | **WiFi**       | bcm43438a1       |
+| **Ethernet**   | None             |
+| **Power**      | USB              |
+| **Data**       | USB              |
 
 ### LEDs
 | Type           | Details          |
