@@ -1,3 +1,10 @@
+Eufy E210 Outdoor Cam  
+FCCID: `2AOKB-T8441`
+
+![image](https://github.com/user-attachments/assets/a31a1c05-d041-4058-bffa-afd266151ae4)
+
+---
+
 Unusual hardware design for LED control:
 
 Observations:
