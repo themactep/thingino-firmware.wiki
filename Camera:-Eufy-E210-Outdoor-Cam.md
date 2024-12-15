@@ -52,4 +52,4 @@ graph TD
 | IR LED ON      | Set (1)  | Set (1)  | Clear (0)| Set (1)  |
 | IR LED OFF     | Clear (0)| Clear (0)| Clear (0)| Clear (0)|
 | Both LEDs ON   | Set (1)  | Set (1)  | Set (1)  | Set (1)  |
-| Both LEDs OFF  | Set (1)  | Set (1)  | Clear (0)| Clear (0)|
+| Both LEDs OFF  | Clear (0)| Clear (0)| Clear (0)| Clear (0)|
