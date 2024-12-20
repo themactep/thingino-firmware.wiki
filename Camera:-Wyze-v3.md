@@ -5,13 +5,13 @@ The `FCC ID` on the label may be used to identify the correct image.  Full detai
 https://github.com/themactep/thingino-firmware/wiki/Camera:-Hualai-(Wyze,-Atom,-Neos,-Personal)#device-info  )  
 
 # General Tooling and Resources
-* [Automatic no-tools installer](https://youtu.be/3ajS7Xzlmis) (video walk through)
+* [wltechblog Automatic no-tools installer](https://youtu.be/3ajS7Xzlmis) (video walk through)
+* [wltechblog Installation Guide](https://github.com/wltechblog/thingino-installers/tree/main/wyze-cam-3)
 * [Non-Intrusive Installer](https://thingino.com/wyze-c3)
 * [Sample camera breakdown](https://github.com/themactep/thingino-firmware/wiki/Hardware-Identification)
 * [Ingenic USB Cloner](https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner)
   *  [Flashing with Cloner (video)](https://www.youtube.com/watch?v=SJgadXkdwzw)
 * [Camera disassembly (video)](https://www.youtube.com/watch?v=VUTTJREU3mI)
-* [wltechblog Installation Guide](https://github.com/wltechblog/thingino-installers/tree/main/wyze-cam-3)
 * [WiFi Tips and Tricks](https://github.com/themactep/thingino-firmware/wiki/WiFi-Tips-and-Tricks#my-mac-address-has-changed)
 
 # LED states throughout boot process
