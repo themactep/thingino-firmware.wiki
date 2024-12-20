@@ -12,6 +12,7 @@ https://github.com/themactep/thingino-firmware/wiki/Camera:-Hualai-(Wyze,-Atom,-
   *  [Flashing with Cloner (video)](https://www.youtube.com/watch?v=SJgadXkdwzw)
 * [Camera disassembly (video)](https://www.youtube.com/watch?v=VUTTJREU3mI)
 * [wltechblog Installation Guide](https://github.com/wltechblog/thingino-installers/tree/main/wyze-cam-3)
+* [WiFi Tips and Tricks](https://github.com/themactep/thingino-firmware/wiki/WiFi-Tips-and-Tricks#my-mac-address-has-changed)
 
 # LED states throughout boot process
 ##  Immediately after power
