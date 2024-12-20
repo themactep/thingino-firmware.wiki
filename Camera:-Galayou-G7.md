@@ -1,6 +1,7 @@
 # Galayou G7 Camera Installation Guide
 
 ## Required Materials
+- Galayou G7 (T23)
 - Micro SD card
 - USB-TTL adapter (optional, for monitoring progress)
 - Small tool for shorting flash pins
