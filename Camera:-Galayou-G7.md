@@ -1,4 +1,4 @@
-# Galayou G7 Camera Installation Guide
+# Installation Guide
 
 ## Required Materials
 - Galayou G7 (T23)
