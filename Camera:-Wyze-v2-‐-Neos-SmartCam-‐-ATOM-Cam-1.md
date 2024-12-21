@@ -43,23 +43,21 @@ Download this zip file and extract it to your computer.
  [niti-wyze_c2_cp1.7z](https://thingino.com/dl/niti-wyze_c2_cp1.7z)
 
 #### Disk 1 
-```
+`
 This step in the process will upgrade the bootloader to the one that can load a custom kernel for use in Disk 2.
-```
+`
 1. Format the first SD card to FAT32.
 2. Copy content of the `card1/` directory to the card.
 3. Insert the card into the camera.
 4. Press and Hold the SETUP button, and power on the camera. 
 5. After 5 seconds and the light changes, release the button.
 6. Wait for the device to click and reboot. 
-
 `The camera lights will change througout the process. Its initially Yellow while the bootup occurs, after you lift your finger from the setup button the light will be solid blue. First click, then the camera completes the flash with a flashing lightshow. You will hear a click and the light will go off then solid yellow.  This process can take anywhere between 1-2minutes`
 
 #### Disk 2
-```
+`
 This step in the process will flash a compatible version (Wyze v2 4.9.8.1002) onto the camera to complete the next steps of backing up the firmware and extracting the sensor and board details. 
-```
-
+`
 1. Format the second SD card to FAT32.
 2. Copy content of the `card2/` directory to the card.
 3. Insert the card into the camera.
@@ -68,13 +66,12 @@ This step in the process will flash a compatible version (Wyze v2 4.9.8.1002) on
 6. Wait for the device to click and reboot. 
 
 `The lights will show yellow momentarily, then solid blue.  Wait for the camera to click and reboot. The camera will show a flashing yellow light once complete.  
-``
+`
 
 #### Disk 3
-```
+`
 This step is about backing up the firmware you just installed and dumping the details about the board and sensor and preparing the camera to flash Thingino
-```
-
+`
 1. Format the second SD card to FAT32.
 2. Copy content of the `card3/` directory to the card.
 3. Insert the card into the camera.
@@ -95,9 +92,9 @@ Goto the [Thingino Main](https://thingino.com/) page and find the model > and Se
 Download this file you will need it to create disk 4. 
 
 #### Disk 4
-``` 
+`
 This step is where you will actually flash the thingo image.  Use the specific file you downloaded from the previous step. 
-```
+`
 1. Format the second SD card to FAT32.
 2. Copy the file to the SD card and rename the file to `autoupdate-full.bin`
 3. Insert the card into the camera.
