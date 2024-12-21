@@ -8,12 +8,11 @@
 
 ## SD Card Preparation
 
-1. Download and write U-Boot to the SD card:
+1. Download and write U-Boot to the SD card, following [this guide](https://github.com/themactep/thingino-firmware/wiki/Boot:-MMC-SD):
    ```bash
    wget https://github.com/gtxaspec/u-boot-ingenic/releases/download/uboot-xb1-2024-12-19/u-boot-isvp_t23n_msc0_mmc1bit.bin
    dd if=u-boot-isvp_t23n_msc0_mmc1bit.bin of=/dev/sdX bs=512 seek=34
    ```
-Following [this guide](https://github.com/themactep/thingino-firmware/wiki/Boot:-MMC-SD)
 
 2. Download the firmware and place it on the SD card:
    ```bash
