@@ -77,6 +77,7 @@ cameras:
 
 - Increase timeout values if you encounter connectivity issues with the Thingino camera.
 - Consider switching to ethernet where available to improve connectivity.
+- Switch your ffmpeg input arguments from `preset-rtsp-restream-low-latency` to `preset-rtsp-restream` if your connectivity is not stable.
 
 ### Optional: Integrate with Scrypted for HKSV
 
