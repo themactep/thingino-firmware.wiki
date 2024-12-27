@@ -49,11 +49,11 @@ cameras:
         record: preset-record-generic-audio-copy
       inputs:
         - path: rtsp://127.0.0.1:8554/cam1?timeout=15
-          input_args: preset-rtsp-restream
+          input_args: preset-rtsp-restream-low-latency
           roles:
             - record
         - path: rtsp://127.0.0.1:8554/cam1_sub?timeout=15
-          input_args: preset-rtsp-restream
+          input_args: preset-rtsp-restream-low-latency
           roles:
             - detect
     live:
