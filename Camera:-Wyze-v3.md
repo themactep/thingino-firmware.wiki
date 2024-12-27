@@ -111,5 +111,13 @@ You generally should not need to use Cloner with the Wyze v3, since a bootloader
   b. Should look like:
 ![image](https://github.com/user-attachments/assets/32c69808-49a9-4e59-a912-0cdbb238460c)
 
+## Connectors
+
+- `GND`, `TX`, `RX` - Serial connection to UART port.
+- `5-6` - pins to short for freezing the flash chip.
+- `1` - pin # 1 of the flash chip for clip orientation.
+
+![image](https://github.com/user-attachments/assets/984f7eaf-43dc-4cda-906e-1569ca499d64)
+
 
 
