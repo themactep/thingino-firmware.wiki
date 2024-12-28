@@ -1,4 +1,4 @@
-# NFS Support in Thingino
+# NFS
 
 Network File System (NFS) is natively integrated into Thingino, allowing you to mount remote network shares to your device.
 
