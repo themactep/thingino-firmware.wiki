@@ -253,5 +253,8 @@ Note: Not all sensors supported on all SOC models
 **Sigmastar**  
 18. SSW101B  
 
+**WuQi Micro**
+19. WQ9001
+
 ## WWAN Modems (GSM/LTE/5g)
 1. Yuga CLM920
