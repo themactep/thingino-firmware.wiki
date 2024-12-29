@@ -1,10 +1,25 @@
-The Ingenic USB Cloner application is a PC side utility that interfaces with the "USB-Boot" mode built into Ingenic SOCs.
-By placing the SOC into "USB-Boot" mode, you are able to use the Ingenic USB Cloner to directly flash the firmware chip
-without physically removing, or interfacing to the flash chip.  This method simplifies firmware backup and installation on capable devices.
+The Ingenic USB Cloner application is a PC side utility that interfaces with the "USB-Boot" mode built into Ingenic SoC.
+By placing the SoC into "USB-Boot" mode, you are able to use the Ingenic USB Cloner to directly flash the firmware chip without physically removing, or interfacing to the flash chip.  This method simplifies firmware backup and installation on capable devices.
+
+## Cloner mode
+
+A camera in Cloner mode exposes the USB boot device, which is accessible from a PC via a USB connection. Running `sudo dmesg | tail` on the PC side should give you an output similar to this:
+
+```
+[ 2511.717473] usb 3-3.1: new full-speed USB device number 9 using xhci_hcd
+[ 2511.818099] usb 3-3.1: not running at top speed; connect to a high speed hub
+[ 2511.819738] usb 3-3.1: New USB device found, idVendor=a108, idProduct=c309, bcdDevice= 1.00
+[ 2511.819748] usb 3-3.1: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[ 2511.819752] usb 3-3.1: Product: Ã	 USB Boot Device
+[ 2511.819755] usb 3-3.1: Manufacturer: Ingenic
+```
+
+## Working with Cloner
 
 This guide provides step-by-step instructions for completing a full backup and writing a firmware binary to your device. It is designed to walk you through the process, helping you become familiar with the Ingenic Cloner tool. However, please note that this guide is not intended to be an all-inclusive reference and does not cover all features of Cloner. It focuses on the basic steps needed to perform the outlined tasks, offering a foundation for using the utility effectively.
 
-## Downloading Cloner  
+### Downloading Cloner
+
 > [!TIP]
 > For better success and compatibility, we strongly recommend using the Linux version of Ingenic USB Cloner.
 
@@ -27,7 +42,7 @@ Open the Cloner application.
 > [!IMPORTANT]  
 > The options described in the screenshots will not match if you did not load the `cloner` bundle as outlined in the previous steps.
 
-## Enable configuration mode  
+### Unlocking configuration mode  
 
 If the **Lock Level** is not 0, change the **Lock Level** from **2**, to **0**
 
@@ -39,7 +54,7 @@ Enter **_!@#_** (_exclamation mark_, _"at" symbol_, _number sign_) as the passwo
 
 ![](https://thingino.com/a/cloner-0-4.png)
 
-## Cloner configuration
+### Cloner configuration
 
 After entering the password in the previous step, the **Config** button should now appear in the main screen. Click the **Config** button in the top-right corner.
 
@@ -165,19 +180,20 @@ If your camera is equipped with a USB wireless module, the USB port will most li
   <img src="https://github.com/user-attachments/assets/3ba22645-a9c4-408d-97aa-b475774d5568" width="320" alt="USB wifi module pins">
 </a>
 
-### Force the system to go into cloner mode
+
+### Force the system to go into Cloner mode
 
 To initiate a Cloner session from a running system, you need to damage the bootloader to force SoC to expose USB connection on boot.
 
 > [!CAUTION]
 > This action is irreversible, so you need to know what you are doing, and be ready to revive a possible brick!
 
-To erase bootloder from U-Boot shell, run
+To erase bootloader from U-Boot shell, run
 ```
 sf probe; sf erase 0 +1; reset
 ```
 
-To erase bootloder from Linux shell, run
+To erase bootloader from Linux shell, run
 ```
 flash_eraseall /dev/mtd0 && restart -f
 ```
@@ -187,7 +203,8 @@ short pins 5 and 6 on the flash chip as described above.
 
 ### Videos
 
-#### Setting up Cloner on Windows 
+#### Setting up Cloner on Windows
+
 [![Setting up Cloner on Windows](https://i.ytimg.com/vi/GqStXVXOPWg/0.jpg)](https://youtu.be/GqStXVXOPWg)
 
 #### Flashing firmware with Cloner over USB
@@ -197,4 +214,3 @@ short pins 5 and 6 on the flash chip as described above.
 #### Flashing Wyze V3 with cloner in realtime 
 
 [![Flashing Wyze V3 with cloner in realtime](https://img.youtube.com/vi/SJgadXkdwzw/0.jpg)](https://youtu.be/SJgadXkdwzw)  
-    
