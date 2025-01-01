@@ -12,9 +12,9 @@ Spread the word, and help newcomers find their way.
 
 In Thingino, common sense is the foundation of our development decisions. While it's easy to get lost in technical details and complex solutions, we believe that simplicity and practicality should guide our work.  
 
-Embedded development often lacks this straightforward approach — we aim to change that.
+Embedded development often lacks this straightforward approach - we aim to change that.
 
-We prioritize clear, effective solutions over unnecessary complexity. This means thinking critically about what truly needs to be done and finding the most efficient way to achieve it. If a solution is obvious and works well, we embrace it — prioritizing simplicity and effectiveness over complexity.
+We prioritize clear, effective solutions over unnecessary complexity. This means thinking critically about what truly needs to be done and finding the most efficient way to achieve it. If a solution is obvious and works well, we embrace it - prioritizing simplicity and effectiveness over complexity.
 
 In a field where over-engineering is common, we stand by the principle that good development is driven by a balance of knowledge, experience, and simple, practical thinking.  
 
