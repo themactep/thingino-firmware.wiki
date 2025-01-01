@@ -1,6 +1,6 @@
 ## Community
 
-We are a welcoming and friendly group of embedded development enthusiasts. However, respect must be earned — it is not given automatically, and special treatment should not be expected.
+We are a welcoming and friendly group of embedded development enthusiasts. However, respect must be earned - it is not given automatically, and special treatment should not be expected.
 
 When you join the conversation, come not just to take, but also to share with others.
 
