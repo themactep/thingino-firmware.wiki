@@ -201,6 +201,37 @@ To stop gdbserver, run `monitor exit` in the client, then exit the client with `
 [3]: https://github.com/buildroot/buildroot/compare/master...themactep:buildroot:master
 [4]: https://github.com/themactep/thingino-firmware
 
+Development Workflows
+----------------
+When making changes to source file or configuration files for a camera / module / fragment, it's likely that you'll want to test lots of changes relatively quickly.
+
+## Changes to Camera files
+Camera configuration files will usually start with the following header:
+```
+# NAME: <whatever>
+# MODULE: <whatever>
+```
+
+### Module Reference
+The `# MODULE` line is interpreted to include the contents of a file with the name specified from `configs\modules`.  For example, `# MODULE t31l_sc3338_atbm6032` will include the contents of the file at `configs/modules/t31l_sc3338_atbm6032`
+
+When changing a camera to use a different module, it's generally recommended to run `make cleanbuild`.
+
+### Other Camera Configurations
+When modifying a camera configuration, it's generally sufficient to run `make fast` (for a multi-threaded build) or `make all` (for a single-threaded)
+
+
+## Changes to environment files
+The camera config file being built should contain a `U_BOOT_ENV_TXT` value which points to a file in the `environment` directory.  
+
+Properties defined within this file are described in [Camera Configuration](https://github.com/themactep/thingino-firmware/wiki/Camera-configuration).
+
+When making changes to the committed `uEnv.txt` file, it's necessary to rebuild the [U-Boot](https://github.com/themactep/thingino-firmware/wiki/U%E2%80%90Boot-Cheatsheet) package in order for the changes to be included in a new firmware build.
+```
+make rebuild-uboot
+make clean all
+```
+
 ---
 
 ## Source Code Repositories
