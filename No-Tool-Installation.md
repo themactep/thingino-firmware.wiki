@@ -24,11 +24,7 @@ The [Cinnado D1](https://www.cinnado.com/D1) and [AOQEE C1](https://www.aoqee.co
 
 The steps would be as follows:
 
-First, download the appropriate firmware image for the processor model you identified.
-
-For T23: https://github.com/themactep/thingino-firmware/releases/download/firmware/thingino-cinnado_d1_t23n.bin
-
-For T31: https://github.com/themactep/thingino-firmware/releases/download/firmware/thingino-cinnado_d1_t31l.bin
+First, download the appropriate firmware image for the processor model you identified from https://thingino.com/
 
 Now, rename the firmware file to v4_all.bin and place it on the SD card.
 
