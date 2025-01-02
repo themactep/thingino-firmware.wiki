@@ -232,6 +232,15 @@ make clean all
 > [!TIP]
 > Include `debug=1` when you intend to iterate rapidly on firmware build changes.  This removes the requirement to set `root` credentials on the device after each flash.   It's also possible to set `wlanssid` and `wlanpass` here so you don't need to manually configure WiFi credentials with each flash.
 
+## Flashing new builds
+Once you have a shiny new `.bin` file, you'll want to flash it onto the camera to actually run and test:
+
+* Directly flash the chip using [SNANDer / CH341a](https://github.com/themactep/thingino-firmware/wiki/CH341A-Programmer#writing-the-firmware)
+* Flash the chip over IP
+  * U-Boot and Thingino: `make upgrade_ota IP=192.168.1.100`
+  * No U-Boot:           `make update_ota IP=192.168.1.100`
+
+
 ---
 
 ## Source Code Repositories
