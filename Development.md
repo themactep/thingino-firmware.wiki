@@ -212,9 +212,13 @@ Camera configuration files will usually start with the following header:
 # MODULE: <whatever>
 ```
 
-The `# MODULE` line is interpreted to include the contents of a file with the name specified from `configs\modules`.  For example, `# MODULE t31l_sc3338_atbm6032` will include the contents of the file at `configs/modules/t31l_sc3338_atbm6032`
+The `# MODULE` line is interpreted to include the contents of a file with the name specified from `configs\modules`.  For example, `# MODULE t31l_sc3338_atbm6032` will include the contents of the file at `configs/modules/t31l_sc3338_atbm6032`.  
 
-When changing a camera to use a different module, it's generally recommended to run `make cleanbuild`.
+Modules are a definition of the SoC/CPU, the WiFi chipset and the Imaging sensor, and are often shared amongst multiple different camera models.  
+
+For help identifying the image sensor, [see this](https://github.com/themactep/thingino-firmware/wiki/Porting-Guide#finding-image-sensor)
+
+When changing a camera to use a different module, it's generally recommended to run `make cleanbuild`. 
 
 When modifying a camera configuration, it's generally sufficient to run `make fast` (for a multi-threaded build) or `make all` (for a single-threaded)
 
