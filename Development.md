@@ -227,6 +227,8 @@ The camera config file being built should contain a `U_BOOT_ENV_TXT` value which
 
 Properties defined within this file are described in [Camera Configuration](https://github.com/themactep/thingino-firmware/wiki/Camera-configuration).
 
+Amongst other values, GPIO pins for the specific camera model are defined in the `uenv.txt` file.  For help identifying GPIO pins, [see this](https://github.com/themactep/thingino-firmware/wiki/Porting-Guide#finding-gpio)
+
 When making changes to the committed `<camera-name>.uenv.txt` file, it's necessary to rebuild the [U-Boot](https://github.com/themactep/thingino-firmware/wiki/U%E2%80%90Boot-Cheatsheet) package in order for the changes to be included in a new firmware build.
 ```
 make rebuild-uboot
