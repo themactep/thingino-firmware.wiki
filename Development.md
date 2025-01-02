@@ -226,11 +226,14 @@ The camera config file being built should contain a `U_BOOT_ENV_TXT` value which
 
 Properties defined within this file are described in [Camera Configuration](https://github.com/themactep/thingino-firmware/wiki/Camera-configuration).
 
-When making changes to the committed `uEnv.txt` file, it's necessary to rebuild the [U-Boot](https://github.com/themactep/thingino-firmware/wiki/U%E2%80%90Boot-Cheatsheet) package in order for the changes to be included in a new firmware build.
+When making changes to the committed `<camera-name>.uenv.txt` file, it's necessary to rebuild the [U-Boot](https://github.com/themactep/thingino-firmware/wiki/U%E2%80%90Boot-Cheatsheet) package in order for the changes to be included in a new firmware build.
 ```
 make rebuild-uboot
 make clean all
 ```
+
+> [!TIP]
+> Include `debug=1` when you intend to iterate rapidly on firmware build changes.  This removes the requirement to set `root` credentials on the device after each flash.   It's also possible to set `wlanssid` and `wlanpass` here so you don't need to manually configure WiFi credentials with each flash.
 
 ---
 
