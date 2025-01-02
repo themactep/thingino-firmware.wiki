@@ -212,14 +212,11 @@ Camera configuration files will usually start with the following header:
 # MODULE: <whatever>
 ```
 
-### Module Reference
 The `# MODULE` line is interpreted to include the contents of a file with the name specified from `configs\modules`.  For example, `# MODULE t31l_sc3338_atbm6032` will include the contents of the file at `configs/modules/t31l_sc3338_atbm6032`
 
 When changing a camera to use a different module, it's generally recommended to run `make cleanbuild`.
 
-### Other Camera Configurations
 When modifying a camera configuration, it's generally sufficient to run `make fast` (for a multi-threaded build) or `make all` (for a single-threaded)
-
 
 ## Changes to environment files
 The camera config file being built should contain a `U_BOOT_ENV_TXT` value which points to a file in the `environment` directory.  
