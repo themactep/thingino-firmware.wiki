@@ -111,4 +111,11 @@ You can even use the IP camera itself pointing it to a reflective surface and mo
 **IR LEDs in a reflection without the IR cut filter**  
 ![color-onircut-offirled-on](https://github.com/user-attachments/assets/2ec78c82-56ca-41e1-8b27-07b79a90a34b)
 
+Finding Image Sensor
+-------------
+If your camera's image sensor is unknown and physically inaccessible, you may be able to use `sinfo.ko` [Discord Link](https://discord.com/channels/1086012062649565286/1318395249965662219/1323446620779581563) to identify the sensor.
+
+Place the file somewhere in the camera's filesystem.  If you have terminal access to the camera, you can use `xmodem` or `scp` to transfer the file.  Alternatively, you may include the file in a firmware build by placing the file in `overlay/upper/` and running `make cleanbuild` and re-flashing the firmware.
+
+Once the file is on the camera, run `insmod sinfo.ko` to load the module.  Then run `echo 1 > /proc/jz/sinfo/sinfo` to trigger the scan; It will stall for a few seconds.  Once it returns, run `dmesg` and review the output for a line similar to this: `sinfo: Successful sensor detection: sc3338, I2C Bus: 0, I2C Address: 0x30`
 
