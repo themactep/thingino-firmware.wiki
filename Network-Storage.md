@@ -24,3 +24,17 @@ mount -t nfs -o nolock 192.168.1.1:/mnt/share /mnt/nfs
 - Ensure the mount point directory exists before mounting
 - The NFS server must have the share properly exported
 - Network connectivity must be established between server and device
+
+# SMB (CIFS)
+
+Thingino supports CIFS (SMB) but it is not enabled by default. To enable CIFS support, you can add the following build option to your configuration:
+
+```bash
+BR2_PACKAGE_THINGINO_KOPT_CIFS=y
+```
+
+This option will:
+1. Enable the necessary kernel configurations for CIFS support.
+2. Include CIFS utilities in your build.
+
+For detailed instructions on modifying your build configuration, refer to the [Build Configuration](https://github.com/themactep/thingino-firmware/wiki/Buildroot#localfragment-and-localmk) section of the Thingino wiki.
