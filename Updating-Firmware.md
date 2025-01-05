@@ -18,7 +18,7 @@ First, it’s important to understand the two approaches to updating the camera 
 
 ### From the Web Interface
 
-Head to the "Tools > Sysupgrade Tool" within the web interface. The sysupgrade tool runs the sysupgrade command (see below) and posts the output of the command in the web page so you can see the progress of the upgrade.  
+Head to the "Tools > Flash Operations" within the web interface. The sysupgrade tool runs the sysupgrade command (see below) and posts the output of the command in the web page so you can see the progress of the upgrade.  
 
 ![image](https://github.com/user-attachments/assets/da45b2d9-6386-422d-87bb-b07b1d0b698a)
 
