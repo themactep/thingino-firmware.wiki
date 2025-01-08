@@ -7,12 +7,12 @@ Some Ingenic-based devices can enter "USB Cloner Mode" without requiring disasse
 1. **Micro-USB OTG Adapter**
    - A Micro-USB to USB-A adapter is required. This adapter enables the device to act as a USB host.  
    Example image:  
-   ![Micro-USB OTG Adapter](https://github.com/user-attachments/assets/22fe85bb-3a66-4dc7-b0fb-23733ec6ecc8)
+   ![Micro-USB OTG Adapter](https://github.com/user-attachments/assets/dc627f15-8a5a-421c-86de-662a3ca4e091)
 
 2. **USB-A to USB-A Cable**
    - This cable has identical USB-A connectors on both ends and is used to connect the OTG adapter to your computer.  
    Example image:  
-   ![USB-A to USB-A Cable](https://github.com/user-attachments/assets/ccf6c22d-9fc9-4b19-98ed-053602ced71f)
+   ![USB-A to USB-A Cable](https://github.com/user-attachments/assets/a342296f-bf1f-4d50-ba15-bc4cbca36eaa)
 
 ---
 
