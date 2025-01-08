@@ -5,7 +5,7 @@ Some Ingenic-based devices can enter "USB Cloner Mode" without requiring disasse
 #### Prerequisites
 
 1. **Micro-USB OTG Adapter**
-   - A Micro-USB to USB-A adapter is required. This adapter enables the device to act as a USB host.  
+   - A Micro-USB to USB-A OTG adapter is required. This adapter triggers the special boot mode in the SoC.  
    Example image:  
    ![Micro-USB OTG Adapter](https://github.com/user-attachments/assets/dc627f15-8a5a-421c-86de-662a3ca4e091)
 
