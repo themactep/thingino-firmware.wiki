@@ -43,3 +43,11 @@ After the device is in USB Cloner Mode, follow the instructions outlined in the 
 - Ensure that you use good cables and adapters to avoid connection issues.
 
 By using these cable adapters, you can save time and avoid the hassle of opening your device to short pins for cloner mode access.
+
+#### Devices
+
+Units confirmed to support USB Cloner Mode via OTG:
+
+- Eufy E210
+- Wyze Pan v2
+- Wyze Doorbell V1
