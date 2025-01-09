@@ -1,1 +1,1 @@
-coming soon!
+coming soon!![Wansview y1]("C:\Users\ostoj\Downloads\IMG_20250108_173503_HDR.jpg")
