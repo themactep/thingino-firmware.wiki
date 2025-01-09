@@ -41,6 +41,7 @@ After the device is in USB Cloner Mode, follow the instructions outlined in the 
 
 - This method works for devices equipped with a Micro-USB port and supported by the Ingenic USB Cloner utility.
 - Ensure that you use good cables and adapters to avoid connection issues.
+- Disable 'forced reboot' in Cloner settings unless you want Cloner to continue to cycle (Cloner will reboot the device when its completed operations, which starts Cloner Boot mode again and continue cycling until you stop the Cloner manually or unplug the device.
 
 By using these cable adapters, you can save time and avoid the hassle of opening your device to short pins for cloner mode access.
 
@@ -48,6 +49,6 @@ By using these cable adapters, you can save time and avoid the hassle of opening
 
 Units confirmed to support USB Cloner Mode via OTG:
 
-- Eufy E210
+- Eufy E210, E220
 - Wyze Pan v2
 - Wyze Doorbell V1
