@@ -33,7 +33,7 @@ Some Ingenic-based devices can enter "USB Cloner Mode" without requiring disasse
 
 #### Follow the Cloner Guide
 
-After the device is in USB Cloner Mode, follow the instructions outlined in the [[Ingenic USB Cloner Guide](https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner)](https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner). You can skip the step that requires shorting pins on the chip, as this cable setup bypasses the need for it.
+After the device is in USB Cloner Mode, follow the instructions outlined in the [Ingenic USB Cloner Guide](https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner). You can skip the step that requires shorting pins on the chip, as this cable setup bypasses the need for it.
 
 ---
 
