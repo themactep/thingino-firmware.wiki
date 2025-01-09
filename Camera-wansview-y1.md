@@ -2,4 +2,6 @@
 
 ## Opening the device
 
+Use a hairdryer and a plastic tool to remove harmlessly the black 
+
 ![IMG_20250109_091647_HDR](https://github.com/user-attachments/assets/6a83abd4-9869-473d-8e6c-755da7314f38)
