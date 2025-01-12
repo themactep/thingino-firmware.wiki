@@ -40,7 +40,7 @@ The CPU will boot from the SD card, so long as the on board bootloader is damage
 > [!IMPORTANT]  
 > When flashing a blank flash memory chip or if the bootloader is not installed, the Ingenic SoC will automatically enter "USB/MMC-Boot" mode, and shorting pins on the flash chip is **not** necessary. However, if the device is attempting to read from onboard flash, you may need to prevent this by either shorting specific pins on the flash memory or using the system to erase the chip beforehand.
 
-#### Booting the Device
+#### Flash Bypass
 
 Locate the flash memory chip on the camera circuit board. Typically this is a square chip with 8 pins labeled _25Q64_ or _25Q128_, rarely _25L64_ or _25L128_. If you have trouble locating the chip, try taking some pictures of your board from both sides.  You can then try and reach out to our [[community|Resources-and-Links#information]] for further assistance.
 
