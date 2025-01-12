@@ -31,10 +31,30 @@ To boot your device from an SD card, you'll need a U-Boot binary specifically bu
 
 #### Booting the Device
 
+The CPU will boot from the SD card, so long as the on board bootloader is damaged, or if the flash chip is empty ( has been erased ).
+
 1. Insert the prepared SD card into your device.
 2. Power on the device.
 3. The device should attempt to boot from the SD card. If successful, it will load the bootloader from the card.
+
 > [!IMPORTANT]  
-> You may need to prevent the device from reading from the on board flash.  This may involve shorting pins on the flash memory.  Check the wiki for more information.
+> When flashing a blank flash memory chip or if the bootloader is not installed, the Ingenic SoC will automatically enter "USB/MMC-Boot" mode, and shorting pins on the flash chip is **not** necessary. However, if the device is attempting to read from onboard flash, you may need to prevent this by either shorting specific pins on the flash memory or using the system to erase the chip.
+
+Locate the flash memory chip on the camera circuit board. Typically this is a square chip with 8 pins labeled _25Q64_ or _25Q128_, rarely _25L64_ or _25L128_. If you have trouble locating the chip, try taking some pictures of your board from both sides.  You can then try and reach out to our [[community|Resources-and-Links#information]] for further assistance.
+
+Pins 5 and 6 of the SOIC8 chip are on the opposite corner of pin 1, indicated by the embossed or drawn dot next to it.
+
+![](https://thingino.com/a/flash-chip-dot.png)
+
+Once you are ready to begin, short-circuit pins 5 and 6 of the flash chip with a small metal object, a screwdriver or tweezers.
+
+Short pins 5 and 6 ON THE FLASH CHIP, not SoC or any other chip, use the photos as a reference, as described in this document.
+
+> [!CAUTION]
+> __Do not try to short-circuit any random chip! It will most likely burn your camera circuit.__
+
+![](https://thingino.com/a/flash-chip-short.png)
+
+While maintaining the short, power on the device, wait 5 seconds, then release the short.  The device should have booted from the bootloader on the SD card.
 
 This method provides a recovery path for devices with damaged onboard bootloaders. If it does not work, verify the GPIO power requirements or try alternative recovery methods.
