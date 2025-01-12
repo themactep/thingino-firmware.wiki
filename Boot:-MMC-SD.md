@@ -34,5 +34,7 @@ To boot your device from an SD card, you'll need a U-Boot binary specifically bu
 1. Insert the prepared SD card into your device.
 2. Power on the device.
 3. The device should attempt to boot from the SD card. If successful, it will load the bootloader from the card.
+> [!IMPORTANT]  
+> You may need to prevent the device from reading from the on board flash.  This may involve shorting pins on the flash memory.  Check the wiki for more information.
 
 This method provides a recovery path for devices with damaged onboard bootloaders. If it does not work, verify the GPIO power requirements or try alternative recovery methods.
