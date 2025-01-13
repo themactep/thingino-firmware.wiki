@@ -5,7 +5,7 @@ The doorbell camera uses a [CC1310](https://www.ti.com/product/CC1310) chip that
 
 Each chime has a 4-digit MAC that's printed on the back, such as `77:D8:FD:53`.
 
-## Using the doorbell_ctl command
+## Using the doorbell_ctrl command
 
 ### Pairing a new chime
 
