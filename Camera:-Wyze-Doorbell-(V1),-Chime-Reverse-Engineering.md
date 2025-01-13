@@ -5,25 +5,37 @@ The doorbell camera uses a [CC1310](https://www.ti.com/product/CC1310) chip that
 
 Each chime has a 4-digit MAC that's printed on the back, such as `77:D8:FD:53`.
 
-## Use with Thingino
+## Using the doorbell_ctl command
 
-An already paired chime can be used with Thingino as follows
+### Pairing a new chime
 
-- Turn on power to the transceiver by setting GPIO 61 high:
-```
-gpio high 61
-```
-- Put `/dev/ttyS0` in raw mode and 115200 baud
-```
-stty -F /dev/ttyS0 raw
-stty -F /dev/ttyS0 speed 115200
-```
-- You can now send sounds. (the `SUB1G_INIT` command below appears to not be necessary.)
+Make note of the 4 digit mac address on the back of the chime and plug in the chime. Hold the button until it enters pairing mode (slow blue flash on the led).
 
-## Pairing a chime
+Send the following command from the doorbell's command line (substitute the mac address for your chime):
+```
+doorbell_ctrl -p 00:11:22:33
+```
+The chime will make a noise when the pairing is complete. This process can take a couple of tries.
 
-Put the chime in pairing mode (by holding the reset button), then send the `VERIFY_RESULT` packet (listed below).
-This should bring the chime out of pairing mode. 
+### Play a Chime
+
+To play a chime from the command line, issue the following command(substitute the mac address for your chime):
+```
+doorbell_ctrl 00:11:22:33 6 1 1
+```
+The full syntax for that command is:
+```
+doorbell_ctrl -d MACADDR SOUND_NUMBER[0-19] VOLUME[1-8] REPEAT
+```
+
+### Edit the Button Configuration
+
+To make the chime work with the doorbell button, you need to edit /etc/thingino-button.conf. Near the bottom of the file you will see the following:
+```
+KEY_1 RELEASE 0 doorbell_ctrl 00:11:22:33 6 1 1
+```
+Edit your chime's mac address into that command and change the chime, volume, and repeat settings as you see fit.
+
 
 ## Message Format
 The communication protocol appears to be as follows.  
