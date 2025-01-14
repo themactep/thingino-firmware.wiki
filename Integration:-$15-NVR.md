@@ -71,3 +71,6 @@ Resources
 ![image](https://github.com/user-attachments/assets/bf639f4b-febf-4d0a-b042-c191c088aaa0)
 
 <https://www.printables.com/model/1094266-ingenic-a1-nvr-case>
+
+Alternate case for newer board/port layout:
+<https://www.printables.com/model/1148794-ingenic-a1-nvr-case-new-board-layout>
