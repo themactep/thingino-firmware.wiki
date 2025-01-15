@@ -60,3 +60,7 @@ Short pins 5 and 6 ON THE FLASH CHIP, not SoC or any other chip, use the photos 
 While maintaining the short, power on the device, wait 5 seconds, then release the short.  The device should have booted from the bootloader on the SD card.
 
 This method provides a recovery path for devices with damaged onboard bootloaders. If it does not work, verify the GPIO power requirements or try alternative recovery methods.
+
+### Devices
+Devices working with this method:
+- Aoquee C1
