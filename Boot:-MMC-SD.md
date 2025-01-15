@@ -62,5 +62,5 @@ While maintaining the short, power on the device, wait 5 seconds, then release t
 This method provides a recovery path for devices with damaged onboard bootloaders. If it does not work, verify the GPIO power requirements or try alternative recovery methods.
 
 ### Devices
-Devices working with this method:
+The following devices are known to work with this installation method:
 - Aoquee C1
