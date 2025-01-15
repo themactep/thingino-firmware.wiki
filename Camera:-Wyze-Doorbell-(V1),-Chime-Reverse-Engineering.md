@@ -36,6 +36,10 @@ KEY_1 RELEASE 0 doorbell_ctrl 00:11:22:33 6 1 1
 ```
 Edit your chime's mac address into that command and change the chime, volume, and repeat settings as you see fit.
 
+Restart the button service to make the update active, or wait until next reboot:
+```
+service restart thingino-button
+```
 
 ## Message Format
 The communication protocol appears to be as follows.  
