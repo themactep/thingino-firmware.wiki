@@ -15,6 +15,27 @@ Camera logs are stored on temporary storage, which is a RAM disk. This means
 these logs will be lost after a reboot. If you need to keep logs for a longer
 period, you can use a syslog server to store them.
 
-Setup a syslog server on your network and configure the camera to send logs to
-the server by adding remote syslog server IP address to `rsyslog_ip` parameter
-of U-Boot environment, e.g.: `fw_setenv rsyslog_ip 192.168.1.66`
+Install `rsyslog` on a Linux machine your network:
+
+```
+sudo apt update
+sudo apt install rsyslog
+```
+Edit `/etc/rsyslog.conf` to allow the server to accept remote logs:
+
+```
+# provides UDP syslog reception
+module(load="imudp")
+input(type="imudp" port="514")
+
+# provides TCP syslog reception
+module(load="imtcp")
+input(type="imtcp" port="514")
+```
+
+Configure your cameras to send logs to the rsyslog server by adding its IP address
+to `rsyslog_ip` parameter of U-Boot environment: 
+
+```
+fw_setenv rsyslog_ip 192.168.1.66
+```
