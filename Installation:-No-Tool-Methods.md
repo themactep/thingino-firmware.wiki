@@ -1,4 +1,4 @@
-The [[Installation]] page provides general information that's independent of SoC and vendor on how to install Thingino.
+The [[Installation: General]] page provides general information that's independent of SoC and vendor on how to install Thingino.
 
 Certain cameras allow the installation by leveraging the vendor's firmware update process without requiring tools to open the device.
 Be aware that this process may be changed by the vendor, so there's no guarantee that this method will continue to work.  
