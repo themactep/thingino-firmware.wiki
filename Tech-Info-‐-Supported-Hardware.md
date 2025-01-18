@@ -40,8 +40,16 @@ Ingenic XBurst-1:
 25. T31ZX  
 26. T31XL  
 
-Ingenic XBurst-2:  
-**_Coming Soon_**
+Ingenic XBurst-2 (experimental):  
+
+**T40 (Shark):**  
+27. T40N  
+28. T40NN  
+29. T40A  
+30. T40XP  
+
+**T41 (Marmot):**  
+**_Coming Soon_**  
 
 ## Sensors 
 Note: Not all sensors supported on all SOC models
