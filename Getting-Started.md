@@ -43,14 +43,14 @@ Once you have your device, there are several methods to create a full backup and
    - Note that the usb cords included with cameras typically do not have data lines, you will need to provide your own tested cord. Also note that the presence of a USB port on the camera does not necessarily mean that USB data transfer is possible on the camera; the port may be used just to power the camera.
 
 **b. Install via No-Tool Installation:**
-   - Some devices support a [no-tool installation](https://github.com/themactep/thingino-firmware/wiki/No-Tool-Installation) method, allowing you to flash Thingino without any special hardware tools. This method is ideal for users who want a straightforward installation process, with no device disassembly required. Device specific instructions can be found in the wiki.
+   - Some devices support a [no-tool installation](https://github.com/themactep/thingino-firmware/wiki/Installation:-No-Tool-Methods) method, allowing you to flash Thingino without any special hardware tools. This method is ideal for users who want a straightforward installation process, with no device disassembly required. Device specific instructions can be found in the wiki.
 
 **c. Install via Flash Chip Programmer:**
    - For advanced users, or if other installation methods are not feasible, you can use a [flash chip programmer](https://github.com/themactep/wiki/blob/master/hacking/ch341a-programmer.md) to backup and then install Thingino. This method requires disassembling the device and connecting a programmer to the device's flash chip. It’s recommended for users with experience in hardware programming.
 
 **d. Install via U-Boot/SD-Card:**
    - Some cameras can be flashed via SD Card from the stock UBoot bootloader prompt.  This method requires that you access and then
-    interrupt the stock firmware's boot process via the [[UART console|Installation#from-an-sd-card]], load the image from the SD Card, and
+    interrupt the stock firmware's boot process via the [[UART console|Installation:-General#from-an-sd-card]], load the image from the SD Card, and
     flash it via UBoot's flash write commands.
 
 ### Initial Setup After Installing Thingino
