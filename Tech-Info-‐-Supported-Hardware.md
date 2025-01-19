@@ -269,3 +269,8 @@ Note: Not all sensors supported on all SOC models
 
 ## WWAN Modems (GSM/LTE/5g)
 1. Yuga CLM920
+
+## USB Ethernet Adapters  
+1. ASIX AX88772(A-E)  
+2. CDC-NCM  
+3. CDC-ECM (cdc_ether)  
