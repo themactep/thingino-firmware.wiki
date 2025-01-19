@@ -6,8 +6,7 @@ Thingino provides built-in support for several USB networking adapters. The foll
 
 - **ASIX AX88772-based USB adapters**: These are well-supported and should work seamlessly with Thingino.
 - **CDC-Ethernet networking adapters**: Many Ethernet adapters that support CDC-Ethernet are also fully compatible with Thingino.
-
-The necessary drivers for these adapters are pre-enabled in all Thingino builds for devices that support USB OTG data, meaning there is no need for manual driver installation or configuration.
+- **CDC-NCM networking adapters**: Modern USB Ethernet devices using the Network Control Model protocol are supported, offering higher throughput through packet bundling. Many newer USB network adapters and mobile broadband modems use this standard.
 
 #### Using USB Networking
 
