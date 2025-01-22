@@ -5,7 +5,7 @@ The Wyze Doorbell is easy to flash with Thingino without any disassembly needed.
 ## Required Materials
 
 1. Wyze Doorbell V1 (WVDB1)
-2. USB OTG adapter
+2. Micro USB to USB OTG Adapter
 3. USB-A to USB-A cable
 
 ## Initial Prep
