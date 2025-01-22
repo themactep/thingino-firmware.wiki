@@ -1,6 +1,6 @@
-# Xiaomi Mijia 1080p Camera [SXJZ02M]
+# Xiaomi Mijia 1080p Camera [SXJ02ZM]
 
-This page outlines the necessary changes required to run the Thingino firmware on the Xiaomi Mijia 1080p camera, also known as the SXJZ02M.
+This page outlines the necessary changes required to run the Thingino firmware on the Xiaomi Mijia 1080p camera, also known as the SXJ02ZM.
 
 ![image](https://github.com/user-attachments/assets/d1302d7a-3504-43b8-81c4-d744ed2815fd)
 
@@ -22,8 +22,8 @@ You have several options to obtain a compiled binary for this camera:
 
 ## Compiling the Firmware
 It is recommended to use the LXC or Docker-based development environment prepared for compiling Thingino.  
-Once the environment is set up, run `./user_menu.sh` and select the camera **xiaomi_sxjz02m**.  
-After several minutes, the firmware will be compiled, and you will get a file named `thingino-xiaomi-sxjz02m.bin`.  
+Once the environment is set up, run `./user_menu.sh` and select the camera **xiaomi_sxj02zm**.  
+After several minutes, the firmware will be compiled, and you will get a file named `thingino-xiaomi-sxj02zm.bin`.  
 
 ### Default Environment Variables
 * `day_night_color=true`
@@ -105,7 +105,7 @@ It is recommended to make a backup of your data before flashing a new firmware. 
 Then, you will be ready to flash a new firmware:
 1. `Erase` the flash
 2. `Read` to check if all values are 0xFF (Empty)
-3. Open the `thingino-xiaomi-sxjz02m.bin` file and press `Write`
+3. Open the `thingino-xiaomi-sxj02zm.bin` file and press `Write`
 4. After flashing, it is recommended to make a `Verify`
 
 ## 4. Soldering and mounting the camera
