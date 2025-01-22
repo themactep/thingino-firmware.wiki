@@ -25,33 +25,6 @@ It is recommended to use the LXC or Docker-based development environment prepare
 Once the environment is set up, run `./user_menu.sh` and select the camera **xiaomi_sxj02zm**.  
 After several minutes, the firmware will be compiled, and you will get a file named `thingino-xiaomi-sxj02zm.bin`.  
 
-### Default Environment Variables
-* `day_night_color=true`
-* `day_night_ir850=false`
-* `day_night_ir940=true`
-* `day_night_ircut=true`
-* `day_night_max=8000`
-* `day_night_min=3000`
-* `day_night_white=true`
-* `disable_eth=true`
-* `enable_updates=true`
-* `gpio_default=50i 72o 25o 26o 76O 75o 59i 43o 47o 60O`
-* `gpio_ir940=72`
-* `gpio_ircut=25 26`
-* `gpio_led_b=76o`
-* `gpio_led_y=75o`
-* `gpio_mmc_cd=59`
-* `gpio_mmc_power=43o`
-* `gpio_speaker=63`
-* `gpio_usb_en=47O`
-* `gpio_wlan=60O`
-* `ispmem=8M@0x2000000`
-* `osmem=32M@0x0`
-* `rmem=24M@0x2800000`
-* `wlandev=8189fs`
-
-**NOTE:** For now, these values ensure the proper functioning of the camera.
-
 # Flashing the firmware
 ## 1. Needed material
 1. CH341A Programmer
