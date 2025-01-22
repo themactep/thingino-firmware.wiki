@@ -31,7 +31,7 @@ After several minutes, the firmware will be compiled, and you will get a file na
 * `day_night_ir940=true`
 * `day_night_ircut=true`
 * `day_night_max=8000`
-* `day_night_min=2000`
+* `day_night_min=3000`
 * `day_night_white=true`
 * `disable_eth=true`
 * `enable_updates=true`
