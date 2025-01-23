@@ -52,3 +52,8 @@ Units confirmed to support USB Cloner Mode via OTG:
 - Eufy Outdoor E210, Indoor E220
 - Wyze Pan v2
 - Wyze Doorbell V1
+
+Units we know the OTG method  DOES NOT work on:
+
+- Wyze Cam V2/NEOS SmartCam
+- Wyze Cam V3
