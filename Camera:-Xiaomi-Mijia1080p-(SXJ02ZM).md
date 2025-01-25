@@ -100,7 +100,18 @@ In order, the pins are labeled as Tx, RX, GND, GND, and N/A.
 
 ![image](https://github.com/user-attachments/assets/0d3eae67-05b8-4454-8f67-a8653954f0fb)
 
+# Camera Update
+Before updating the camera, it is necessary to adjust the memory addressing and size values to ensure there is enough space for the update in the system. To do this, connect through SSH or UART and run the following command before updating:
 
+`fw_setenv osmem 40M@0x0; fw_setenv ispmem 8M@0x2800000; fw_setenv rmem 16M@0x3000000; reboot
+`
+
+This will allocate more space to the system memory, reducing the memory available to other parts of the system.
+
+After rebooting, update the camera following the instructions [here](https://github.com/themactep/thingino-firmware/wiki/Updating-Firmware). Once the update is complete, restore the memory values to their default settings with the following command:
+
+`fw_setenv osmem 32M@0x0; fw_setenv ispmem 8M@0x2000000; fw_setenv rmem 24M@0x2800000; reboot
+`
 
 _Thanks to [amricko0b](https://github.com/anmaped/openfang/commits?author=amricko0b) who wrote the dissasembly instructions in openfang repo_
 
