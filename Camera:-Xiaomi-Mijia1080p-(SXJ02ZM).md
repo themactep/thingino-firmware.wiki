@@ -85,6 +85,8 @@ Then, you will be ready to flash a new firmware:
 After a succesfull flashing, you will have to solder the SOIC-8 leg again.
 Then, assemble the camera again and turn on.
 
+_Thanks to [amricko0b](https://github.com/anmaped/openfang/commits?author=amricko0b) who wrote the dissasembly instructions in openfang repo_
+
 # Starting thingino
 Thingino is ready to start. You will have to follow [these instructions](https://github.com/themactep/thingino-firmware/wiki/Configuration:-Wi%E2%80%90Fi-Access) to configure WiFi Access.
 
@@ -101,6 +103,9 @@ In order, the pins are labeled as Tx, RX, GND, GND, and N/A.
 ![image](https://github.com/user-attachments/assets/0d3eae67-05b8-4454-8f67-a8653954f0fb)
 
 # Camera Update
+These are recommendations based on experience.
+
+## Partial Update
 Before updating the camera, it is necessary to adjust the memory addressing and size values to ensure there is enough space for the update in the system. To do this, connect through SSH or UART and run the following command before updating:
 
 `fw_setenv osmem 40M@0x0; fw_setenv ispmem 8M@0x2800000; fw_setenv rmem 16M@0x3000000; reboot
@@ -113,5 +118,9 @@ After rebooting, update the camera following the instructions [here](https://git
 `fw_setenv osmem 32M@0x0; fw_setenv ispmem 8M@0x2000000; fw_setenv rmem 24M@0x2800000; reboot
 `
 
-_Thanks to [amricko0b](https://github.com/anmaped/openfang/commits?author=amricko0b) who wrote the dissasembly instructions in openfang repo_
+## Full Update
+1) Download the correct bin file and rename to `autoupdate-full.bin`
+2) Place it into a microSD with FAT32 format
+3) Insert it into your camera and power on
+4) Wait until upgrade is done. Your camera will be accesible through WiFi AP called _Thingino_.
 
