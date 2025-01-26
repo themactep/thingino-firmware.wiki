@@ -1,3 +1,10 @@
+To configure camera in home assistant, add onvif integration. Then add a new camera and let it autodiscover. In my case autodiscovery failed but it prompted me for IP address of camera. Once entering auth details it added it correctly.
+(As of 1/26/25 there is a bug in thingino firmware which makes the authentication fail. to fix that, hard reset your camera, and then reconfigure everything from scratch. after reconfiguring it will authenticate fine).
+
+The URL to get snapshot from camera is
+
+http://Y.Y.Y.Y/x/iamge.cgi
+
 # Add white led in home assistant
 
 For now it requires polling to get status.
