@@ -24,11 +24,14 @@ This consolidated installer takes our 4 step method, combines these together int
 5. After 5 seconds and the light changes, release the button.
 6. Wait for the flash process to complete. The process takes just under 4 minutes all up.
 
-Congratulations, thingino should now be installed.  
+Congratulations, thingino should now be installed.  Now you do not need the SD card at all. You can remove it forever.
 Press the setup button and you should hear a beep. Power cycle the device or Hold the Setup button to create the temporary Wifi network for configuration. Be patient, this device can take almost 30 seconds to reboot entirely.  
+
+
 #### Wifi setup. 
 Use your mobile or Computer, search for a Wifi network called Thingino_xxxx and connect to it. 
 Goto your browser and browse to the thingino.local address or 172.16.0.1 
+(There is a possible bug in thingino which prevents onvif authentication after first install. Workaround is to hard-reset the camera after first install by pressing the button at bottom, doesn't matter if sd card is inserted or not. Keep the button pressed for about 10 seconds and release it. One way to make sure that it was reset is to first set a non-default hostname on your camera and then reset. After a successful hard reset , the hostname should revert back to default value)
 
 Configure a device name, root password, Wifi SSID + Password, click save, confirm the details and save to let the device reboot. 
 
