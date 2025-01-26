@@ -3,7 +3,7 @@ To configure camera in home assistant, add onvif integration. Then add a new cam
 
 The URL to get snapshot from camera is
 
-http://Y.Y.Y.Y/x/iamge.cgi
+http://<ipOfYourCamera>/x/iamge.cgi
 
 # Add white led in home assistant
 
