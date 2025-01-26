@@ -40,6 +40,8 @@ cp ../busybox .
 reboot
 ```
 
+Sometimes dafang firmware mounts sdcard in read only mode. That will make the 'cp busybox busybox.ori' fail. In that case, take the sdcard out of camera, then on your computer, you can go to /bin folder and rename original busybox to busybox.ori and copy new busybox in that folder. After copying put the sdcard back in camera, start the camera and then continue steps below.
+
 Once the camera has reboot you should be able to go back in to the shell and run `busybox`.  You should see something like:
 
 ```text
