@@ -22,7 +22,7 @@ This guide explains how to set up the Thingino open-source camera firmware to wo
    1. Substream: rtsp://thingino:thingino@[CAMERA_IP]/ch1
 
 ## Configure go2rtc
-Add the RTSP streams to your go2rtc configuration, replacing the `[CAMERA_IP]` with that of your Camera, and `cam1` stream name with any other appropriate name. Example configuration:
+Add the RTSP streams to your go2rtc configuration, replacing the `[GO2RTC_IP]` and the `[CAMERA_IP]` with that of Frigate and your Camera respectively, and `cam1` stream name with any other appropriate name. Example configuration:
 
 ```
 go2rtc:
@@ -31,6 +31,10 @@ go2rtc:
       - ffmpeg:#input=-timeout 15000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch0
     cam1_sub:
       - ffmpeg:#input=-timeout 15000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch1
+  webrtc:
+    candidates:
+      - [GO2RTC_IP]:8555
+      - stun:8555
 ```
 
 - cam1: Points to the primary RTSP stream (ch0).
