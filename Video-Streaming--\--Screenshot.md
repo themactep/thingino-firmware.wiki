@@ -27,12 +27,16 @@ An M-JPEG is available at
 
 `http://ip/x/mjpeg.cgi`
 
+The username/password is `root` and your root password (default `root`).
+
 **Still Image Snapshot:**
 
 You can capture a still image snapshot from your camera using the following URL:
 
-`http://ip/x/image.cgi`
+`http://ip/image.jpg`
+
+This url uses basic auth with default username/password - thingino/thingino
+
 
 For both M-JPEG and the still image, replace `ip` with the actual IP address of your camera.
-The username/password is `root` and your root password (default `root`).
-HTTP Basic Authentication is used.
+
