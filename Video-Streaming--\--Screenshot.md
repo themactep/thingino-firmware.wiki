@@ -27,7 +27,7 @@ An M-JPEG is available at
 
 `http://ip/x/mjpeg.cgi`
 
-The username/password is `root` and your root password (default `root`).
+The username/password is `root` and your root password (default `root`). (basic auth)
 
 **Still Image Snapshot:**
 
