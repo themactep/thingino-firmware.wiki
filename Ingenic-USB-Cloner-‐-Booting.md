@@ -29,6 +29,9 @@ Some Ingenic-based devices can enter "USB Cloner Mode" without requiring disasse
 3. **Verify the Connection:**
    - Check that your computer detects the device in cloner mode. If it does, you are ready to proceed.
 
+Video of the process:
+https://www.youtube.com/shorts/sRiBUtaGxl4
+
 ---
 
 #### Follow the Cloner Guide
