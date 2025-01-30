@@ -25,6 +25,7 @@
 
 ### C
 
+- CBR - Constant Bitrate
 - C2G - Color-to-Gray
 - CCTV - Closed-circuit Television
 - CDU - Clock Distribution Unit
@@ -65,6 +66,7 @@
 ### F
 
 - FAT - File Allocation Table
+- FIXQP - Fixed Quality Picture
 - FM - Frequency Modulated
 - FLL - Frequency-Locked Loop
 - FPGA - Field-Programmable Gate Array
@@ -201,6 +203,7 @@
 
 ### V
 
+- VBR - Variable Bitrate
 - VCO - Voltage-Controlled Oscillator
 - VPL - Verifying Program Loader
 - VPU - Vision Processing Unit
