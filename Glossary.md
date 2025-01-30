@@ -25,8 +25,8 @@
 
 ### C
 
-- CBR - Constant Bitrate
 - C2G - Color-to-Gray
+- CBR - Constant Bitrate
 - CCTV - Closed-circuit Television
 - CDU - Clock Distribution Unit
 - CGU - Clock Generation Unit
