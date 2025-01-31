@@ -1,3 +1,5 @@
+The following is a list of hardware currently supported by Thingino (as of January 2025):
+
 ## SOC Models
 
 Ingenic XBurst-1:  
