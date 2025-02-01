@@ -18,6 +18,9 @@ Some Ingenic-based devices can enter "USB Cloner Mode" without requiring disasse
 
 #### Steps to Boot into USB Cloner Mode
 
+> [!IMPORTANT]
+> A standard USB to Micro-USB cable will **NOT** work.
+
 1. **Prepare the Cables:**
    - Attach the Micro-USB OTG adapter to your device’s Micro-USB port.
    - Connect one end of the USB-A to USB-A cable to the OTG adapter and the other end to your computer.
