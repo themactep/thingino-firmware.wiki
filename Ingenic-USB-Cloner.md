@@ -21,7 +21,7 @@ This guide provides step-by-step instructions for completing a full backup and w
 ### Downloading Cloner
 
 > [!TIP]
-> For better success and compatibility, we strongly recommend using the Linux version of Ingenic USB Cloner.
+> For better success and compatibility, we strongly recommend using the Linux version of Ingenic USB Cloner. If you need to run cloner on other flavors of Linux (e.g. Fedora) see the [tips](#running-cloner-on-other-linux-distros) section below.
 
 Download the Cloner application for your operating system using the links below. Extract the program to a working directory on your computer.
 
@@ -201,6 +201,48 @@ flash_eraseall /dev/mtd0 && restart -f
 Obviously, you only want to do that for flashing a new firmware. For making a backup of the existing firmware,
 short pins 5 and 6 on the flash chip as described above.
 
+### Running Cloner on other Linux Distros
+
+The cloner download is designed to run on Ubuntu and, specifically, with libudev.so.0. The application itself is statically linked and may run just fine on other distros, however this is not the case for e.g. Fedora 41+ which ships with libudev.so.1. In order to run this code simply without any major reinstalls or access to another machine or virtual machine (and the USB pass through pain the latter will bring), you can simply install a minimal Ubuntu OS into a folder and run cloner from there.
+
+Steps
+
+1. Install the ```mkosi``` tool for your distro
+2. Create an empty folder e.g. ```ubuntu```
+3. Inside that folder create a file called ```mkosi.conf``` with the following contents:
+```
+[Distribution]
+Distribution=ubuntu
+Release=noble
+
+[Output]
+Format=directory
+
+[Content]
+Bootable=no
+Packages=bash,x11-apps,sudo,libudev0,xkb-data,usbutils
+```
+4. Create another folder called ```mkosi.extra``` and inside this folder create a further folder called ```root```
+5. Extract the cloner tool from the download into this folder such that you have a folder called: ```mkosi.extra/root/cloner-2.5.43-ubuntu_thingino```
+6. Place any other firmware files you may need into the ```mkosi.extra/root/``` folder too.
+7. Run ```xhost +``` (this opens up access to your X11 desktop to any connections - make sure you trust your network until your next reboot!)
+8. Become root (```sudo -s``` or ```su```) while still in in the ```ubuntu``` folder.
+9. Run ```mkosi``` in the top level ```ubuntu``` folder (this will create a folder called ```image``` with your Ubuntu install there in)
+10. ```mount -o bind /proc image/proc```
+11. ```mount -o bind /sys image/sys```
+12. ```mount -o bind /dev image/dev```
+13. ```chroot image /bin/bash```
+14. You are now inside an Ubuntu chroot!
+15. ```export DISPLAY=:0```
+16. ```cd /root/cloner-2.5.43-ubuntu_thingino/```
+17. ```bin/64bit/cloner_64```
+18. At this stage, the cloner GUI should appear and you should be able to use it as per the other instructions.
+19. After quitting cloner, you can use ```ctrl+d``` to logout of your Ubuntu chroot.
+20. You should now be back to root on your host machine.
+21. ```umount image/dev```
+22. ```umount image/sys```
+23. ```umount image/proc```
+24. You can now delete the whole ```ubuntu``` folder as needed.
 ### Videos
 
 #### Setting up Cloner on Windows
