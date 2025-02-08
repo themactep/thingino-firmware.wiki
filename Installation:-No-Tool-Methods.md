@@ -36,7 +36,7 @@ You can also follow along with this Youtube video! https://www.youtube.com/watch
 Original script : https://gist.github.com/wltechblog/bcc30aca647ee8eac5cb80c6b7368b98
 
 ### Update Process
-The [WUUK Y0510] original firmware will look for a /FACTORY/factory_install.sh on the sdcard.
+The [[Camera:-Wuuk-Y0510]] original firmware will look for a /FACTORY/factory_install.sh on the sdcard.
 
 Prepare a fat32 sdcard with the script from https://github.com/mat-c/thingino-installers/blob/main/wuuk-y0510/FACTORY/factory_install.sh
 Copy at the root of sdcard thingino-wuuk_y0510_sc401ai.bin and thingino-wuuk_y0510_sc4336p.bin full update image.
