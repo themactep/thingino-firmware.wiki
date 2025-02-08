@@ -30,6 +30,22 @@ Now, rename the firmware file to v4_all.bin and place it on the SD card.
 
 Eject the card, put it in the camera, turn it on and wait two minutes, then follow the [[Wifi Portal Setup Process|Configuring-Wi‐Fi-Access#captive-portal]].
 
+## WUUK Y0510 based on T31L SoC
+
+You can also follow along with this Youtube video! https://www.youtube.com/watch?v=PhXbeY-PBgg
+Original script : https://gist.github.com/wltechblog/bcc30aca647ee8eac5cb80c6b7368b98
+
+### Update Process
+The original firmware will look for a /FACTORY/factory_install.sh on the sdcard.
+
+Prepare a fat32 sdcard with the script from https://github.com/mat-c/thingino-installers/blob/main/wuuk-y0510/FACTORY/factory_install.sh
+Copy at the root of sdcard thingino-wuuk_y0510_sc401ai.bin and thingino-wuuk_y0510_sc4336p.bin full update image.
+
+Eject the card, put it in the camera, turn it on and wait few minutes, then follow the [[Wifi Portal Setup Process|Configuring-Wi‐Fi-Access#captive-portal]].
+
+Backup of original firmware will be in backup directory. It can be restored by copying it at the root directory of sdcard.
+
+
 ## Wansview W6 / T21
 - Coming soon
 
@@ -43,5 +59,3 @@ Josh from [WLTechBlog](https://www.youtube.com/@wltechblog) published a number o
 - [Wyze Cam V2](https://youtu.be/Ax6usUOjxkY) Docs: https://github.com/wltechblog/thingino-installers/tree/main/wyze-cam-2
 - [Wyze Cam V3](https://youtu.be/3ajS7Xzlmis) Docs: https://github.com/wltechblog/thingino-installers/tree/main/wyze-cam-3
 - [Wansview W7](https://www.youtube.com/watch?v=jCRiIljSWlw) Docs: https://github.com/wltechblog/thingino-installers/tree/main/wansview-w7
-- [WUUK Y0510](https://www.youtube.com/watch?v=PhXbeY-PBgg) Docs: https://gist.github.com/wltechblog/bcc30aca647ee8eac5cb80c6b7368b98
-- [Cinnado D1](https://www.youtube.com/watch?v=40MUbIXVBNI)
