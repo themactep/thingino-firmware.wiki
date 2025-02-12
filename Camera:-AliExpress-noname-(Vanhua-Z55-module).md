@@ -1,4 +1,4 @@
-  These modules/cameras have no SD card or USB interface. They must be flashed by uart serial or tftp upload. This wiki will provide a generalized procedure to flash these cameras. For this example a Z55 aliexpress camera is flashed from an ubuntu host. Before you buy one check that it is a supported camera. This one is a 4MP T31X+GC4653 
+  These modules/cameras have no SD card or USB interface. They must be flashed by uart serial or tftp upload. This wiki will provide a generalized procedure to flash these cameras. For this example a Z55 aliexpress camera is flashed from an ubuntu host. Before you buy one check that it is a supported camera. This one is a 4MP T31X+GC4653 POE
 
  ![azz](https://github.com/user-attachments/assets/83e43681-3fd6-427a-992b-d4d20d168a3d)
  ![azd](https://github.com/user-attachments/assets/d1b06e83-e58f-4799-bdb0-6ce63ad74809)
@@ -24,7 +24,7 @@
 Plug the uart adapter into your computer and start minicom `sudo minicom`
 ctrl-a z brings up the help menu,change the tty device to /dev/ttyUSB0 and set the upload folder to where your bin file is located everything else works as default, save as dtf? and exit menu.
 
-Plug the camera in and you should see the camera boot on the screen if you are sucessful to this point.
+Plug the camera in and you should see the camera boot on the screen if you are sucessful to this point. If the camera is not POE, make sure the ethernet cable is attached.
 
 Uploading the firmware: the rom chip is 1/2 way under the heatsink, pins 5 and 6 are torward the middle of the board by the 4 pin audio connector (see board picture above).<BR>
 
