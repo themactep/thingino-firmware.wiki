@@ -41,7 +41,7 @@ At this point it should say ready to receive<BR>
 Use ctrl-a z then select s choose ymodem<BR>
 move down and select the bin file with the spacebar and hit enter<BR>
 
-After about 32 minutes it should say done, hit any key to procede<BR>
+After about 32 minutes it should say done, hit any key to proceed<BR>
 
 Flashing the rom: copy and paste<BR>
 sf probe 0; sf erase 0x0 ${flashsize};<BR>
