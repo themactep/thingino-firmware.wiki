@@ -32,7 +32,7 @@ Uploading the firmware: the rom chip is 1/2 way under the heatsink, pins 5 and 6
 the camera loads into boot shell<BR>
 
   *Copy and paste these commands:<BR>
-isvp_t31# watchdog 0
+isvp_t31# watchdog 0<BR>
 isvp_t31# setenv baseaddr 0x82000000;<BR>
 isvp_t31# setenv flashsize 0x1000000;<BR>
 isvp_t31# mw.b ${baseaddr} 0xff ${flashsize}<BR>
