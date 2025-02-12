@@ -31,7 +31,7 @@ Uploading the firmware: the rom chip is 1/2 way under the heatsink, pins 5 and 6
   *unplug camera then plug it in and within 1 to 2 seconds short pins 5 and 6 for 2 to 3 seconds until
 the camera loads into boot shell<BR>
 
-  *Copy and paste these commands:<BR>
+  *Copy and paste these commands one line at a time:<BR>
 isvp_t31# watchdog 0<BR>
 isvp_t31# setenv baseaddr 0x82000000;<BR>
 isvp_t31# setenv flashsize 0x1000000;<BR>
@@ -44,9 +44,10 @@ move down and select the bin file with the spacebar and hit enter<BR>
 
 After about 32 minutes it should say done, hit any key to proceed<BR>
 
-Flashing the rom: copy and paste<BR>
+Flashing the rom: copy and paste one line at a time<BR>
 sf probe 0; sf erase 0x0 ${flashsize};<BR>
-sf write ${baseaddr} 0x0 ${filesize}
+sf write ${baseaddr} 0x0 ${filesize}<BR>
+Then enter reset to reboot
 
 Hopefully you have sucessfully installed thingino and you can find the camera IP on the uart display. Login to the camera with the uart connection(root/root),set your password. The Camera IP should be displayed. 
 
