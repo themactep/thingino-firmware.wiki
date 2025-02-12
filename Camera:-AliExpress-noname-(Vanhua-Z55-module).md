@@ -48,7 +48,7 @@ Flashing the rom: copy and paste<BR>
 sf probe 0; sf erase 0x0 ${flashsize};<BR>
 sf write ${baseaddr} 0x0 ${filesize}
 
-Hopefully you have sucessfully installed thingino and you can find the camera url on the uart display.
+Hopefully you have sucessfully installed thingino and you can find the camera IP on the uart display. Login to the camera with the uart connection(root/root),set your password. The Camera IP should be displayed. 
 
 
 
