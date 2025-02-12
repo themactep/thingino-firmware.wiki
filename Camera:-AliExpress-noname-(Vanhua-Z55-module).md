@@ -1,4 +1,4 @@
-  These modules/cameras have no SD card or USB interface. They must be flashed by uart serial or tftp upload. This wiki will provide a generalized procedure to flash these cameras. For this example a Z55 aliexpress camera is flashed from an ubuntu host. Before you buy one check that it is a supported camera.
+  These modules/cameras have no SD card or USB interface. They must be flashed by uart serial or tftp upload. This wiki will provide a generalized procedure to flash these cameras. For this example a Z55 aliexpress camera is flashed from an ubuntu host. Before you buy one check that it is a supported camera. This one is a 4MP T31X+GC4653 
 
  ![azz](https://github.com/user-attachments/assets/83e43681-3fd6-427a-992b-d4d20d168a3d)
  ![azd](https://github.com/user-attachments/assets/d1b06e83-e58f-4799-bdb0-6ce63ad74809)
