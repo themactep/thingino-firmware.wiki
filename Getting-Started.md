@@ -82,7 +82,7 @@ For advanced configuration, connect via SSH:
 
 - **RTSP Stream URL**: Found on the camera's preview page after installation. RTSP provides better performance and lower bandwidth usage. 
  
-  - See the [[Media Streaming Endpoints|Video-Streaming]] article for more information.
+  - See the [[Media Streaming Endpoints|Media-Streaming-Endpoints]] article for more information.
 
 #### Accessing via Built-in Web-UI Preview Page
 
