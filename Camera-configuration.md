@@ -1,1 +1,0 @@
-gpio_default=6O 18O 49O 51i 59i 61O 62O
