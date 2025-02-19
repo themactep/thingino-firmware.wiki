@@ -9,20 +9,8 @@ This guide explains how to set up the Thingino open-source camera firmware to wo
 1. go2rtc: Installed as part of the Frigate setup (or as a standalone service).
 1. Network access to your Thingino camera. (Replace IP addresses and credentials as necessary.)
 
-## Configuration Steps
-
-1. Set AAC Audio on the Thingino Camera
-   1. Access the Thingino camera's web interface or configuration tool.
-   1. Set the audio codec to AAC.
-      - This is a mandatory requirement for compatibility with go2rtc.
-      - Ensure that both the main stream (ch0) and substream (ch1) have AAC audio enabled.
-   1. Confirm the RTSP server is enabled and working.
-1. Note the RTSP endpoints and Camera IP address of each camera:
-   1. Main stream: rtsp://thingino:thingino@[CAMERA_IP]/ch0
-   1. Substream: rtsp://thingino:thingino@[CAMERA_IP]/ch1
-
 ## Configure go2rtc
-Add the RTSP streams to your go2rtc configuration, replacing the `[GO2RTC_IP]` and the `[CAMERA_IP]` with that of Frigate and your Camera respectively, and `cam1` stream name with any other appropriate name. Example configuration:
+Add the RTSP streams to your go2rtc configuration, replacing the `[CAMERA_IP]` with that of your camera and the `cam1` stream name with whatever is appropriate. Example configuration:
 
 ```
 go2rtc:
@@ -31,15 +19,13 @@ go2rtc:
       - ffmpeg:#input=-timeout 15000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch0
     cam1_sub:
       - ffmpeg:#input=-timeout 15000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch1
-  webrtc:
-    candidates:
-      - [GO2RTC_IP]:8555
-      - stun:8555
 ```
 
 - cam1: Points to the primary RTSP stream (ch0).
 - cam1_sub: Points to the substream (ch1).
 - The default timeout of 5 seconds is not sufficient so 15 seconds is suggested instead. Increase the timeout parameter to ensure reliable connectivity for environments with variable network performance.
+- If you want audio, navigate to to Settings > Streamer > Audio in Thingino's WebUI and set the codec to AAC.
+  - Frigate requires the audio to be encoded in this way for video and audio recording playback.
 
 ## Configure Frigate to Use go2rtc Streams
 Edit the Frigate configuration file (frigate.yml) to link the go2rtc streams:
@@ -60,20 +46,22 @@ cameras:
           input_args: preset-rtsp-restream-low-latency
           roles:
             - detect
+            - audio
     live:
       stream_name: cam1_sub
 ```
 
-- Ensure the preset-record-generic-audio-copy output argument is used to retain AAC audio.
-- Define roles for each stream:
+- Define your roles for each stream:
    - record: For video and audio recording.
    - detect: For motion detection and analytics.
+   - audio: For audio detection.
+- The `preset-record-generic-audio-copy` output argument is used to retain AAC audio for recordings.
 
 ## Test and Verify Configuration
 1. Restart the go2rtc and Frigate services.
 1. Open the Frigate Web UI and verify:
    - Both streams are displayed correctly.
-   - Audio is functioning.
+   - Audio is functioning in the live view and recordings if desired.
 1. Use logs to check for errors like timeouts or audio codec mismatches.
 
 ## Optional: Advanced Features
@@ -83,7 +71,55 @@ cameras:
 - Consider switching to ethernet where available to improve connectivity.
 - Switch your ffmpeg input arguments from `preset-rtsp-restream-low-latency` to `preset-rtsp-restream` if your connectivity is not stable.
 
-### Optional: Integrate with Scrypted for HKSV
+### WebRTC
+WebRTC is an optional protocol that offers lower latency and can unlock advanced features such as two-way audio. You will need to choose which combination of audio codecs to use by consulting with go2rtc's [codec table.](https://github.com/AlexxIT/go2rtc?tab=readme-ov-file#codecs-madness) See [Frigate's documentation](https://docs.frigate.video/configuration/live#webrtc-extra-configuration) for more information.
+
+Here is an example of a camera outputting OPUS audio for WebRTC and AAC for Frigate recording playback:
+
+```
+go2rtc:
+  streams:
+    cam1:
+      - ffmpeg:rtsp://thingino:thingino@[CAMERA_IP]/ch0
+      - ffmpeg:cam1#audio=opus
+
+  webrtc:
+    candidates:
+      - [GO2RTC_IP]:8555
+      - stun:8555
+```
+### Two-way audio
+
+Frigate supports two way audio via the use of WebRTC. Ensure it's set up properly per the instructions above and note you may need HTTPS access to your Frigate instance since [some browsers are known to block microphone inputs on HTTP connections.](https://stackoverflow.com/questions/52759992/how-to-access-camera-and-microphone-in-chrome-without-https)
+
+First, we're going to have your camera listen on a `[PORT]` of your choosing for an incoming audio stream. The easiest way I've found to do this is by creating a script called `run.sh` on a mounted SD and `chmod +x` it. It will automatically run the following on startup:
+
+```
+sleep 30 # Give the camera time to finish booting
+nc -ll -p [PORT] -e iac -s # Listen on [PORT] and pipe to iac
+```
+
+We need to edit the file /etc/iad.json to confirm the `[SAMPLE_RATE]` for your audio as you may have to adjust it. You can test this by running the following ffmpeg command on a remote machine with different sample rates until you get clear audio from your camera:
+
+```
+ffmpeg -re -i https://wpr-ice.streamguys1.com/wpr-ideas-mp3-64 -f s16le -ac 1 -ar [SAMPLE RATE] tcp://[CAMERA IP]:[PORT]
+```
+
+Now we configure go2rtc to have a backchannel. We can do this by using an [exec source](https://github.com/AlexxIT/go2rtc/tree/master?tab=readme-ov-file#source-exec) with a pipe transport. Here's an example configuration:
+
+```
+go2rtc:
+  streams:
+    cam1:
+      - ffmpeg:rtsp://thingino:thingino@[CAMERA_IP]/ch0
+      - ffmpeg:cam1#audio=opus
+      - exec:/usr/lib/ffmpeg/7.0/bin/ffmpeg -f alaw -ar 8000 -ac 1 -i pipe:0 -f s16le -ar [SAMPLE_RATE] -ac 1 tcp://[CAMERA_IP]:[AUDIO_PORT]#backchannel=1
+      # The explicit path to the ffmpeg binary shouldn't be necessary but I couldn't get it to work otherwise
+```
+
+A microphone icon should now appear in your Frigate camera view.
+
+### Integrate with Scrypted for HKSV
 
 - Use Scrypted to bridge Frigate feeds to HomeKit Secure Video (HKSV).
    1. Note the go2rtc IP address and name of each go2rtc camera and register in Scripted as a RTSP Camera Plugin:
