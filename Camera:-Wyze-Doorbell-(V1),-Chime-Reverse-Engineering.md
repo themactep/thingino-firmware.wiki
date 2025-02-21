@@ -28,6 +28,28 @@ The full syntax for that command is:
 doorbell_ctrl -d MACADDR SOUND_NUMBER[0-19] VOLUME[1-8] REPEAT
 ```
 
+#### List of chimes
+
+1. SPACE_WAVE
+2. WIND_CHIME
+3. CURIOSITY
+4. SURPRISE
+5. CHEERFUL
+6. DOORBELL_1
+7. DOORBELL_2
+8. DOORBELL_3
+9. DOORBELL_4
+10. BIRD_CHIRP
+11. DOG_BARK_1
+12. DOG_BARK_2
+13. DOOR_CLOSE
+14. DOOR_OPEN
+15. SIMPLE_1
+16. SIMPLE_2
+17. SIMPLE_3
+18. SIMPLE_4
+19. INTRUDER
+
 ### Edit the Button Configuration
 
 To make the chime work with the doorbell button, you need to edit /etc/thingino-button.conf. Near the bottom of the file you will see the following:
