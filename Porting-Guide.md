@@ -86,7 +86,7 @@ where the letters following the pin numbers define the pin's direction and state
 - lowercase `o` means _output, low_
 - `i` means _input (both high and low)_
 
-After that, you need to define individual pins and create a configuration file as described on the [Camera Configuration](Camera-configuration) page.
+After that, you need to define individual pins and create a configuration file as described on the [Camera Configuration](https://github.com/themactep/thingino-firmware/wiki/Configuration:-General) page.
 
 Finding GPIO
 -------------
