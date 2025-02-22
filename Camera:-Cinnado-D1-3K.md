@@ -8,8 +8,8 @@ Cinnado D1 3K
 
 - SoC: T41NQ
 - Image Sensor: 
-- WiFi: ATBM6132 (USB)
-- Flash Chip: NOR 16MB 25Q128
+- Wi-Fi Module: ATBM6132 (USB)
+- Flash Chip: NOR 16MB
 - Motors: Pan, Tilt
 - Power: 5V USB-C
 
