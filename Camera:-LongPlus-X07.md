@@ -6,7 +6,10 @@ https://longplus.com/products/longplus-b1-wi-fi-security-camera-for-home-securit
 ### Hardware
 
 - SoC: Ingenic T31N (64MB)
-- Image Sensor: GC2063 (2MP) or JXF23 (2MP)
+- Image Sensor:
+  - GC2063 (2MP)
+  - JXF23 (2MP)
+  - MIS2008 (2MP)
 - Wi-Fi Module: RTL8189FTV (SDIO)
 - Flash Chip: NOR 16MB
 - Power: 5V DC microUSB
