@@ -1,0 +1,1 @@
+add `BR2_PACKAGE_GO2RTC=y` to your config to enable go2rtc compilation.
