@@ -205,6 +205,8 @@ short pins 5 and 6 on the flash chip as described above.
 
 The cloner download is designed to run on Ubuntu and, specifically, with libudev.so.0. The application itself is statically linked and may run just fine on other distros, however this is not the case for e.g. Fedora 41+ which ships with libudev.so.1. In order to run this code simply without any major reinstalls or access to another machine or virtual machine (and the USB pass through pain the latter will bring), you can simply install a minimal Ubuntu OS into a folder and run cloner from there.
 
+** While other distributions are possible, this cannot be used on non x86 systems regardless of distribution. **
+
 Steps
 
 1. Install the ```mkosi``` tool for your distro
