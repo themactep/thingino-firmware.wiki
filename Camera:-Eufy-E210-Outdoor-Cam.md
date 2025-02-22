@@ -1,20 +1,21 @@
-Eufy E210 Outdoor Cam  
-FCCID: `2AOKB-T8441`
-
-## Device Specifications
+Eufy E210 Outdoor Cam
+---------------------
 
 ### Hardware
-| Component      | Details          |
-|----------------|------------------|
-| **SoC**        | Ingenic T31X     |
-| **Sensor**     | SC3338           |
-| **Flash**      | 32MB             |
-| **WiFi**       | bcm43438a1       |
-| **Ethernet**   | None             |
-| **Power**      | USB              |
-| **Data**       | USB              |
+
+- SoC: Ingenic T31X
+- Image Sensor: SC3335 or SC3338
+- Wi-Fi Module: SYN4343 (SDIO)
+- Flash Chip: NOR 32MB
+- Power: 5V DC USB
+
+#### Variants:
+
+- [T8441](https://fccid.io/2AOKB-T8441)
+- [T8441X](https://fccid.io/2AOKB-T8441X)
 
 ### LEDs
+
 | Type           | Details          |
 |----------------|------------------|
 | **Status LED** | Blue / Red       |
@@ -23,11 +24,16 @@ FCCID: `2AOKB-T8441`
 
 ![image](https://github.com/user-attachments/assets/a31a1c05-d041-4058-bffa-afd266151ae4)
 
----
-
 Unusual hardware design for LED control:
 
-Observations:
+| Mode           | GPIO 6 | GPIO 7 | GPIO 59 | GPIO 60  |
+|----------------|--------|--------|---------|----------|
+| White LED ON   | HIGH   | LOW    | HIGH    | HIGH     |
+| White LED OFF  | LOW    | LOW    | LOW     | LOW      |
+| IR LED ON      | HIGH   | HIGH   | LOW     | HIGH     |
+| IR LED OFF     | LOW    | LOW    | LOW     | LOW      |
+| Both LEDs ON   | HIGH   | HIGH   | HIGH    | HIGH     |
+| Both LEDs OFF  | LOW    | LOW    | LOW     | LOW      |
 
 ```mermaid
 graph TD
@@ -42,14 +48,3 @@ graph TD
     GPIO60 --> WhiteLED
     GPIO60 --> IRLED[IR LED]
 ```
-
----
-
-| Mode           | GPIO 6   | GPIO 7   | GPIO 59  | GPIO 60  |
-|----------------|----------|----------|----------|----------|
-| White LED ON   | Set (1)  | Clear (0)| Set (1)  | Set (1)  |
-| White LED OFF  | Clear (0)| Clear (0)| Clear (0)| Clear (0)|
-| IR LED ON      | Set (1)  | Set (1)  | Clear (0)| Set (1)  |
-| IR LED OFF     | Clear (0)| Clear (0)| Clear (0)| Clear (0)|
-| Both LEDs ON   | Set (1)  | Set (1)  | Set (1)  | Set (1)  |
-| Both LEDs OFF  | Clear (0)| Clear (0)| Clear (0)| Clear (0)|
