@@ -1,16 +1,38 @@
-Installation
-------------
+Jooan A6M
+---------
 
-### Recommended method
+https://www.jooancam.com/products/jooan-indoor-outdoor-security-wificamera
 
-Use programming clip on the flash chip on the board and re-program in place (requires a modified CH341A programmer and a clip). See videos below:
+### Hardware
 
-1. On linux, install https://github.com/Droid-MAX/SNANDer
+- SoC: Ingenic T23N (64MB)
+- Image Sensor: SC1A4T (1MP)
+- Wi-Fi Module: Altobeam ATBM601BX or iComm SV6355
+- Flash Chip: NOR 8MB
+- Power: 5V DC USB-C
 
-2. Optional step: backup original firmware: `snander -r backup1 && snander -r backup2 && md5sum backup1 backup2`. If the checksums match, the firmware is probably saved correctly. If they don't, check your setup and repeat the process until you get two identical files.
+FCC ID: [2BBQ4-A6M-U](https://fccid.io/2BBQ4-A6M-U)
 
-3. Download firmware from thingino.com, Use `snander -e && snander -w <filename> -v` to erase the flash chip clean and write a new firmware to it with verification of the result.
+### Installation
 
+Use a programming clip on the flash chip on the board and re-program in place (requires a modified CH341A programmer and a clip).
+
+1. On Linux, install https://github.com/themactep/SNANDer
+2. Backup the original firmware:
+   ```
+   snander -r backup1
+   snander -r backup2
+   md5sum backup1 backup2
+   ```
+   If the checksums match, the firmware is probably saved correctly. If they don't, check your setup and repeat the process until you get two identical files.
+3. Download the firmware image from <https://thingino.com/>.
+4. Erase the flash chip and write a new firmware to it with verification of the result.
+   ```
+   snander -e
+   snander -w <filename> -v
+   ```
+
+#### Video
 
 [Programming Jooan A6M with a clip, pt.1](http://www.youtube.com/watch?v=lDzk7r3xyGE):
 
@@ -29,7 +51,7 @@ For in-place programming, it is necessary to cut pin 8 of the programming adapte
 [![CH341a programmer](http://img.youtube.com/vi/qXLmrmb0BJc/0.jpg)](http://www.youtube.com/watch?v=qXLmrmb0BJc "CH341a programmer")
 
 
-### Alternative methods
+#### Alternative methods
 
 * Desolder the flash chip and reprogram it in a programmer.
 * Use a [No Tool Installation](https://github.com/themactep/thingino-firmware/wiki/No-Tool-Installation) method. Doesn't exist for this camera
@@ -38,8 +60,7 @@ For in-place programming, it is necessary to cut pin 8 of the programming adapte
 * Get access to the linux shell from UART. Not possible: UART is disabled on vendor linux
 
 
-Specifications
---------------
+### Specifications
 
 * Model: Jooan A6M-U
 * Type: outdoor camera
@@ -58,7 +79,7 @@ Specifications
 * Microphone: Yes
 * Speaker: Yes
 * SD card slot: Yes
-* reset button: Yes
+* Reset button: Yes
 * Illumination:
 * White LEDs: Yes, 2x, controlled by GPIO/PWM
 * IR 850nm LEDs: Yes, 2x, controlled by GPIO/PWM
@@ -87,20 +108,20 @@ Pictures
 
 <img src="https://github.com/user-attachments/assets/68ef5fa4-dd7a-41e7-a948-2ba1c92269a4" width="400">
 
+
 ### Serial UART
 
 115200 baud, 3.3V
 
 <img src="https://github.com/user-attachments/assets/9a6e8be6-7fcd-47e5-9981-fa0878d46bcd" width="400">
 
-### Jooan A6M TX-RX Pinout:
+
+TX-RX Pinout
 
 ![jooan-a6m](https://github.com/user-attachments/assets/af52c554-9f64-491a-becc-11c9ddad78d1)
 
-Logs
-----
 
-### Vendor uboot log
+### Vendor U-Boot log
 
 <details>
   <summary>Click here</summary>
