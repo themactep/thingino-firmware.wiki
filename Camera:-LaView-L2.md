@@ -10,3 +10,17 @@ To open the camera bulb for clip-flashing, apply inward pressure (towards the in
 ![PXL_20250211_203438909](https://github.com/user-attachments/assets/84616cbf-3c08-4750-bd91-d23ba04a9dda)
 
 ![PXL_20250211_203400945](https://github.com/user-attachments/assets/46c018e1-1ae9-462a-a319-e971a5d8d892)
+
+[will add pic of 3 screws needing removed, and optional cable to temporarily disconnect for ease of programming here]
+
+Now that the unit's board is fully exposed, and the needed chip can be accessed, thingino firmware can be flashed onto it using a CH341A (or B, like I have) programmer and SOIC8 clip. Such a unit and clip can be gotten cheaply from Aliexpress if you don't mind waiting, or Amazon. It has a characteristic black PCB with a gold edge. Once you obtain it, you will need to fix the dataline voltage issue inherent in these programmers with a fairly easy fix outlined here:
+
+https://github.com/themactep/thingino-firmware/wiki/CH341A-Programmer#fixing-higher-than-needed-dataline-voltage-bug
+
+It will require cutting a trace on the backside of the programmer PCB and a small piece of wire jumper soldered in as shown in the link. Or you can use a v1.7 CH341A (green PCB with powder-blue socket) or similar device without the voltage issue and skip the need for a fix, if you prefer to. Whichever you choose, it must read 3.3v on the data lines (if the USB plug is pointed toward you, the pin headers on the right). This can be checked by using a multimeter and probing the USB plug housing and any data line pin when it is plugged in and powered. Lastly, attach another jumper (can be a bread tie if needed!) to the two end pins as shown in the link above.
+
+That done, you are ready to flash the camera's flash memory with thingino firmware. Attach the clip so the the red wire lines up near the dot on the chip shown which signifies pin 1. A tip: If you gently press forward and with a slight sideways motion while also keeping the other side of the clip well open, it should not budge; plastic fins on the clip fit between the chip's legs. Once satisfied with your positioning, gently close the other side of the clip and attempt a read. (tbc)
+
+
+
+
