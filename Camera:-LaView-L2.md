@@ -19,15 +19,21 @@ Remove the 2 screws holding the motor in place, and set to the outside. Optional
 
 ## Tools and Preparation needed
 
+![PXL_20250223_053321390](https://github.com/user-attachments/assets/9d96ab49-98eb-4de3-8008-f164a56a9581)
+A modded CH341A Programmer, with SOIC8 clip. Note: one can do as I did and insulate pin 8 rather than cutting it off.
+
 You will need a CH341A (or B, like I have) programmer and SOIC8 clip. Such a unit and clip can be gotten cheaply from Aliexpress if you don't mind waiting, or Amazon. It has a characteristic black PCB with a gold edge. Once you obtain it, you will need to fix the data line voltage issue inherent in these programmers with a fairly easy fix outlined here:
 
 https://github.com/themactep/thingino-firmware/wiki/CH341A-Programmer#fixing-higher-than-needed-dataline-voltage-bug
 
-It will require cutting a trace on the backside of the programmer PCB and a small piece of wire jumper soldered in as shown in the link. NOTE: Or you can use a v1.7 CH341A (green PCB with powder-blue socket) or similar device without the voltage issue and skip the need for a fix, if you prefer to. This would avoid the need for trace cutting and soldering.
+It will require cutting a trace on the backside of the programmer PCB and a small piece of wire jumper soldered in as shown in the link. NOTE: Or you can use a v1.7 CH341A (green PCB with powder-blue socket) or similar device without the voltage issue and skip the need for a fix, if you prefer to. This would avoid the need for trace cutting and soldering. Additionally, pin 8 of the clip adapter must be either cut off or insulated to avoid conduction (I used packing tape folded on itself, then heated briefly with a lighter).
 
 Whichever you choose, it must read 3.3v on the data lines (if the USB plug is pointed toward you, the pin headers on the right). This can be checked by using a multimeter and probing the USB plug housing and any data line pin when it is plugged in and powered. Lastly, attach another jumper (can be a bread tie if needed!) to the two end pins of the data lines as shown in the link above.
 
 ## Flashing the firmware
+
+![PXL_20250223_081747914](https://github.com/user-attachments/assets/b5d6ff91-94be-4010-8db6-debb1f2e07d0)
+Everything is attached and ready for flashing. 
 
 That done, you are ready to backup the stock firmware and flash thingino. Attach the clip so the red wire lines up near the dot on the chip shown above which signifies pin 1 (I added the dot of white enamel). A tip: If you gently press forward and with a slight sideways motion while also keeping the other side of the clip well open, it should not budge; plastic fins on the clip fit between the chip's legs. Once satisfied with your positioning (centered!), gently close the other side of the clip. 
 
@@ -49,8 +55,10 @@ Once you get a good test read, you will want to dump the stock firmware at least
 `snander_x64 -r test.bin`
 *goes to completion, says OK*
 `snander_x64 -r test2.bin`
+*goes to completion, says OK*
+*use checksum tool of choice on both bin files*
 
-If the checksum of both bin files matches, you are connected perfectly and ready to flash thingino, and have a good dump of stock firmware. Save one of those stock firmware copies in a safe place. 
+If the checksum of both bin files match, you are not only connected perfectly and ready to flash thingino, but perhaps most importantly, you have a good dump of stock firmware should you need it. Save one of those stock firmware copies in a safe place. 
 
 [under construction...]
 
