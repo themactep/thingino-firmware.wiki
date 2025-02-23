@@ -20,7 +20,7 @@ Remove the 2 screws holding the motor in place, and set to the outside. Optional
 ## Tools and Preparation needed
 
 ![PXL_20250223_053321390](https://github.com/user-attachments/assets/9d96ab49-98eb-4de3-8008-f164a56a9581)
-*A modded CH341A Programmer, with SOIC8 clip. Note: one can do as I did and insulate pin 8 rather than cutting it off.*
+*A modded CH341A Programmer, with SOIC8 clip. Note: one can do as I did and insulate pin 8 on the clip adapter rather than cutting it off.*
 
 You will need a CH341A (or B, like I have) programmer and SOIC8 clip. Such a unit and clip can be gotten cheaply from Aliexpress if you don't mind waiting, or Amazon. It has a characteristic black PCB with a gold edge. Once you obtain it, you will need to fix the data line voltage issue inherent in these programmers with a fairly easy fix outlined here:
 
