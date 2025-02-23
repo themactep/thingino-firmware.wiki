@@ -38,7 +38,7 @@ Whichever you choose, it must read 3.3v on the data lines (if the USB plug is po
 That done, you are ready to backup the stock firmware and flash thingino. Attach the clip so the red wire lines up near the dot on the chip shown above which signifies pin 1 (I added the dot of white enamel). A tip: If you gently press forward and with a slight sideways motion while also keeping the other side of the clip well open, it should not budge; plastic fins on the clip fit between the chip's legs. Once satisfied with your positioning (centered!), gently close the other side of the clip. 
 
 ![PXL_20250223_0541310422](https://github.com/user-attachments/assets/8a78fa62-a118-4eba-82ed-4e15fdcf4f87)
-*Your clip must be dead-center, like this.*
+*Your clip must be dead-center, like this. The wireless module to the right is visually ID'd as an Altobeam.*
 
 https://github.com/themactep/thingino-firmware/wiki/CH341A-Programmer
 
