@@ -17,7 +17,7 @@ Remove this screw, and lift the lens housing out, minding the still-attached cab
 ![PXL_20250223_045528447](https://github.com/user-attachments/assets/6364899f-90ae-4baa-9d2a-de3284e2abe6)
 Remove the 2 screws holding the motor in place, and set to the outside. Optional: remove the cable shown for ease of flashing. The chip circled in light blue is the flashing target.
 
-## Tools and Preparation needed:
+## Tools and Preparation needed
 
 You will need a CH341A (or B, like I have) programmer and SOIC8 clip. Such a unit and clip can be gotten cheaply from Aliexpress if you don't mind waiting, or Amazon. It has a characteristic black PCB with a gold edge. Once you obtain it, you will need to fix the data line voltage issue inherent in these programmers with a fairly easy fix outlined here:
 
@@ -27,11 +27,35 @@ It will require cutting a trace on the backside of the programmer PCB and a smal
 
 Whichever you choose, it must read 3.3v on the data lines (if the USB plug is pointed toward you, the pin headers on the right). This can be checked by using a multimeter and probing the USB plug housing and any data line pin when it is plugged in and powered. Lastly, attach another jumper (can be a bread tie if needed!) to the two end pins of the data lines as shown in the link above.
 
-That done, you are ready to flash the camera's flash memory with thingino firmware. Attach the clip so the red wire lines up near the dot on the chip shown which signifies pin 1. A tip: If you gently press forward and with a slight sideways motion while also keeping the other side of the clip well open, it should not budge; plastic fins on the clip fit between the chip's legs. Once satisfied with your positioning, gently close the other side of the clip. 
+## Flashing the firmware
+
+That done, you are ready to backup the stock firmware and flash thingino. Attach the clip so the red wire lines up near the dot on the chip shown above which signifies pin 1 (I added the dot of white enamel). A tip: If you gently press forward and with a slight sideways motion while also keeping the other side of the clip well open, it should not budge; plastic fins on the clip fit between the chip's legs. Once satisfied with your positioning (centered!), gently close the other side of the clip. 
 
 https://github.com/themactep/thingino-firmware/wiki/CH341A-Programmer
 
-This page explains the basic steps of reading and writing to the flash. On Windows, download Snander (I used the recommended fork in the linked page, x64 binary). The zip in releases page has both binaries and a drivers folder. Install the driver by opening zadig exe. 
+This page explains the basic steps of reading and writing to the flash. On Windows, download Snander (I used the recommended fork in the linked page, x64 binary). The zip in releases page has both binaries and a drivers folder. Install the driver by opening zadig exe and executing. The programmer should be ready for read and write operations now. 
+
+To test: 
+
+`snander_x64 -i`
+
+It should read what type of chip you have, and other info. If you see many f's, disconnect the programmer from USB and reattach the clip, and try again.
+
+![bad read](https://github.com/user-attachments/assets/cc5b24fa-1f83-4e8b-87c9-2b02fa6f1f07)
+![good read](https://github.com/user-attachments/assets/52249308-aa5f-4239-a3e1-a13aa6aba0f6)
+
+Once you get a good test read, you will want to dump the stock firmware at least twice, then get a checksum of each of the two bin files. 
+
+`snander_x64 -r test.bin`
+*goes to completion, says OK*
+`snander_x64 -r test2.bin`
+
+If the checksum of both bin files matches, you are connected perfectly and ready to flash thingino, and have a good dump of stock firmware. Save one of those stock firmware copies in a safe place. 
+
+[under construction...]
+
+Taken verbatim from the linked page above, the command to flash thingino:
+Use `snander -e && snander -w <filename> -v` to erase the flash chip clean and write a new firmware to it with verification of the result.
 
 
 
