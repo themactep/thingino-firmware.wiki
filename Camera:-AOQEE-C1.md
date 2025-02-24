@@ -5,11 +5,15 @@ https://aoqee.com/C11pack
 
 ### Hardware
 
-- SoC: T23N
-- Image Sensor: SC2336 (2MP)
+- SoC: Ingenic T23N (64MB)
+- Image Sensor: SmartSense SC2336 (2MP)
 - WiFi Module: ATBM6062 (USB)
 - Flash Chip: NOR 8MB
 
 ### Installation
 
-TBA
+- Direct flashing with a programming clip.
+- Flashing from U-Boot shell and an SD card over UART connection.
+
+> [!WARNING]
+> Cloner is not supported!
