@@ -3,15 +3,19 @@ Sonoff Cam-S2
 
 https://sonoff.tech/product/security-cameras/cam-s2/
 
-- SoC: T23N
-- Image Sensor: SC2336
-- WiFi Module: ATBM6012BX
-- Flash Chip: 25Q128 NOR 16MB
+### Hardware
 
-### Methods of flashing
+- SoC: Ingenic T23N (64MB)
+- Image Sensor: SmartSense SC2336 (2MP)
+- WiFi Module: Altobeam ATBM6012BX (USB)
+- Flash Chip: NOR 16MB
+- Power: 5V DC USB-C
 
-- Flashing with a programmer and a programming clip
-- Reading firmware from SD card from U-Boot shell over UART connection
+### Installation
+
+- Flashing with a programmer and a programming clip.
+- Reading firmware from SD card from U-Boot shell over UART connection.
+- Cloner mode is not supported!
 
 ### UART
 
