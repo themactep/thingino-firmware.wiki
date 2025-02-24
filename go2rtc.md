@@ -27,4 +27,4 @@ webrtc:
   candidates:
     - stun:8555
 ```
-5. Insert the sdcard into your camera and navigate to port 1984 to verify that it is working.
+5. Insert the sdcard into your camera, restart it, and navigate to port 1984 to verify that it is working.
