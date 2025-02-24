@@ -68,12 +68,12 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 
 - `disable_wlan` - Disable WLAN
 - `gpio_wlan` - GPIO pin to control power to wireless card
-- `wlanbus` - Wireless card bus type, can be `usb` or `sdio`
-- `wlandev` - Wireless card driver
-- `wlandevopts` - Arguments to pass to wireless driver
-- `wlanmac` - MAC address for wireless interface
-- `wlanssid` - Wireless network name
-- `wlanpass` - wireless network password
+- `wlan_bus` - Wireless card bus type, can be `usb` or `sdio`
+- `wlan_module` - Wireless card driver
+- `wlan_module_opts` - Arguments to pass to wireless driver
+- `wlan_mac` - MAC address for wireless interface
+- `wlan_ssid` - Wireless network name
+- `wlan_pass` - wireless network password
 
 #### Ethernet networking
 
