@@ -77,10 +77,6 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 - `disable_streamer` - Disable video streamer
 - `disable_watchdog` - Disable system watchdog
 - `enable_updates` - Enable virtual partitions used for firmware upgrades
-- `hostname` - Host name to use when connecting to a network
-- `timezone` - Timezone, set from Web UI so you don't need to edit it directly
-- `sshkey_ed25519` - backup of ssh key
-- `devip` - IP address of developer's workstation
 - `debug` - Debug mode
 
 ### Configuring via SSH
@@ -113,6 +109,10 @@ NOTE: Removing `/etc/prudynt.cfg` is only really necessary if you're using an id
 - `day_night_ir940` - Whether to enable the 940nm IR LEDs on night mode and disable on day mode, defaults to `false`
 - `day_night_ircut` - Whether to enable IRCUT on night mode and disable on day mode, defaults to `false`
 - `day_night_white` - Whether to enable the white light LED on night mode and disable on day mode, defaults to `false`
+- `hostname` - Host name to use when connecting to a network
+- `timezone` - Timezone, set from Web UI so you don't need to edit it directly
+- `sshkey_ed25519` - backup of ssh key
+- `devip` - IP address of developer's workstation
 
 ### Configuration via wireless network
 
