@@ -17,7 +17,7 @@ Remove this screw, and lift the lens housing out, minding the still-attached cab
 ![PXL_20250223_045528447](https://github.com/user-attachments/assets/6364899f-90ae-4baa-9d2a-de3284e2abe6)
 Remove the 2 screws holding the motor in place, and set to the outside. Optional: remove the cable shown for ease of flashing. The chip circled in light blue is the flash chip.
 
-#  Choose your method
+#  Choose Your Method
 
 You can flash the device in one of two ways:
 
@@ -41,7 +41,7 @@ It will require cutting a trace on the backside of the programmer PCB and a smal
 
 Whichever you choose, it must read 3.3v on the data lines (if the USB plug is pointed toward you, the pin headers on the right). This can be checked by using a multimeter and probing the USB plug housing and any data line pin when it is plugged in and powered. Lastly, attach another jumper (can be a bread tie if needed!) to the two end pins of the data lines as shown in the link above.
 
-## Flashing the firmware
+## Flashing the Firmware
 
 ![PXL_20250223_081747914](https://github.com/user-attachments/assets/b5d6ff91-94be-4010-8db6-debb1f2e07d0)
 *Everything is attached and ready for flashing.* 
