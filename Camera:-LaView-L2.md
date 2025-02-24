@@ -3,7 +3,7 @@
 
 https://www.laviewusa.com/products/laview-4mp-light-bulb
 
-To open the camera bulb for clip-flashing, apply inward pressure (towards the interior of the bulb) on the base half, while slipping a fingernail (or tool, be careful) under the edge of the outer half and prying outwards and away from the base. This disengages the 'hooks' from their 'holes'. After getting the edge, the rest should prove easier.
+To open the camera bulb for flashing, apply inward pressure (towards the interior of the bulb) on the base half, while slipping a fingernail (or tool, be careful) under the edge of the outer half and prying outwards and away from the base. This disengages the 'hooks' from their 'holes'. After getting the edge, the rest should prove easier.
 
 ![dsfgsdfgsd](https://github.com/user-attachments/assets/d960e2bc-ef38-455e-9c8e-d8103b4a5e17)
 
@@ -15,9 +15,20 @@ To open the camera bulb for clip-flashing, apply inward pressure (towards the in
 Remove this screw, and lift the lens housing out, minding the still-attached cables.
 
 ![PXL_20250223_045528447](https://github.com/user-attachments/assets/6364899f-90ae-4baa-9d2a-de3284e2abe6)
-Remove the 2 screws holding the motor in place, and set to the outside. Optional: remove the cable shown for ease of flashing. The chip circled in light blue is the flashing target.
+Remove the 2 screws holding the motor in place, and set to the outside. Optional: remove the cable shown for ease of flashing. The chip circled in light blue is the flash chip.
 
-## Tools and Preparation needed
+#  Choose your method
+
+You can flash the device in one of two ways:
+
+* Short pins 5 and 6 on the flash chip to interrupt boot, so that a firmware file will flash itself from SD card.
+* Use a clip to flash the chip directly.
+
+Regarding the first, arguably more accessible method: It's done in the same manner as the Wansview G6. There's a video that shows the process in detail available [here](https://www.youtube.com/watch?v=LchoSa5Ws1M). You'll need an SD card and a metal tool (screwdriver, pick, etc).
+
+If you don't have an SD card but somehow have a SOIC8 clip, can't get the short timing right, or like to do things the hard way, the process for flashing by clip follows.
+
+## Tools and Preparation Needed
 
 ![PXL_20250223_053321390](https://github.com/user-attachments/assets/9d96ab49-98eb-4de3-8008-f164a56a9581)
 *A modded CH341A Programmer, with SOIC8 clip. Note: one can do as I did and insulate pin 8 on the clip adapter rather than cutting it off.*
