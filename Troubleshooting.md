@@ -17,6 +17,9 @@ You need to set at least the `gpio_mmc_power` and `gpio_mmc_cd` pins.
 Another factor is that not every card is detected correctly.
 You can try different cards (different class, size, etc) to find the one that works.
 
+> [!WARNING]
+> Recording to an SD card on the camera will kill most of the cards pretty quickly!
+
 ### autoupdate-full.bin and/or uEnv.txt not picked up on boot
 
 This is most likely an extension of the above problem.
