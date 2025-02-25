@@ -119,8 +119,8 @@ NOTE: Removing `/etc/prudynt.cfg` is only really necessary if you're using an id
 If your camera doesn't have an SD card slot and Wi-Fi is the only way to access it, you can use the default credentials that come with our firmware. Create a wireless network with a name _thingino_ and password _thingino_. Make sure it has a DHCP server to assign IP addresses to cameras. Boot the camera with the new firmware. Check the list of DHCP clients on the server. Find the client with hostname _thingino-<soc>_ where _<soc>_ is the SoC model of the camera. Check the assigned IP address and use it to connect to the camera via ssh. Once in shell, set your real wireless network credentials using the following commands:
 
 ```
-fw_setenv wlanssid <ssid>
-fw_setenv wlanpass <password>
+fw_setenv wlan_ssid <ssid>
+fw_setenv wlan_pass <password>
 reboot
 ```
 
