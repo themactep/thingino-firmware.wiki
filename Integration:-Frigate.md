@@ -26,6 +26,7 @@ go2rtc:
 - The default timeout of 5 seconds is not sufficient so 15 seconds is suggested instead. Increase the timeout parameter to ensure reliable connectivity for environments with variable network performance.
 - If you want audio, navigate to to Settings > Streamer > Audio in Thingino's WebUI and set the codec to AAC.
   - Frigate requires the audio to be encoded in this way for video and audio recording playback.
+  - You should confirm audio is AAC. (e.g. `ffplay -rtsp_transport tcp rtsp://thingino:thingino@[CAMERA_IP]/ch0` )
 
 ## Configure Frigate to Use go2rtc Streams
 Edit the Frigate configuration file (frigate.yml) to link the go2rtc streams:
