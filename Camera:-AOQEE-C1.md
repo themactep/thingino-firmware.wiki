@@ -9,6 +9,7 @@ https://aoqee.com/C11pack
 - Image Sensor: SmartSense SC2336 (2MP)
 - WiFi Module: ATBM6062 (USB)
 - Flash Chip: NOR 8MB
+- Power: 5V DC USB-A hardwired
 
 ### Installation
 
