@@ -16,13 +16,13 @@ Add the RTSP streams to your go2rtc configuration, replacing the `[CAMERA_IP]` w
 go2rtc:
   streams:
     cam1:
-      - ffmpeg:#input=-timeout 15000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch0
-      - "ffmpeg:cam1#audio=opus"
+      - ffmpeg:#input=-timeout 30000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch0
+      - ffmpeg:cam1#audio=opus
     cam1_sub:
-      - ffmpeg:#input=-timeout 15000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch1
+      - ffmpeg:#input=-timeout 30000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch1
 ```
 
-- cam1: Points to the primary RTSP stream (ch0) and provides a stream copy with the OPUS codec for WebRTC.
+- cam1: Points to the primary RTSP stream (ch0) and outputs a stream copy with the OPUS codec for WebRTC.
 - cam1_sub: Points to the substream (ch1).
 - The default timeout of 5 seconds is not sufficient so 15 seconds is suggested instead. Increase the timeout parameter to ensure reliable connectivity for environments with variable network performance.
 - If you want audio, navigate to to Settings > Streamer > Audio in Thingino's WebUI and set the codec to AAC.
@@ -40,11 +40,11 @@ cameras:
       output_args:
         record: preset-record-generic-audio-copy
       inputs:
-        - path: rtsp://127.0.0.1:8554/cam1?timeout=15
+        - path: rtsp://127.0.0.1:8554/cam1?timeout=30
           input_args: preset-rtsp-restream-low-latency
           roles:
             - record
-        - path: rtsp://127.0.0.1:8554/cam1_sub?timeout=15
+        - path: rtsp://127.0.0.1:8554/cam1_sub?timeout=30
           input_args: preset-rtsp-restream-low-latency
           roles:
             - detect
@@ -73,26 +73,9 @@ cameras:
 - Consider switching to ethernet where available to improve connectivity.
 - Switch your ffmpeg input arguments from `preset-rtsp-restream-low-latency` to `preset-rtsp-restream` if your connectivity is not stable.
 
-### WebRTC
-WebRTC is an optional protocol that offers lower latency and can unlock advanced features such as two-way audio. You will need to choose which combination of audio codecs to use by consulting with go2rtc's [codec table.](https://github.com/AlexxIT/go2rtc?tab=readme-ov-file#codecs-madness) See [Frigate's documentation](https://docs.frigate.video/configuration/live#webrtc-extra-configuration) for more information.
-
-Here is an example of a camera outputting OPUS audio for WebRTC and AAC for Frigate recording playback:
-
-```
-go2rtc:
-  streams:
-    cam1:
-      - ffmpeg:rtsp://thingino:thingino@[CAMERA_IP]/ch0
-      - ffmpeg:cam1#audio=opus
-
-  webrtc:
-    candidates:
-      - [GO2RTC_IP]:8555
-      - stun:8555
-```
 ### Two-way audio
 
-Frigate supports two way audio via the use of WebRTC. Ensure it's set up properly per the instructions above and note you may need HTTPS access to your Frigate instance since [some browsers are known to block microphone inputs on HTTP connections.](https://stackoverflow.com/questions/52759992/how-to-access-camera-and-microphone-in-chrome-without-https)
+Frigate supports two way audio via the use of WebRTC. WebRTC is an optional protocol that offers lower latency and can unlock advanced features such as two-way audio. You will need to choose which combination of audio codecs to use by consulting with go2rtc's [codec table.](https://github.com/AlexxIT/go2rtc?tab=readme-ov-file#codecs-madness) See [Frigate's documentation](https://docs.frigate.video/configuration/live#webrtc-extra-configuration) for more information. Ensure it's set up properly and note you may need HTTPS access to your Frigate instance since [some browsers are known to block microphone inputs on HTTP connections.](https://stackoverflow.com/questions/52759992/how-to-access-camera-and-microphone-in-chrome-without-https)
 
 First, we're going to have your camera listen on a `[PORT]` of your choosing for an incoming audio stream. The easiest way I've found to do this is by creating a script called `run.sh` on a mounted SD and `chmod +x` it. It will automatically run the following on startup:
 
@@ -129,3 +112,4 @@ A microphone icon should now appear in your Frigate camera view.
       1. Substream RTSP Stream URL: `rtsp://[GO2RTC_IP]:8554/cam1_sub`
 - [Dummy MQTT switches](https://www.reddit.com/r/Scrypted/comments/ycmyyv/how_do_i_add_motion_sensor_trigger_via_mqtt/) can be configured in Scrypted to listen to Frigate MQTT motion events.
 - Adjust the sensor and fps to match a [HKSV supported frame rate](https://github.com/Supereg/secure-video-specification).
+   1. Suggested settings to use are ch0 at 2000 bitrate, ch1 at 500 bitrate, and both streams and the sensor set at 24 frames per second.
