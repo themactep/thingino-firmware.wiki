@@ -24,7 +24,7 @@ go2rtc:
 
 - cam1: Points to the primary RTSP stream (ch0) and outputs a stream copy with the OPUS codec for WebRTC.
 - cam1_sub: Points to the substream (ch1).
-- The default timeout of 5 seconds is not sufficient so 15 seconds is suggested instead. Increase the timeout parameter to ensure reliable connectivity for environments with variable network performance.
+- The default timeout of 5 seconds is not sufficient so 30 seconds is suggested instead. Increase the timeout parameter to ensure reliable connectivity for environments with variable network performance.
 - If you want audio, navigate to to Settings > Streamer > Audio in Thingino's WebUI and set the codec to AAC.
   - Frigate requires the audio to be encoded in this way for video and audio recording playback.
   - You should confirm audio is AAC. (e.g. `ffplay -rtsp_transport tcp rtsp://thingino:thingino@[CAMERA_IP]/ch0` )
