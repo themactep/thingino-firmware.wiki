@@ -17,11 +17,12 @@ go2rtc:
   streams:
     cam1:
       - ffmpeg:#input=-timeout 15000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch0
+      - "ffmpeg:cam1#audio=opus"
     cam1_sub:
       - ffmpeg:#input=-timeout 15000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch1
 ```
 
-- cam1: Points to the primary RTSP stream (ch0).
+- cam1: Points to the primary RTSP stream (ch0) and provides a stream copy with the OPUS codec for WebRTC.
 - cam1_sub: Points to the substream (ch1).
 - The default timeout of 5 seconds is not sufficient so 15 seconds is suggested instead. Increase the timeout parameter to ensure reliable connectivity for environments with variable network performance.
 - If you want audio, navigate to to Settings > Streamer > Audio in Thingino's WebUI and set the codec to AAC.
@@ -49,7 +50,7 @@ cameras:
             - detect
             - audio
     live:
-      stream_name: cam1_sub
+      stream_name: cam1
 ```
 
 - Define your roles for each stream:
