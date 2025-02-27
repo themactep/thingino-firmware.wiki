@@ -18,3 +18,8 @@ https://aoqee.com/C11pack
 
 > [!WARNING]
 > Cloner is not supported!
+
+### UART
+
+![aoqee-c1-uart](https://github.com/user-attachments/assets/c8c9ad71-8a95-4982-befb-d11108e7af31)
+
