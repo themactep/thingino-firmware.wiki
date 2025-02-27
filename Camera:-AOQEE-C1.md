@@ -13,11 +13,35 @@ https://aoqee.com/C11pack
 
 ### Installation
 
-- Direct flashing with a programming clip.
-- Flashing from U-Boot shell and an SD card over UART connection.
-
 > [!WARNING]
 > Cloner is not supported!
+
+#### Programmer method
+
+1. Open the rubber cover at the side of the camera and undo the screw.
+2. Squash the camera body from sides and insert a guitar picker at the bottom
+   part of the front cover, gentry pry the picker to remove the cover.
+3. Undo the screws holding the PCB to get access to the flash chip on the back
+   side of the PCB.
+4. Clip the flash chip and use a CH341A programmer to install the firmware.
+
+#### UART + SD card method
+
+1. Download a firmware image from the [Thingino website](https://thingino.com/).
+2. Copy the image to a FAT32 formatted SD card.
+3. Connect the UART contacts to a USB to TTL adapter.
+4. Power the device and interrupt the boot process to get to the U-Boot prompt.
+5. Run the following commands line by line to flash the firmware.
+   ```
+   setenv baseaddr 0x82000000;
+   setenv partsize 0x800000;
+   mw.b ${baseaddr} 0xff ${partsize};
+   fatload mmc 0:1 ${baseaddr} thingino-aoqee_c1.bin;
+   sf probe 0;
+   sf erase 0x0 ${partsize};
+   sf write ${baseaddr} 0x0 ${filesize};
+   reset
+   ```
 
 ### UART
 
