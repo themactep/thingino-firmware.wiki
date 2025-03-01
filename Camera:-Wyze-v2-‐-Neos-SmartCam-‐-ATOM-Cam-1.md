@@ -17,7 +17,7 @@ That's entirely upto you, the first method is the simplest and the second allows
 ## Non-intrusive 1 Disk Installation method. 
 This consolidated installer takes our 4 step method, combines these together into one card and includes firmware for both SOC types and automatically chooses the correct one. 
 
-1. Download [this Zip file](https://github.com/wltechblog/thingino-installers/raw/refs/heads/main/wyze-cam-2/wyze-cam-2.zip), extract it to your computer. 
+1. Download [this Zip file](https://github.com/themactep/thingino-installers/raw/refs/heads/main/wyze-cam-2/wyze-cam-2.zip), extract it to your computer. 
 2. Format the SD card as FAT32, copy the contents of the Zip file to the root of the SD card. 
 3. Insert the SD card into the Camera. 
 4. Press and Hold the SETUP button, and power on the camera.
