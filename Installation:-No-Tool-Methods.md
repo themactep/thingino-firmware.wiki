@@ -30,18 +30,11 @@ Now, rename the firmware file to v4_all.bin and place it on the SD card.
 
 Eject the card, put it in the camera, turn it on and wait two minutes, then follow the [[Wifi Portal Setup Process|Configuring-Wi‐Fi-Access#captive-portal]].
 
-## WUUK Y0510 based on T31L SoC
+## WUUK Y0510 based on T31X SoC
 
-You can also follow along with this Youtube video! https://www.youtube.com/watch?v=PhXbeY-PBgg
-Original script : https://gist.github.com/wltechblog/bcc30aca647ee8eac5cb80c6b7368b98
-
+You can follow along with this Youtube video! https://youtu.be/4-NrAt4KjkE
 ### Update Process
-The [[Camera:-Wuuk-Y0510]] original firmware will look for a /FACTORY/factory_install.sh on the sdcard.
-
-Prepare a fat32 sdcard with the script from https://github.com/mat-c/thingino-installers/blob/main/wuuk-y0510/FACTORY/factory_install.sh
-Copy at the root of sdcard thingino-wuuk_y0510_sc401ai.bin and thingino-wuuk_y0510_sc4336p.bin full update image.
-
-Eject the card, put it in the camera, turn it on and wait few minutes, then follow the [[Wifi Portal Setup Process|Configuring-Wi‐Fi-Access#captive-portal]].
+See more details here:  [[Camera:-Wuuk-Y0510]]
 
 Backup of original firmware will be in backup directory. It can be restored by copying it at the root directory of sdcard.
 
@@ -51,11 +44,9 @@ Backup of original firmware will be in backup directory. It can be restored by c
 
 ## Information about other cameras that support a No Tool Install
 
-> [!WARNING]  
-> The following installers **DO NOT** create a **full backup** and require technical know-how to revert back to the stock firmware.
-
 Josh from [WLTechBlog](https://www.youtube.com/@wltechblog) published a number of videos describing the process for multiple cameras:
 
-- [Wyze Cam V2](https://youtu.be/Ax6usUOjxkY) Docs: https://github.com/wltechblog/thingino-installers/tree/main/wyze-cam-2
-- [Wyze Cam V3](https://youtu.be/3ajS7Xzlmis) Docs: https://github.com/wltechblog/thingino-installers/tree/main/wyze-cam-3
+- [Wyze Cam V2](https://youtu.be/SyJ05t_pgEQ) Docs: https://github.com/wltechblog/thingino-installers/tree/main/wyze-cam-2
+- [Wyze Cam V3](https://youtu.be/dcpuRz04zVg) Docs: https://github.com/wltechblog/thingino-installers/tree/main/wyze-cam-3
+- [Cinnado D1](https://youtu.be/phqR49t75Ak) Docs: https://github.com/wltechblog/thingino-installers/blob/main/cinnado-d1/README.md
 - [Wansview W7](https://www.youtube.com/watch?v=jCRiIljSWlw) Docs: https://github.com/wltechblog/thingino-installers/tree/main/wansview-w7
