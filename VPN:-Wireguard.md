@@ -3,19 +3,19 @@ Thingino includes support for the [WireGuard](https://www.wireguard.com/) VPN pr
 It may be desirable - in the case of remote cameras on untrusted networks, for example - to establish a secure connection to some central collector. While Linux and WireGuard support complicated routing configurations, this interface supports the simple use case of connecting a single tunnel to a peer (server), and routing traffic from the camera, to a set of CIDRs (networks) through that server.
 
 ## Configuration
-The following persistent environment variables are used:
+The following persistent environment variables are used for this service:
 
-* `wg_address` - the address and mask length of the wireguard interface, eg. `192.0.2.1/24`
-* `wg_allowed` - a list of networks to be routed through the tunnel
-* `wg_enabled` - set to `true` to enable WireGuard at boot.
-* `wg_endpoint` - the WireGuard server, eg. "vpn.example.com:51280"
-* `wg_peerpub` - the public key of the WireGuard server
-* `wg_privkey` - the private key of this camera
-* `wg_dns` - (optional) a list of DNS resolvers to use when the VPN is up, eg. `192.0.2.254`
-* `wg_keepalive` - (optional) the interval at which keep-alive messages are sent. This is likely unnecessary if an RTSP stream is connected to a client (eg. frigate, zoneminder, mpv, ffplay,...)
-* `wg_mtu` - (optional) the maximum transmission unit. It is likely unnecessary to change this from the default value of 1420.
-* `wg_peerpsk` - (optional) WireGuard can use an additional preshared key for additional protection.
-* `wg_port` - (optional) the local listening port for this instance. It is likely unnecessary to set this
+* `wireguard_address` - the address and mask length of the wireguard interface, eg. `192.0.2.1/24`
+* `wireguard_allowed` - a list of networks to be routed through the tunnel
+* `wireguard_enabled` - set to `true` to enable WireGuard at boot.
+* `wireguard_endpoint` - the WireGuard server, eg. "vpn.example.com:51280"
+* `wireguard_peerpub` - the public key of the WireGuard server
+* `wireguard_privkey` - the private key of this camera
+* `wireguard_dns` - (optional) a list of DNS resolvers to use when the VPN is up, eg. `192.0.2.254`
+* `wireguard_keepalive` - (optional) the interval at which keep-alive messages are sent. This is likely unnecessary if an RTSP stream is connected to a client (eg. frigate, zoneminder, mpv, ffplay,...)
+* `wireguard_mtu` - (optional) the maximum transmission unit. It is likely unnecessary to change this from the default value of 1420.
+* `wireguard_peerpsk` - (optional) WireGuard can use an additional preshared key for additional protection.
+* `wireguard_port` - (optional) the local listening port for this instance. It is likely unnecessary to set this
 
 These variables should be considered as reserved and not used for any other purpose.
 
@@ -33,20 +33,20 @@ Once WireGuard has been configured, reboot the camera to apply the changes or us
 
 ## CLI
 
-If desired, the environment variables can be set with `fw_setenv`. To protect flash lifetime, it is recommended to use the bulk/script mode of fw_setenv. For example, create `/tmp/wg_env.txt` with the following contents and load them with `fw_setenv -s /tmp/wg_env.txt`.
+If desired, the environment variables can be declared in `/etc/web.conf`. 
 
 ```
-wg_enabled false
-wg_keepalive 25
-wg_endpoint vpn.example.com:51280
-wg_mtu 1420
-wg_dns 192.0.2.253
-wg_address 192.0.2.1/32
-wg_allowed 192.0.2.0/24, 195.51.100.0/24
-wg_peerpub QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ=
-wg_privkey XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX=
-wg_peerpsk ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ=
+wireguard_enabled false
+wireguard_keepalive 25
+wireguard_endpoint vpn.example.com:51280
+wireguard_mtu 1420
+wireguard_dns 192.0.2.253
+wireguard_address 192.0.2.1/32
+wireguard_allowed 192.0.2.0/24, 195.51.100.0/24
+wireguard_peerpub QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ=
+wireguard_privkey XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX=
+wireguard_peerpsk ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ=
 ```
 
-The VPN can then be immediately started with `/etc/init.d/S42wireguard force`. If that works, the `wg_enabled` flag can be set to `true` to enable autostart. If you're confident in your VPN configuration create the environment with `wg_enabled true` and reboot - may the odds be ever in your favor.
+The VPN can then be immediately started with `/etc/init.d/S42wireguard force`. If that works, the `wireguard_enabled` flag can be set to `true` to enable autostart. If you're confident in your VPN configuration create the environment with `wireguard_enabled true` and reboot - may the odds be ever in your favor.
 
