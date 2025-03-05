@@ -5,6 +5,7 @@
  
 ### A
 
+- ADC - Analog to Digital Converter
 - ADPLL - All-Digital Phase-Locked Loop
 - AE - Automatic Exposure
 - AF - Automatic Focus
@@ -30,6 +31,7 @@
 - CCTV - Closed-circuit Television
 - CDU - Clock Distribution Unit
 - CGU - Clock Generation Unit
+- CIM - Camera Interface Module
 - CMOS - Complementary Metal–Oxide Semiconductor
 - COM - Chip On Module
 - CPI - Camera Parallel Interface
@@ -40,6 +42,7 @@
 
 ### D
 
+- DAC - Digital to Analog Converter
 - DC - Direct Current
 - DDNS - Dynamic Domain Name Service
 - DF - Dissipation Factor
@@ -66,6 +69,7 @@
 ### F
 
 - FAT - File Allocation Table
+- Felix - H264 Decoder from Ingenic
 - FIXQP - Fixed Quality Picture
 - FM - Frequency Modulated
 - FLL - Frequency-Locked Loop
@@ -81,6 +85,7 @@
 - HD - High Definition
 - HDR - High Dynamic Range
 - HEIF - High Efficiency Image File (format)
+- Helix - H264 JPEG Encoder/Decoder from Ingenic
 - HLS - HTTP Live Streaming (protocol)
 - HSM - Hardware Security Modules
 - HTTP - Hypertext Transfer Protocol
@@ -205,6 +210,7 @@
 
 - VBR - Variable Bitrate
 - VCO - Voltage-Controlled Oscillator
+- VIC - Video Interface Control
 - VPL - Verifying Program Loader
 - VPU - Vision Processing Unit
  
