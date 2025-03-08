@@ -84,6 +84,8 @@ Now remove the card and save a copy in a folder in your computer.
 
 Disassemble the camera to access UART pins. Set up the FT232RL with the usb cable to the PC. Set the FT232RL pin header to use 3,3 volts. Insert 1 dupont cable to the RX pin out and other to TX pin out. Then grab 2 thin needles and insert them to the other side . UART pin holes of the camera are thinner than the normal diameter of the dupont pins (<0,5 mm). No need to use GND cable for me.
 
+![](https://user-images.githubusercontent.com/62997132/143282212-e9579abe-3030-41ed-baf1-4402fbb3e471.png)
+
 * FT232RL TX pin <===> RX camera board 
 * FT232RL RX pin <===> TX camera board 
 
@@ -243,8 +245,7 @@ I bricked my camera twice  but I was able to recover it 😄. I will try to writ
 
 If after flashing the new firmware the camera is completely dumb and you are unable to read the boot loading process, you will have to force the camera to load the uboot from the SD card. Just locate the flash chip in the board as instructed [here](https://github.com/themactep/thingino-firmware/wiki/Boot:-MMC-SD#flash-bypass) and have ready a SD card memory with a uboot installed [Alternative SD boot](#camboot)
 
-![Flash chip is here](https://imgur.com/a/pzKYTWu)
-
+Flash chip is below black cushion sponge [UART](#uart)
 
  
 
@@ -256,7 +257,7 @@ Simple: download latest _u-boot-isvp_t10_msc0.bin_ from [repository](https://git
 1. Run `wget https://github.com/gtxaspec/ingenic-u-boot-xburst1/releases/download/uboot-xb1-2025-03-07/u-boot-isvp_t10_msc0.bin`
 2. Run `fdisk -l` to identify the SD card. Example _/dev/sdCHANGEME_
 3. Run `sudo dd if=./u-boot-isvp_t10_msc0.bin of=/dev/sdCHANGEME bs=512 seek=34` replacing _sdCHANGEME_ as instructed above.
-4. Insert SD in Sannce and power up the camera and you would see u-boot loading. You now may swap SD card and insert other and flash thingino firmware, just follow the steps [here](#flash)
+4. Insert SD in Sannce and power up the camera and you would see u-boot loading. You now may swap SD card and insert other and flash thingino firmware, just follow the steps [pic](#flash)
 
 
 
