@@ -64,3 +64,4 @@ This method provides a recovery path for devices with damaged onboard bootloader
 ### Devices
 The following devices are known to work with this installation method:
 - Aoquee C1
+- Sannce I21AG (Ingenic T1)
