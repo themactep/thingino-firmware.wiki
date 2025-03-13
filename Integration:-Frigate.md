@@ -16,10 +16,10 @@ Add the RTSP streams to your go2rtc configuration, replacing the `[CAMERA_IP]` w
 go2rtc:
   streams:
     cam1:
-      - ffmpeg:#input=-timeout 30000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch0
+      - rtsp://thingino:thingino@[CAMERA_IP]/ch0#timeout=30
       - ffmpeg:cam1#audio=opus
     cam1_sub:
-      - ffmpeg:#input=-timeout 30000000 -i rtsp://thingino:thingino@[CAMERA_IP]/ch1
+      - rtsp://thingino:thingino@[CAMERA_IP]/ch1#timeout=30
 ```
 
 - cam1: Points to the primary RTSP stream (ch0) and outputs a stream copy with the OPUS codec for WebRTC.
