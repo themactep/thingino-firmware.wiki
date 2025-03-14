@@ -189,6 +189,7 @@
 
 ### T
 
+- Tassadar - Next Generation Ingenic battery platform, T32
 - TCP - Transmission Control Protocol
 - TCU - Timer/Counter Unit
 - Temper - Temporal noise reduction
