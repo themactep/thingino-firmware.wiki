@@ -51,7 +51,15 @@ Ingenic XBurst-2 (experimental):
 30. T40XP  
 
 **T41 (Marmot):**  
-**_Coming Soon_**  
+31. T41NQ  
+32. T41LQ
+32. T41A
+33. T41L
+34. T41ZL
+35. T41ZX
+36. T41ZN
+37. T41ZM
+38. T41ZG
 
 ## Sensors 
 Note: Not all sensors supported on all SOC models
