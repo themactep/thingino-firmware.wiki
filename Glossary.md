@@ -155,6 +155,7 @@
 - PIR - Passive infrared (sensor)
 - PLL - Phase-Locked Loop
 - PPPoE - Point-to-Point Protocol over Ethernet
+- PRJ007 - Ingenic T32 codename
 - PSK - Pre-Shared Key
 - PTZ - Pan–Tilt–Zoom
 - PiP - Picture-in-Picture
