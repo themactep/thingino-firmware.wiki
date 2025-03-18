@@ -262,20 +262,21 @@ Note: Not all sensors supported on all SOC models
 12. RTL8189ES  
 13. RTL8189FTV  
 14. RTL8192eu  
-15. RTL8733  
+15. RTL8192fs  
+16. RTL8733  
 
 **iComm Semiconductor**  
-16. SSV6x5x  
-17. SSV6xxx  
+17. SSV6x5x  
+18. SSV6xxx  
 
 **Sigmastar**  
-18. SSW101B  
+19. SSW101B  
 
 **WuQi Micro**  
-19. WQ9001
+20. WQ9001
 
 **TiaXin Semiconductor**  
-20. TXW901
+21. TXW901
 
 ## WWAN Modems (GSM/LTE/5g)
 1. Yuga CLM920
