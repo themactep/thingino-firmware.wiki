@@ -23,7 +23,9 @@ Then, with the camera powered off, stick the SD card on it, and turn the camera 
 When it finishes, it will start broadcasting a new WiFi, similar to "thingino-XXXXX". Connect to it and set up the WiFi you want the camera connect. Save the configuration and wait for it to show on your network!
 
 ## Installation from stock firmware using cloner
-In order to use this tool, you'll need to open the camera. This usually breaks the seals, so it's possible the camera won't be "exterior proof" anymore.
+In order to use this tool, you'll need to open the camera. This usually breaks the seals, so it's possible the camera won't be "exterior proof" anymore. You can watch the following video of the original camera disassembly to do this.
+* https://youtu.be/hXTbDsnN9IY?t=1062
+
 The SPI flash chip is located on the underside of the main board, and you'll need to bridge its 5th and 6th pins while powering the camera up, as shown here:
 ![image](https://github.com/user-attachments/assets/0275cdca-0a5e-4726-9502-d6324364a0d7)
 
