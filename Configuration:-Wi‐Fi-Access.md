@@ -10,10 +10,22 @@ You can either provide your [wireless network credentials on an SD card](https:/
 
 After you turn on the camera without network credentials, it will set up a temporary access point and create a public network called THINGINO-XXXX, where XXXX is the last four characters of the camera's MAC address.
 
-Connect to this network, either using a mobile device (smartphone or tablet) or from a PC, and navigate your browser to http://thingino.local/.
-If that address does not work for you, try to open the camera by its IP address http://172.16.0.1/.
-Make sure you use HTTP, not HTTPS protocol to access these addresses.
-Disabling mobile data temporarily on the phone may help, too.
+Connect to this network, either using a mobile device (smartphone or tablet) or from a PC.
+THINGINO-XXXX wireless network is open and does not require a password to connect unless your Wi-Fi module is MT7601.
+
+> [!IMPORTANT]
+> MT7601 wireless module requires a password set in order to work as an access point.
+> Please use **thingino** as a password to connect to such a network.
+
+Navigate your browser to <http://thingino.local/>.
+
+> [!NOTE]
+> If you are using a mobile phone, temporarily disabling mobile data will help with resolving that domain name.
+
+If the domain name does not work for you, try to open the camera by its IP address <http://172.16.0.1/>.
+
+> [!IMPORTANT]
+> Make sure you use HTTP, not HTTPS protocol to access these addresses.
 
 After you've reached the camera, you should see the form for entering initial settings:
 
