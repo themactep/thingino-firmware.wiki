@@ -1,4 +1,4 @@
-logcat:
+logcat:  
 touch /tmp/module  
 touch /tmp/encattr  
 touch /tmp/fsattr  
