@@ -10,6 +10,7 @@ The Wyze Doorbell is easy to flash with Thingino without any disassembly needed.
 
 ## Initial Prep
 Remove the grey rubber cover over the micro USB port on the rear of the doorbell
+Retrieve firmware image from the [thingino supported hardware](https://thingino.com/) page . You will almost always need the second firmware option.
 
 ## Instructions
 
