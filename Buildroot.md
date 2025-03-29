@@ -2,7 +2,7 @@ We use the latest available version of [Buildroot][1] with [slight modifications
 
 ## Cameras, Modules and Fragments
 
-Camera hardware is primarily based on the SoC model, image sensor, and sometimes a wireless module. Different cameras may use the same SoC, sensor, and Wi-Fi module, thus requiring similarly built firmware, but still have different GPIO mapping and peripheral configuration. To avoid repeating settings in configs, we have decoupled camera-specific configs from the underlying hardware configs (we call them modules). We just tell the camera config stored in `config/cameras/` which hardware module stored in `config/modules/` to use:
+Camera hardware is primarily based on the SoC model, image sensor, and sometimes a wireless module. Different cameras may use the same SoC, sensor, and Wi-Fi module, thus requiring similarly built firmware, but still have different GPIO mapping and peripheral configuration. To avoid repeating settings in configs, we have decoupled camera-specific configs from the underlying hardware configs (we call them modules). We just tell the camera config stored in `config/cameras/<camera_config_name>` which hardware module stored in `config/modules/` to use:
 
 ```
 # MODULE: t31x_gc2053_rtl8189ftv
@@ -26,7 +26,7 @@ To recreate the `.config` file from the original camera configuration file and i
 
 ## local.fragment and local.mk
 
-We provide a file for local changes to a shared configuration. The `local.fragment` file in the root of the firmware directory can contain settings that should be included in a common config on the developer's machine, but don't go into the upstream repository. You can add additional packages there or override the default settings:
+We provide a file for local changes to a shared configuration. The `local.fragment` file in the `/cameras/` directory can contain settings that should be included in a common config on the developer's machine, but don't go into the upstream repository. You can add additional packages there or override the default settings:
 
 ```
 BR2_PACKAGE_NANO=y
