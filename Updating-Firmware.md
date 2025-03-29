@@ -50,6 +50,10 @@ To use the `sysupgrade` command, you can run it with one of the following option
 sysupgrade [-x] [-f | -p | <file> | <URL>]
 ```
 
+### From SD Card
+
+If all else fails, place the firmware file on a blank SD card, rename it `autoupdate-full.bin`, insert it into the camera, and reboot. This would perform a full upgrade.
+
 #### Options
 
 - **`-f`**: Perform a full upgrade. This option upgrades the entire system, including the bootloader. It is the most thorough update method but will reset the U-Boot environment, which includes settings like your Wi-Fi SSID, password, and root password.
