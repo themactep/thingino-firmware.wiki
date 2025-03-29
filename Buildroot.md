@@ -10,7 +10,7 @@ Camera hardware is primarily based on the SoC model, image sensor, and sometimes
 
 Then in the module config file we have everything configured for the Triade: SoC, sensor and the Wi-Fi module, if there is one.
 
-But these hardware configs have a lot of common, repetitive information related to processor architecture and firmware in general. We use configuration fragments, stored in `config/fragments/*.fragment' files, to avoid repeating these settings. You can see how these fragments are included in the module config:
+But these hardware configs have a lot of common, repetitive information related to processor architecture and firmware in general. We use configuration fragments, stored in `config/fragments/*.fragment` files, to avoid repeating these settings. You can see how these fragments are included in the module config:
 
 ```
 # FRAG: soc toolchain ccache brand rootfs kernel system target
