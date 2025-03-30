@@ -53,5 +53,5 @@ The http server serves by default to `0.0.0.0`. If you wish, you can restrict co
 A:127.0.0.1
 D:*
 ```
-And restart your camera to reload the configuration (or reload the service). More information on httpd configuration [can be found here](https://wiki.chumby.com/index.php?title=Using_the_busybox_HTTP_server). You can also restrict connections to only Wireguard subnet.
+And restart your camera to reload the configuration (or reload the service). More information on httpd configuration [can be found here](https://wiki.chumby.com/index.php?title=Using_the_busybox_HTTP_server). You can also restrict connections to only Wireguard subnet by adding more lines like the one `A:127.0.0.1`, for example, `A:10.0.0.0/24`, before the line `D:*`. Think of this as an Access Control List (ACL).
 
