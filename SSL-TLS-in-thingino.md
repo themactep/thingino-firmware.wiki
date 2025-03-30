@@ -54,5 +54,5 @@ The http server serves by default to `0.0.0.0`. If you wish, you can restrict co
 A:127.0.0.1
 D:*
 ```
-And restart your camera to reload the configuration (or reload the service). More information [can be found here](https://wiki.chumby.com/index.php?title=Using_the_busybox_HTTP_server).
+And restart your camera to reload the configuration (or reload the service). More information on httpd configuration [can be found here](https://wiki.chumby.com/index.php?title=Using_the_busybox_HTTP_server).
 
