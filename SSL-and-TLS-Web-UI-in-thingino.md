@@ -10,10 +10,9 @@ Note that using Wireguard is a much better option. If you can restrict access to
 
 2. Prepare your SSL/TLS certificates, whether with a self-signed CA (certificate authority) or not. You have to have good knowledge about this topic. This tutorial assumes that you understand how this works.
 
-WARNING: DO NOT use heavy protocols like RSA-4096. Maybe RSA-2048. Cameras cannot really handle too much processing. At least this is the author's observation.
+WARNING: DO NOT use heavy protocols like RSA-4096. Maybe RSA-2048. Cameras cannot really handle too much processing. At least this is the author's observation. Elliptic curve encryption is a good option, but these are less supported in different places. For example, Ed25519 signature scheme isn't supported in MacOS key chain.
 
-3. Before blocking http access
-
+3. Before blocking http (unencrypted) access, make sure you test everything for a while, and make a backup plan. Make sure you don't lock yourself out. To be fair, at worst, SSH should always be accessible to you.
 
 ### How to add the SSL/TLS encryption to Thingino build:
 
