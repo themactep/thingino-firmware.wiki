@@ -20,7 +20,7 @@ According to the [makefile](https://github.com/themactep/thingino-firmware/blob/
 
 ## Wyze Cam Pan v1
 
-The Wyze Cam Pan v1 has a USB A Female port on the back that you want to use. The USB B Micro Female port in the base is for **power only**. To use something like the Spotlight with this camera you'll need a USB 2.0 Male to Micro USB Female Connector Adapter ([like this one](https://www.amazon.com/gp/product/B07SDB7XY1)). Plug the adapter into the cam and the spotlight into the adapter and you should be good to go. This is still to be confirmed by @harrisonhjones.
+The Wyze Cam Pan v1 has a USB A Female port on the back that you want to use. The USB B Micro Female port in the base is for **power only**. To use something like the Spotlight with this camera you'll need a USB 2.0 Male to Micro USB Female Connector Adapter ([like this one](https://www.amazon.com/gp/product/B07SDB7XY1)). Plug the adapter into the cam and the spotlight into the adapter and you should be good to go.
 
 # Debugging
 
