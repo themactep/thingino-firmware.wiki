@@ -1,5 +1,3 @@
-This wiki page is a _serious_ work in progress. Feel free to expand it.
-
 # Background
 
 Ok, so you have a wyze accessory (spotlight, floodlight, doorbell chime, car thing) and want to use it with Thingino? Awesome. At the moment I am unsure which firmware added the various helper methods to enable these accessories but you can find the code for each:
@@ -33,5 +31,8 @@ Device not working? Let's see if it's recognized.
 1. SSH into the Wyze cam
 1. Run `lsusb`. You should see something like:
 ```
-TBD
+lsusb
+Bus 001 Device 002: ID 1a86:7523 UART TO USB-V3
+Bus 001 Device 001: ID 1d6b:0002 Linux 3.10.14 dwc2-hcd DesignWare USB2.0 High-Speed Host Controller
 ```
+1. `Bus 001 Device 002: ID 1a86:7523 UART TO USB-V3` is (likely) your spotlight. If you don't see it then likely something isn't connected correctly.
