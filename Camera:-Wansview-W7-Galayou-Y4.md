@@ -1,7 +1,7 @@
 Wansview W7/Galayou Y4
 -----------
 
-These cameras are the same device, so the process applies to both.
+These cameras are the same device, so the process applies to both. The Galayou Y4 has 2 new variants*ask for assistance before installing these
 
 ### Hardware
 
