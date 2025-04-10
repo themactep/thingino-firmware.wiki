@@ -34,7 +34,7 @@ connect = 8089
 cert = /etc/stunnel.pem
 ```
 
-Noticed that we need websocket too for the camera stream. See the [this PR](https://github.com/themactep/thingino-firmware/pull/585) for more information on how this matters.
+Notice that we need websocket too for the camera stream. See the [this PR](https://github.com/themactep/thingino-firmware/pull/585) for more information on how this matters.
 
 6. Run stunnel. Now the reverse proxy works. If everything is alright, it usually doesn't write anything in the terminal's stdout/stderr. Note that `stunnel` starts automatically on startup, so no need to do anything else. But we run `stunnel` to ensure we have no errors.
 
