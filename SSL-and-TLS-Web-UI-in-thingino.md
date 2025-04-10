@@ -38,7 +38,7 @@ Notice that we need websocket too for the camera stream. See the [this PR](https
 
 6. Run stunnel. Now the reverse proxy works. If everything is alright, it usually doesn't write anything in the terminal's stdout/stderr. Note that `stunnel` starts automatically on startup, so no need to do anything else. But we run `stunnel` to ensure we have no errors.
 
-7. You can check with `netstat -plunt` that port 443 is occupied. If yes, that means our reverse proxy is ready.
+7. You can check with `netstat -plunt` that port 443 is occupied. If yes, that means our reverse proxy is running.
 8. Visit the https link to your camera's hostname, like `https://hostname.local`. Again, I'm assuming you've installed your CA in your OS and you know how this works. Restarting the browser helps if your browser acts up.
 
 That's it. Now you can access your camera using SSL/TLS with end-to-end encryption. stunnel will use your local http server as source and feed the requests in the browser. For more information on how this really works, learn more about stunnel and the configuration we provided.
