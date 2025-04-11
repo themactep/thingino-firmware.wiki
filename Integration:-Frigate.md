@@ -17,17 +17,19 @@ go2rtc:
   streams:
     cam1:
       - rtsp://thingino:thingino@[CAMERA_IP]/ch0#timeout=30
-      - ffmpeg:cam1#audio=opus
+      - ffmpeg:cam1#audio=aac
     cam1_sub:
       - rtsp://thingino:thingino@[CAMERA_IP]/ch1#timeout=30
 ```
 
-- cam1: Points to the primary RTSP stream (ch0) and outputs a stream copy with the OPUS codec for WebRTC.
+- cam1: Points to the primary RTSP stream (ch0) and transcodes the audio to AAC.
+  - By default, Thingino audio is set to OPUS
+  - Frigate requires the audio to be encoded in AAC for video and audio recording playback.
+    - Instead of transcoding, you can navigate to to Settings > Streamer > Audio in Thingino's WebUI and set the codec to AAC.
+      - You should confirm audio is AAC. (e.g. `ffplay -rtsp_transport tcp rtsp://thingino:thingino@[CAMERA_IP]/ch0` )
 - cam1_sub: Points to the substream (ch1).
 - The default timeout of 5 seconds is not sufficient so 30 seconds is suggested instead. Increase the timeout parameter to ensure reliable connectivity for environments with variable network performance.
-- If you want audio, navigate to to Settings > Streamer > Audio in Thingino's WebUI and set the codec to AAC.
-  - Frigate requires the audio to be encoded in this way for video and audio recording playback.
-  - You should confirm audio is AAC. (e.g. `ffplay -rtsp_transport tcp rtsp://thingino:thingino@[CAMERA_IP]/ch0` )
+
 
 ## Configure Frigate to Use go2rtc Streams
 Edit the Frigate configuration file (frigate.yml) to link the go2rtc streams:
@@ -96,11 +98,13 @@ Now we configure go2rtc to have a backchannel. We can do this by using an [exec 
 go2rtc:
   streams:
     cam1:
-      - ffmpeg:rtsp://thingino:thingino@[CAMERA_IP]/ch0
-      - ffmpeg:cam1#audio=opus
+      - rtsp://thingino:thingino@[CAMERA_IP]/ch0
+      - cam1#audio=aac 
       - exec:/usr/lib/ffmpeg/7.0/bin/ffmpeg -f alaw -ar 8000 -ac 1 -i pipe:0 -f s16le -ar [SAMPLE_RATE] -ac 1 tcp://[CAMERA_IP]:[AUDIO_PORT]#backchannel=1
-      # The explicit path to the ffmpeg binary shouldn't be necessary but I couldn't get it to work otherwise
 ```
+
+- The explicit path to the ffmpeg binary shouldn't be necessary but I couldn't get it to work otherwise.
+- Remember if you set your camera to output AAC, you will have to transcode it to something else like OPUS per the codec table mentioned above.
 
 A microphone icon should now appear in your Frigate camera view.
 
