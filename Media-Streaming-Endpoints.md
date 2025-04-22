@@ -1,7 +1,7 @@
 ### Video Streaming Endpoints
 
 The default streamer in Thingino is [prudynt-t](https://github.com/gtxaspec/prudynt-t).
-Prudynt offers multiple video streaming endpoints that allow you to access your camera feeds:
+Prudynt offers multiple video streaming endpoints that allow you to access your camera feeds and interact with them in real time, including support for two-way audio.
 
 **Default RTSP Endpoints:**
 - **1080p Feed:** `rtsp://thingino:thingino@ip/ch0`
