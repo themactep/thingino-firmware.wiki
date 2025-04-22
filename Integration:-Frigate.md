@@ -143,6 +143,12 @@ If it is working, then [Skip to Next Steps](#next-steps).
 
 ## Next Steps
 
+### Enable Two-Way Audio
+
+- Go to **Settings > Streamer > Audio**
+- Ensure that **Output Enabled** is turned on.
+- Restart the camera.
+
 ### Optimize Connectivity
 
 - Increase timeout values if you encounter connectivity issues.
