@@ -77,7 +77,7 @@ If it is working, then [Skip to Next Steps](#next-steps).
 ---
 
 ## AAC / MSE Live View (Most Compatible)
-This option provides the most compatible audio codec with all Live view technologies and browsers that support audio.
+This option provides the most compatible audio codec with all Live view technologies and browsers that support audio. Two-way audio works as well but activating the microphone deactivates the speaker temporarily.
 
 ### Configure Thingino
 Navigate to Thingino's WebUI:
