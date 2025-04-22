@@ -61,7 +61,7 @@ cameras:
             - audio
 ```
 
-- Use `preset-record-generic-audio-aac` to transcode audio to AAC for recordings.
+- Use `preset-record-generic-audio-aac` to transcode audio to AAC for recordings to work.
 - Assign appropriate roles for each stream: `record`, `detect`, and `audio`.
 
 ### Test and Verify
@@ -128,6 +128,8 @@ cameras:
             - detect
             - audio
 ```
+- Use `preset-record-generic-audio-copy` to copy audio without transcoding for recordings.
+- Assign appropriate roles for each stream: `record`, `detect`, and `audio`.
 
 ### Test and Verify
 
