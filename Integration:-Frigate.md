@@ -160,6 +160,6 @@ If it is working, then [Skip to Next Steps](#next-steps).
   - Suggested: ch0 at 2000 kbps, ch1 at 500 kbps, both at 24 FPS.
 
 For further reference:
-- [[Frigate WebRTC Configuration](https://docs.frigate.video/configuration/live#webrtc-extra-configuration)](https://docs.frigate.video/configuration/live#webrtc-extra-configuration)
-- [[go2rtc Codec Table](https://github.com/AlexxIT/go2rtc?tab=readme-ov-file#codecs-madness)](https://github.com/AlexxIT/go2rtc?tab=readme-ov-file#codecs-madness)
-- [[Secure Video Spec](https://github.com/Supereg/secure-video-specification)](https://github.com/Supereg/secure-video-specification)
+- [Frigate WebRTC Configuration](https://docs.frigate.video/configuration/live#webrtc-extra-configuration)
+- [go2rtc Codec Table](https://github.com/AlexxIT/go2rtc?tab=readme-ov-file#codecs-madness)
+- [Secure Video Spec](https://github.com/Supereg/secure-video-specification)
