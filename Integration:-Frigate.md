@@ -30,6 +30,10 @@ go2rtc:
       - rtsp://thingino:thingino@[CAMERA_IP]/ch0#timeout=30
     cam1_sub:
       - rtsp://thingino:thingino@[CAMERA_IP]/ch1#timeout=30
+  webrtc:
+    candidates:
+      - [GO2RTC_IP]:8555
+      - stun:8555
 ```
 
 - cam1: Points to the primary RTSP stream (ch0) using OPUS (the Thingino default audio codec).
@@ -44,7 +48,7 @@ cameras:
     enabled: true
     ffmpeg:
       output_args:
-        record: preset-record-generic-audio-copy
+        record: preset-record-generic-audio-aac
       inputs:
         - path: rtsp://127.0.0.1:8554/cam1?timeout=30
           input_args: preset-rtsp-restream-low-latency
@@ -55,11 +59,9 @@ cameras:
           roles:
             - detect
             - audio
-    live:
-      stream_name: cam1
 ```
 
-- Use `preset-record-generic-audio-copy` to retain audio in recordings.
+- Use `preset-record-generic-audio-aac` to transcode audio to AAC for recordings.
 - Assign appropriate roles for each stream: `record`, `detect`, and `audio`.
 
 ### Test and Verify
@@ -125,8 +127,6 @@ cameras:
           roles:
             - detect
             - audio
-    live:
-      stream_name: cam1
 ```
 
 ### Test and Verify
