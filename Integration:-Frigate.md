@@ -135,9 +135,15 @@ cameras:
           roles:
             - detect
             - audio
+    onvif:
+      host: [CAMERA_IP]
+      port: 80
+      user: thingino
+      password: thingino
 ```
 - Use `preset-record-generic-audio-copy` to copy audio without transcoding for recordings.
 - Assign appropriate roles for each stream: `record`, `detect`, and `audio`.
+- ONVIF config is optional but allows PTZ control
 
 ### Test and Verify
 
