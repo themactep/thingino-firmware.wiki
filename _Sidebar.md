@@ -9,7 +9,7 @@
 	1. [Hardware Identification](../wiki/Hardware-Identification)
 	1. [Ingenic USB Cloner](../wiki/Ingenic-USB-Cloner)
 		1. [OTG Booting](../wiki/Ingenic-USB-Cloner-%E2%80%90-Booting)
-	1. [Installation: General](,,/wiki/Installation:-General)
+	1. [Installation: General](../wiki/Installation:-General)
 	1. [Installation: No Tools Methods](../wiki/Installation:-No-Tool-Methods)
 	1. [Resources and Links](../wiki/Resources-and-Links)
 	1. [Support Community](../wiki/Support-Community)
