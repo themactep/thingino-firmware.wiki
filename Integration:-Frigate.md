@@ -59,10 +59,18 @@ cameras:
           roles:
             - detect
             - audio
+    onvif:
+      host: [CAMERA_IP]
+      port: 80
+      user: thingino
+      password: thingino
+    live: 
+      stream_name: cam1
 ```
 
 - Use `preset-record-generic-audio-aac` to transcode audio to AAC for recordings to work.
 - Assign appropriate roles for each stream: `record`, `detect`, and `audio`.
+- ONVIF config is optional but allows PTZ control
 
 ### Test and Verify
 
