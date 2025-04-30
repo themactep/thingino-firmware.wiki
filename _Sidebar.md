@@ -20,7 +20,7 @@
 1. [Supported Cameras](../wiki/Supported-Cameras)
 	1. [Cameras](../wiki/Cameras)
 	1. [360 AP1PA3](../wiki/Camera:-360-AP1PA3)
-	1. [AliExpress noname (Vanhua Z55 module)](../wiki/Camera:-AliExpress-noname-(Vanhua-Z55-module))
+	1. [AliExpress LTIA‐37FJZ (Vanhua Z55 module)](../wiki/Camera:-AliExpress-LTIA‐37FJZ-(Vanhua-Z55-module))
 	1. [AOQEE C1](../wiki/Camera:-AOQEE-C1)
 	1. [Cinnado D1 3K](../wiki/Camera:-Cinnado-D1-3K)
 	1. Eufy
