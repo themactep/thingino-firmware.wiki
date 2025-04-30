@@ -77,3 +77,18 @@ Hopefully you have successfully installed Thingino, and you can find the camera 
 Login to the camera with the UART connection (default login for user root is _root_), set your password.
 
 The camera IP should be displayed. 
+
+specs from vendor (right column):
+
+![specs](https://github.com/user-attachments/assets/0bc6d2c0-2b14-4716-be47-9c833f3dee41)
+
+![sticker](https://github.com/user-attachments/assets/ab4b5c58-fb4e-43c5-847c-334cfbb399b5)
+
+variant (same PCB):
+
+![cam1](https://github.com/user-attachments/assets/e052cf5b-5afd-4856-a048-f725b44d5e5e)
+
+![cam2](https://github.com/user-attachments/assets/5a3ad5d5-66e9-436b-8cde-10421c6d113e)
+
+
+
