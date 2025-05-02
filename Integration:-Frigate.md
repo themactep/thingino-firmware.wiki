@@ -181,6 +181,12 @@ If it is working, then [Skip to Next Steps](#next-steps).
 - Tune FPS and bitrate for HKSV compatibility:
   - Suggested: ch0 at 2000 kbps, ch1 at 500 kbps, both at 24 FPS.
 
+### Enable autotracking (for PTZ capable cameras)
+
+If you are only following the instructions in the [Frigate documentation](https://docs.frigate.video/configuration/autotracking), you'll get the following error: "_ONVIF MoveStatus not supported_". This is caused by an omission of the command to check the status in the ONVIF configuration file `/etc/onvif.conf` on your Thingino camera. To fix this, login with SSH and add `is_moving=motors -b` in the `PTZ` section of the file and restart the onvif process with `/etc/init.d/S96onvif_discovery restart`.
+
+To complete the configuration, Frigate also needs a preset to have the camera return to its original position when it stops tracking. The command for this is: `ptz_presets -a 0 preset_name <x> <y>`. The x and y coordinates can be found by moving the camera to the intended position and executing the command `motors -p`. You can now use `return_preset: preset_name` in the Frigate configuration file.
+
 For further reference:
 - [Frigate WebRTC Configuration](https://docs.frigate.video/configuration/live#webrtc-extra-configuration)
 - [go2rtc Codec Table](https://github.com/AlexxIT/go2rtc?tab=readme-ov-file#codecs-madness)
