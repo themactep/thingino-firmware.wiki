@@ -190,4 +190,5 @@ To complete the configuration, Frigate also needs a preset to have the camera re
 For further reference:
 - [Frigate WebRTC Configuration](https://docs.frigate.video/configuration/live#webrtc-extra-configuration)
 - [go2rtc Codec Table](https://github.com/AlexxIT/go2rtc?tab=readme-ov-file#codecs-madness)
+- [go2rtc Two-way Audio](https://github.com/AlexxIT/go2rtc?tab=readme-ov-file#two-way-audio)
 - [Secure Video Spec](https://github.com/Supereg/secure-video-specification)
