@@ -21,7 +21,7 @@ https://aoqee.com/C11pack
 
 ![image](https://github.com/user-attachments/assets/b38cf862-43da-43f5-b5bc-db5aef27df93)
 
-The Aoqee C1 can be flashed without disassembly by using an SD card only. For more detailed information, please check [No Tool Installation](https://github.com/themactep/thingino-firmware/wiki/Installation:-No-Tool-Installation). For other cameras, check the list at [Thingino Installers](https://github.com/wltechblog/thingino-installers).
+The Aoqee C1 can be flashed without disassembly by using an SD card only. For more detailed information, please check [No Tool Installation](https://github.com/themactep/thingino-firmware/wiki/Installation:-No-Tool-Methods). For other cameras, check the list at [Thingino Installers](https://github.com/wltechblog/thingino-installers).
 
 The Aoqee C1 can also be unbricked by using an SD card with a magic filename, but it will need to be opened up to allow shorting pin 5 and 6 of the flash IC to trick the bootloader.  See more details on the Discord server, or within the Wiki.
 
