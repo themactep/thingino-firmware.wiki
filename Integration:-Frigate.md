@@ -165,6 +165,8 @@ If it is working, then [Skip to Next Steps](#next-steps).
 - Ensure that **Output Enabled** is turned on.
 - Restart the camera.
 
+You'll also need to make sure your Frigate is being served via HTTPS. The easiest way to do this is by following [Frigate's TLS documentation.](https://docs.frigate.video/configuration/tls/)
+
 ### Optimize Connectivity
 
 - Increase timeout values if you encounter connectivity issues.
