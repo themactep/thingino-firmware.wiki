@@ -51,7 +51,7 @@ Requirements:
 
 ![image](https://github.com/user-attachments/assets/b38cf862-43da-43f5-b5bc-db5aef27df93)
 
-Please check [No Tool Installation](https://github.com/themactep/thingino-firmware/wiki/No-Tool-Installation) method if that method exists for your camera. Check the list at [Thingino Installers](https://github.com/wltechblog/thingino-installers).
+Please check [No Tool Installation](https://github.com/themactep/thingino-firmware/wiki/Installation:-No-Tool-Methods) method if that method exists for your camera. Check the list at [Thingino Installers](https://github.com/wltechblog/thingino-installers).
 
 Requirements:
 - SD card
