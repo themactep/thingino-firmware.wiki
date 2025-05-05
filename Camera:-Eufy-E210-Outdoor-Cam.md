@@ -1,6 +1,16 @@
 Eufy E210 Outdoor Cam
 ---------------------
 
+At the time of writing, there are 4 possible firmwares:
+
+[![image](https://github.com/user-attachments/assets/01501c73-6258-49cf-b048-3edd2bbe8e58)](https://thingino.com/)
+
+The correct one will depend on the image sensor and camera variant (check the underside the camera). There is no way to know without trying each one of these. Once you've configure the camera, if the stream doesn't work, and/or the logs show some sensor error, that means you picked the wrong firmware. Just try another one.
+
+For further instructions, follow the [Eufy E220 guide](../wiki/Camera:-Eufy-E220-%E2%80%90-Ingenic-usb-firmware-installation).
+
+-----
+
 ### Hardware
 
 - SoC: Ingenic T31X
