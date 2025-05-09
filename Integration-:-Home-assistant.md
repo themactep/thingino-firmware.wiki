@@ -63,3 +63,72 @@ rest_command:
 
 
 ```
+
+# Add a Picture Glance Card with PTZ Controls
+
+The ONVIF implementation in Home Assistant does not expose PTZ controls as entities. You will need to add custom code to add the controls. The following is the full YAML for a Picture Glance Card with PTZ control. Be sure to update with the proper camera entity name.
+```
+
+camera_view: live
+fit_mode: cover
+type: picture-glance
+title: [title]
+image: http://[user]:[password]@[camera IP address]/image.jpg
+entities:
+  - entity: camera.camera_profile_0 #update to your entity name
+    tap_action:
+      action: call-service
+      service: onvif.ptz
+      service_data:
+        entity_id: camera.camera.camera_profile_0 #update to your entity name
+        pan: LEFT
+        speed: 1
+        distance: 0.1
+        move_mode: ContinuousMove
+    name: Pan Left
+    show_state: false
+    icon: mdi:arrow-left
+    show_icon: true
+  - entity: camera.camera.camera_profile_0 #update to your entity name
+    tap_action:
+      action: call-service
+      service: onvif.ptz
+      service_data:
+        entity_id: camera.camera.camera_profile_0 #update to your entity name
+        tilt: UP
+        speed: 1
+        distance: 0.1
+        move_mode: ContinuousMove
+    name: Tilt Up
+    icon: mdi:arrow-up
+  - entity: camera.camera.camera_profile_0 #update to your entity name
+    tap_action:
+      action: call-service
+      service: onvif.ptz
+      service_data:
+        entity_id: camera.camera.camera_profile_0 #update to your entity name
+        tilt: DOWN
+        speed: 1
+        distance: 0.1
+        move_mode: ContinuousMove
+    name: Tilt Down
+    icon: mdi:arrow-down
+  - entity: camera.camera.camera_profile_0 #update to your entity name
+    tap_action:
+      action: call-service
+      service: onvif.ptz
+      service_data:
+        entity_id: camera.camera.camera_profile_0 #update to your entity name
+        pan: RIGHT
+        speed: 1
+        distance: 0.1
+        move_mode: ContinuousMove
+    name: Pan Right
+    icon: mdi:arrow-right
+    show_icon: true
+camera_image: camera.camera.camera_profile_0 #update to your entity name
+
+
+
+
+```
