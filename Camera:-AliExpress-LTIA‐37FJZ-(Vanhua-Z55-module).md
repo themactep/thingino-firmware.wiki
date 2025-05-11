@@ -13,6 +13,7 @@ https://www.aliexpress.com/store/2883177
 - wide or narrow lens (mm)
 - LAN with PoE or without PoE
 - IP65 indoor or IP66 outdoor
+- illumination (white, IR 850nm, IR 940nm, LDR, etc)
 
 Note that there are models where LEDs can be controlled by thingino, and there are models where LEDs is controlled independently by an LDR (light detector) using direct analog hardware loop and the LED cannot be controlled by thingino.
 
