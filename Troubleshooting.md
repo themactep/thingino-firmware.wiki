@@ -100,7 +100,7 @@ Read the values from the environment and then save them in the reverse order as 
 ```
 [root@wyze-v3-test ~]# fw_printenv -n gpio_ircut
 25 26
-[root@wyze-v3-test ~]# fw_saveenv gpio_ircut 26 25
+[root@wyze-v3-test ~]# fw_setenv gpio_ircut 26 25
 ```
 
 ### Collecting logs from thingino:
