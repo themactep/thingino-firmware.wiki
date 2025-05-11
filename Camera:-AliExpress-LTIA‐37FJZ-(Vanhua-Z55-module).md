@@ -1,5 +1,15 @@
 These modules/cameras have no SD card or USB interface. They must be flashed by UART serial connection or via TFTP upload. This article will provide a generalized procedure to flash these cameras. For this example a noname camera from AliExpress built with Vanhua Z55 module is flashed from an Ubuntu host.
 
+some Aliexpress vendors:
+
+https://www.aliexpress.com/store/3631127
+
+https://www.aliexpress.com/store/2883177
+
+(choose "Ingenic IP camera" category, then select chip/sensor/enclosure/resolution you want).
+
+Note that there are models where LEDs can be controlled by thingino, and there are models where LEDs is controlled independently by an LDR (light detector) using direct analog hardware loop and the LED cannot be controlled by thingino.
+
 Before you buy one check that it is a supported camera. This one is a 4MP T31X+GC4653 POE
 
 ![azz](https://github.com/user-attachments/assets/83e43681-3fd6-427a-992b-d4d20d168a3d)
