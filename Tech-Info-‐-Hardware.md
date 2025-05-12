@@ -2,8 +2,8 @@ Each camera has a unique set of gpio assignments.  These are stored as environme
 
 To correlate the gpio assignments in Thingino with the pins of the IC, use this formula:
 
-GPIO# = 32 * n + bit
-n = 0 for PA, 1 for PB, 2 for PC, etc
+GPIO# = 32 * n + bit  
+n = 0 for PA, 1 for PB, 2 for PC, etc  
 bit = pin number within port, 0-31
 
 # List of `gpio_` variables
@@ -15,7 +15,7 @@ In addition, there is:
 - `gpio_sub1g` - some cameras have a 925MHz [CC1101 or similar](https://www.ti.com/product/CC1101) transceiver, which is enabled with this pin.
 - `gpio_default_net` - GPIOs configured at boot only if the device lacks a physical ethernet connection.
 
-# Thingino GPIO assignments as of 2024/07/20 11:00:13 EDT -0400
+# Thingino GPIO assignments as of 2025/05/11 21:00:00 EDT -0400
 
 | Model | button|default_net|ir850|ir940|ircut|lds|led_b|led_g|led_r|led_w|led_y|mmc_cd|mmc_power|motor_h|motor_v|scl|sda|speaker|sub1g|usb_en|white|wlan
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
