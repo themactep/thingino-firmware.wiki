@@ -43,6 +43,7 @@
 		1. [Wyze v3](../wiki/Camera:-Wyze-v3)
 		1. [Wyze Accessories](../wiki/Wyze-Accessories)
 	1. [iFlytek XFP301‐M](../wiki/Camera:-iFlytek-XFP301%E2%80%90M)
+        1. [Jienuo JN-107-AR-E-WIFI](../wiki/Camera:-Jienuo-JN%E2%80%90107%E2%80%90AR%E2%80%90E%E2%80%90WIFI-T31X)
 	1. [Jooan A6M](../wiki/Camera:-Jooan-A6M)
 	1. [LaView L2](../wiki/Camera:-LaView-L2)
 	1. [LongPlus X07](../wiki/Camera:-LongPlus-X07)
