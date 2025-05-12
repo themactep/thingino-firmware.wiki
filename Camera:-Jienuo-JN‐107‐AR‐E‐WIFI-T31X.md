@@ -35,6 +35,7 @@ Some possible ways to connect.
 
 <img src="https://github.com/user-attachments/assets/9a6dccd1-24da-4cca-878c-56ca66774668" width="650">
 
+<img src="https://github.com/user-attachments/assets/c2b2f5bb-48b9-4245-8ac8-2aa4d75a6cc2" width="650">
 
 ## GPIO Pinout:
 
