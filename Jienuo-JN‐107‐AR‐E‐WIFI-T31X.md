@@ -1,5 +1,7 @@
 # Jienuo JN-107-AR-E-WIFI
 
+**New procurement: be careful - there is a new version of the camera which uses a board with T41 chip which is currently not supported.**
+
 |Function|Chip|
 |---|---|
 |SoC | T31X|
