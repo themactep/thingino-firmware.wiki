@@ -1,5 +1,11 @@
 Each camera has a unique set of gpio assignments.  These are stored as environment variables in a 64KB region of flash (offset 0x40000-0x50000) and they are read by UBoot, the Thingino Linux kernel, and Thingino user programs.  The `get` utility can retrieve the value of such a variable, and it can be set with `fw_setenv` and printed with `fw_printenv`.
 
+To correlate the gpio assignments in Thingino with the pins of the IC, use this formula:
+
+GPIO# = 32 * n + bit
+n = 0 for PA, 1 for PB, 2 for PC, etc
+bit = pin number within port, 0-31
+
 # List of `gpio_` variables
 
 Most of the variables are explained on the [[Camera Configuration|Camera-configuration#bootloader-environment-explained]] page.
@@ -50,6 +56,7 @@ In addition, there is:
 | wyze-cp2 |6 |  | 60 |  | 50 49 |  |  |  |  |  |  | 48 | 47o 54o | 52 53 57 51 | 59 61 62 63 |  |  | 7 |  |  |  | 58O|
 | wyze-cp3 |6 |  | 60 |  | 49 50 |  | 39o |  |  |  | 38o | 48 |  | 51 57 53 52 | 63 62 61 59 |  |  | 7 |  |  |  | |
 | wyze-vdb1 |6 |  |  |  | 53 52 |  | 39 |  |  |  | 38 | 62 |  |  |  |  |  | 58 | 61 |  | 49 | 57O|
+| wyze-vdb2 |6 |  |  |  | 50 49 |  | 39O |  |  |  | 38O | 48 |  |  |  |  |  | 58 | 59 |  |  | 57O|
 | xiaomi-hlcam04 |51 | 48o | 47 | 49 | 52 53 |  |  |  |  |  |  | 59 | 48o |  |  |  |  | 63 |  |  |  | 57O|
 | xiaomi-mjsxj03hl-t31n |51 |  | 60 |  | 50 49 |  |  |  |  |  |  | 47 |  |  |  |  |  |  |  |  |  | 62O|
 | xiaomi-xiaofang-t20l |46 | 48o |  | 49 | 26 25 |  | 39 |  |  |  | 38 | 43 | 48o | 51 52 53 54 | 75 76 79 80 |  |  | 63 |  | 47 |  | 62O|
