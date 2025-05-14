@@ -30,7 +30,7 @@ The Aoqee C1 can be flashed without disassembly by using an SD card only. For mo
 5. Power up the camera.
 6. Wait a couple of minutes. If the Thingino AP doesn't appear on its own, do Step 7 otherwise Step 8.
 7. Power the camera off, pull the SD card, then re-power the camera.
-8. You should see the Thingino AP available and ready to accept your credentials.  Remove the card as it is now longer needed.
+8. You should see the Thingino AP available and ready to accept your credentials.  Remove the card as it is no longer needed.
 
 On first boot of the camera into the Thingino UI, you may receive a "$TZ variable in system environment" message. This can be resolved by saving your timezone settings and then re-booting the camera from the UI again.
 
