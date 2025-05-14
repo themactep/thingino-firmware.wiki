@@ -23,17 +23,17 @@ https://aoqee.com/C11pack
 
 The Aoqee C1 can be flashed without disassembly by using an SD card only. For more detailed information, please check [No Tool Installation](https://github.com/themactep/thingino-firmware/wiki/Installation:-No-Tool-Methods). For other cameras, check the list at [Thingino Installers](https://github.com/wltechblog/thingino-installers).
 
-Step 1: Download the zip image for the Aoqee C1 from the repo above.
-Step 2: Use Rufus to take the zip file and put it on your SD card. Don't unzip it first.  Don't use a huge SD card. Etcher probably OK also.
-Step 3: Open the newly written SD card, rename autoupdate-full.bin to v4_all.bin if necessary.
-Step 4: With the camera powered off, insert the SD card into the camera.
-Step 5: Power up the camera.
-Step 6: Wait a couple of minutes. If the Thingino AP doesn't appear on its own, do Step 7 otherwise Step 8.
-Step 7: Power the camera off, pull the SD card, then re-power the camera.
-Step 8: You should see the Thingino AP available and ready to accept your credentials.  Remove the card as it is now longer needed.
+1. Download the zip image for the Aoqee C1 from the repo above.
+2. Use Rufus to take the zip file and put it on your SD card. Don't unzip it first.  Don't use a huge SD card. Etcher probably OK also.
+3. Open the newly written SD card, rename autoupdate-full.bin to v4_all.bin if necessary.
+4. With the camera powered off, insert the SD card into the camera.
+5. Power up the camera.
+6. Wait a couple of minutes. If the Thingino AP doesn't appear on its own, do Step 7 otherwise Step 8.
+7. Power the camera off, pull the SD card, then re-power the camera.
+8. You should see the Thingino AP available and ready to accept your credentials.  Remove the card as it is now longer needed.
 
 
-The Aoqee C1 can also be unbricked by using an SD card with a magic filename, but it will need to be opened up to allow shorting pin 5 and 6 of the flash IC to trick the bootloader.  See more details on the Discord server, or within the Wiki.
+The Aoqee C1 can also be unbricked by using an SD card with the magic filename (autoupdate-full.bin), but it will need to be opened up to allow shorting pin 5 and 6 of the flash IC to trick the bootloader.  See more details on the Discord server, or within the Wiki.  Timing is critical and it may take a few times to figure it out.  Be patient, it will work.
 
 Requirements:
 - SD card
