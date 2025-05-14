@@ -24,7 +24,7 @@ https://aoqee.com/C11pack
 The Aoqee C1 can be flashed without disassembly by using an SD card only. For more detailed information, please check [No Tool Installation](https://github.com/themactep/thingino-firmware/wiki/Installation:-No-Tool-Methods). For other cameras, check the list at [Thingino Installers](https://github.com/wltechblog/thingino-installers).
 
 1. Download the zip image for the Aoqee C1 from the repo above.
-2. Use Rufus to take the zip file and put it on your SD card. Don't unzip it first.  Don't use a huge SD card. Etcher probably OK also.
+2. Use Rufus to take the zip file and put it on your SD card (FAT32 format recommended). Don't unzip it first.  Don't use a huge SD card. Etcher probably OK also.
 3. Open the newly written SD card, rename autoupdate-full.bin to v4_all.bin if necessary.
 4. With the camera powered off, insert the SD card into the camera.
 5. Power up the camera.
@@ -32,6 +32,7 @@ The Aoqee C1 can be flashed without disassembly by using an SD card only. For mo
 7. Power the camera off, pull the SD card, then re-power the camera.
 8. You should see the Thingino AP available and ready to accept your credentials.  Remove the card as it is now longer needed.
 
+On first boot of the camera into the Thingino UI, you may receive a "$TZ variable in system environment" message. This can be resolved by saving your timezone settings and then re-booting the camera from the UI again.
 
 The Aoqee C1 can also be unbricked by using an SD card with the magic filename (autoupdate-full.bin), but it will need to be opened up to allow shorting pin 5 and 6 of the flash IC to trick the bootloader.  See more details on the Discord server, or within the Wiki.  Timing is critical and it may take a few times to figure it out.  Be patient, it will work.
 
