@@ -280,10 +280,13 @@ Note: Not all sensors supported on all SOC models
 **TiaXin Semiconductor**  
 21. TXW901
 
+**AIC Semiconductor***
+22. AIC8800 series
+
 ## WWAN Modems (GSM/LTE/5g)
 1. Yuga CLM920
 
 ## USB Ethernet Adapters  
 1. ASIX AX88772(A-E)  
 2. CDC-NCM  
-3. CDC-ECM (cdc_ether)
+3. CDC-ECM (cdc_ether)  
