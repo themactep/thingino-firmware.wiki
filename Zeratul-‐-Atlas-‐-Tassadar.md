@@ -35,4 +35,4 @@ Due to the wide variation in:
 - Wi-Fi module integrations
 - Custom hardware designs
 
-Third-party firmware like Thingino cannot currently provide universal support for Zeratul-based devices. Each device requires specific power management micro-controller code tailored to its hardware configuration.
+Third-party firmware like Thingino cannot currently provide universal support for low power devices. Each device requires specific power management micro-controller code tailored to its hardware configuration.
