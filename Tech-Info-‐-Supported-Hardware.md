@@ -1,4 +1,4 @@
-The following is a list of hardware currently supported by Thingino (as of May 2025):
+The following is a list of hardware currently supported by Thingino (as of January 2025):
 
 ## SOC Models
 
@@ -229,64 +229,61 @@ Note: Not all sensors supported on all SOC models
 ## Wireless Modules  
 
 **Broadcom**  
-1․ AP6181  
-2. AP6212[a]
+1. AP6181  
+2. AP6212[a]  
   
 **Atheros**  
 3. ATH9k  
-
+  
 **Altobeam** [Vendor: 0x007a]  
 4. ATBM6011B  
-4. ATBM6012B  
-4. ATBM6012BX  
-5. ATBM6021  
-5. ATBM6022  
-5. ATBM6031  
-5. ATBM6031X  
-6. ATBM6032  
-6. ATBM6032X  
-6. ATBM6132S  
-6. ATBM6132U  
-6. ATBM6062U  
-6. ATBM6062S  
-7. ATBM6041  
-8. ATBM6441  
-
+5. ATBM6012B  
+6. ATBM6012BX  
+7. ATBM6021  
+8. ATBM6022  
+9. ATBM6031  
+10. ATBM6031X  
+11. ATBM6032  
+12. ATBM6032X  
+13. ATBM6132S  
+14. ATBM6132U  
+15. ATBM6062U  
+16. ATBM6062S  
+17. ATBM6041  
+18. ATBM6441  
+  
 **HiSilicon**  
-9. Hi3881  
-
+19. Hi3881  
+  
 **Mediatek**  
-9. MT7601  
-
+20. MT7601  
+  
 **Realtek**  [Vendor: 0x024c]  
-10. RTL8188EU  
-11. RTL8188FTV  
-12. RTL8189ES  
-13. RTL8189FTV  
-14. RTL8192eu  
-15. RTL8192fs  
-16. RTL8733  
-
+21. RTL8188EU  
+22. RTL8188FTV  
+23. RTL8189ES  
+24. RTL8189FTV  
+25. RTL8192eu  
+26. RTL8192fs  
+27. RTL8733  
+  
 **iComm Semiconductor**  
-17. SSV6x5x  
-18. SSV6xxx  
-
+28. SSV6x5x  
+29. SSV6xxx  
+  
 **Sigmastar**  
-19. SSW101B  
-
+30. SSW101B  
+  
 **WuQi Micro**  
-20. WQ9001
-
+31. WQ9001  
+  
 **TiaXin Semiconductor**  
-21. TXW901
-
-**AIC Semiconductor***
-22. AIC8800 series
+32. TXW901  
 
 ## WWAN Modems (GSM/LTE/5g)
-1. Yuga CLM920
+1. Yuga CLM920  
 
 ## USB Ethernet Adapters  
 1. ASIX AX88772(A-E)  
 2. CDC-NCM  
-3. CDC-ECM (cdc_ether)  
+3. CDC-ECM (cdc_ether)
