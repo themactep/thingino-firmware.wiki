@@ -22,6 +22,7 @@ Thingino is packed with features that make it a versatile and powerful platform 
 
 #### Video Streaming Features
 - **Prudynt Video Daemon**: RTSP streaming support via the Prudynt video daemon.
+- **Two-way Audio Communication**: Full audio support via RTSP backchannel for bidirectional communication.
 - **Video Codec Support**: Supports multiple video codecs, including H.264, MJPEG, and H.265 (T30/T31 only).
 - **Customizable On-Screen Display (OSD)**: Personalize your camera's OSD with customizable text, time, and fonts.
 - **Motor Control Disable**: Option to disable motor controls when not needed.
