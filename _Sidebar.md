@@ -110,4 +110,4 @@
 		1. [T23 GPIOs](../wiki/Tech-Info-%E2%80%90-T23-GPIOs)
 		1. [T31 GPIOs](../wiki/Tech-Info-%E2%80%90-T31-GPIOs)
 	1. [UBOOT Cheatsheet](../wiki/U%E2%80%90Boot-Cheatsheet)
-	1. [Zeratul/Atlas/Tassadar](../wiki/Zeratul)
+	1. [Zeratul/Atlas/Tassadar](../wiki/Zeratul-Atlas-Tassadar)
