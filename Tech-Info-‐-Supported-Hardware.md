@@ -5,7 +5,7 @@ The following is a list of hardware currently supported by Thingino (as of Janua
 Ingenic XBurst-1:  
 
 **T10 (Mango):**  
-1․ T10L  
+1. T10L  
 2. T10N  
 3. T10A  
 
@@ -24,42 +24,44 @@ Ingenic XBurst-1:
 **T23 (Pike):**  
 12. T23N  
 13. T23ZN  
+14. T23DL  
+15. T23DN  
 
 **T30 (Monkey):**  
-14. T30L  
-15. T30N  
-16. T30X  
-17. T30A  
+16. T30L  
+17. T30N  
+18. T30X  
+19. T30A  
 
 **T31 (Swan):**  
-18. T31L  
-19. T31LC  
-20. T31N  
-21. T31X  
-22. T31A  
-23. T31AL  
-24. T31ZL  
-25. T31ZX  
-26. T31XL  
+20. T31L  
+21. T31LC  
+22. T31N  
+23. T31X  
+24. T31A  
+25. T31AL  
+26. T31ZL  
+27. T31ZX  
+28. T31XL  
 
 Ingenic XBurst-2 (experimental):  
 
 **T40 (Shark):**  
-27. T40N  
-28. T40NN  
-29. T40A  
-30. T40XP  
+29. T40N  
+30. T40NN  
+31. T40A  
+32. T40XP  
 
 **T41 (Marmot):**  
-31. T41NQ  
-32. T41LQ
-32. T41A
-33. T41L
-34. T41ZL
-35. T41ZX
-36. T41ZN
-37. T41ZM
-38. T41ZG
+33. T41NQ  
+34. T41LQ  
+35. T41A  
+36. T41L  
+37. T41ZL  
+38. T41ZX  
+39. T41ZN  
+40. T41ZM  
+41. T41ZG  
 
 ## Sensors 
 Note: Not all sensors supported on all SOC models
@@ -284,4 +286,4 @@ Note: Not all sensors supported on all SOC models
 ## USB Ethernet Adapters  
 1. ASIX AX88772(A-E)  
 2. CDC-NCM  
-3. CDC-ECM (cdc_ether)  
+3. CDC-ECM (cdc_ether)
