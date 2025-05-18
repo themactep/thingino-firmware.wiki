@@ -258,7 +258,7 @@ Note: Not all sensors supported on all SOC models
 **Mediatek**  
 20. MT7601  
   
-**Realtek**  [Vendor: 0x024c]  
+**Realtek**   
 21. RTL8188EU  
 22. RTL8188FTV  
 23. RTL8189ES  
@@ -279,6 +279,9 @@ Note: Not all sensors supported on all SOC models
   
 **TiaXin Semiconductor**  
 32. TXW901  
+
+** AIC Semiconductor**
+33. AIC8800 series
 
 ## WWAN Modems (GSM/LTE/5g)
 1. Yuga CLM920  
