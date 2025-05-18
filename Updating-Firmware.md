@@ -64,7 +64,7 @@ If all else fails, place the firmware file on a blank SD card, rename it `autoup
 
 - **`<URL>`**: Perform a full upgrade using a URL. This option allows you to specify a direct URL to the firmware binary for the upgrade.
 
-- **`-x`**: Do not update the script. (?)
+- **`-x`**: Skip automatic online self-update of the sysupgrade script before performing the system upgrade.
 
 - **`-h`**: Display help information for the `sysupgrade` command.
 
