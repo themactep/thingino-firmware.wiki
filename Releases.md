@@ -26,4 +26,4 @@ For a more detailed history and to access the exact build artifacts, you can vis
 
 
 [1]: https://github.com/themactep/thingino-firmware/releases/tag/firmware
-[2]: https://t.me/thingino_build
+[2]: https://t.me/thingino
