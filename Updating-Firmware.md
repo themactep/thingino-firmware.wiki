@@ -1,7 +1,9 @@
 > [!IMPORTANT]
 > If you are trying to upgrade thingino from a really old build, you might need to update the upgrading script first.
 > Run the following command on the camera:
-> `curl -sL -o /sbin/sysupgrade https://raw.githubusercontent.com/themactep/thingino-firmware/refs/heads/master/package/thingino-sysupgrade/files/sysupgrade && chmod +x /sbin/sysupgrade`
+> ```sh
+>curl -sL -o /sbin/sysupgrade https://raw.githubusercontent.com/themactep/thingino-firmware/refs/heads/master/package/thingino-sysupgrade/files/sysupgrade && chmod +x /sbin/sysupgrade
+>```
 > then run `sysupgrade -f` as usual.
 
 ## Updating Thingino Firmware
