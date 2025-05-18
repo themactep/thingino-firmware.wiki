@@ -97,7 +97,6 @@
 	1. [Flash Chips](../wiki/Flash-Chips)
 	1. [go2rtc](../wiki/go2rtc)
 	1. [ISP Reserved Memory (RMEM)](../wiki/ISP-Reserved-Memory-(RMEM))
-	1. [Memory Configuration](../wiki/Memory-Configuration)
 	1. [Porting Guide](../wiki/Porting-Guide)
 	1. [Software](../wiki/Software)
 		1. [Building From Sources](../wiki/Building-from-sources)
