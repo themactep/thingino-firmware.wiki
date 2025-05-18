@@ -3,7 +3,7 @@ The Ingenic Zeratul, Atlas, and Tassadar platforms are a series of System-on-Chi
 ## Zeratul Features
 
 - **Persistent Wi-Fi Connectivity**: Maintains a stable network connection even in low-power states
-- **Extended Battery Life**: Power management design allows devices to operate for 6+ months on battery power
+- **Extended Battery Life**: Power management design allows devices to operate for 6+ months on battery power / solar panels
 - **Remote Access**: Always-available remote viewing capabilities
 - **Power Management**: Uses external micro-controllers for sophisticated power management
 
