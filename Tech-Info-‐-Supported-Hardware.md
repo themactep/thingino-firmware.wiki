@@ -1,4 +1,4 @@
-The following is a list of hardware currently supported by Thingino (as of January 2025):
+The following is a list of hardware currently supported by Thingino (as of May 2025):
 
 ## SOC Models
 
