@@ -280,8 +280,8 @@ Note: Not all sensors supported on all SOC models
 **TiaXin Semiconductor**  
 32. TXW901  
 
-** AIC Semiconductor**
-33. AIC8800 series
+** AIC Semiconductor**  
+33. AIC8800 series  
 
 ## WWAN Modems (GSM/LTE/5g)
 1. Yuga CLM920  
