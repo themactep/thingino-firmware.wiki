@@ -87,6 +87,7 @@
 	1. [Frigate](../wiki/Integration:-Frigate)
 	1. [Ingenic A1/$15 NVR](../wiki/Integration:-$15-NVR)
 	1. [Mobile Apps](../wiki/Integration:-Mobile-Apps)
+	1. [MQTT Integration](../wiki/MQTT)
 	1. [Virtual Webcam on Linux](../wiki/Virtual-Webcam-on-Linux)
 1. [Development](../wiki/Development)
 	1. Booting
