@@ -22,8 +22,9 @@
 	1. [360 AP1PA3](../wiki/Camera:-360-AP1PA3)
 	1. [AliExpress LTIA‐37FJZ (Vanhua Z55 module)](../wiki/Camera:-AliExpress-LTIA‐37FJZ-(Vanhua-Z55-module))
 	1. [AOQEE C1](../wiki/Camera:-AOQEE-C1)
-	1. [Cinnado D1 2K](../wiki/Installation:-No-Tool-Methods)
-	1. [Cinnado D1 3K](../wiki/Camera:-Cinnado-D1-3K)
+	1. Cinnado
+		1. [Cinnado D1 2K](../wiki/Installation:-No-Tool-Methods)
+		1. [Cinnado D1 3K](../wiki/Camera:-Cinnado-D1-3K)
 	1. Eufy
 		1. [Eufy E210 Outdoor Cam](../wiki/Camera:-Eufy-E210-Outdoor-Cam)
 		1. [Eufy E220](../wiki/Camera:-Eufy-E220-%E2%80%90-Ingenic-usb-firmware-installation)
