@@ -91,6 +91,9 @@ It is critical to remove power from the solenoid when it has completed its task 
 
 The `ircut` script toggles the position of the IR cut filter. Run `ircut on` to apply the filter and `ircut off` to remove it.
 
+[![CH341A programmer](https://img.youtube.com/vi/b8vXCpodzYQ/0.jpg)](https://youtu.be/b8vXCpodzYQ)  
+Demonstration of an IRcut filter in action
+
 ### Color Mode
 
 When the scene is illuminated by infrared light, everything takes on a purple hue. Switching the camera to a monochrome black-and-white mode will help eliminate the hue and increase the contrast of the image.
