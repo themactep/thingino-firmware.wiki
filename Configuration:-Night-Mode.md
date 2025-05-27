@@ -96,3 +96,24 @@ The `ircut` script toggles the position of the IR cut filter. Run `ircut on` to 
 When the scene is illuminated by infrared light, everything takes on a purple hue. Switching the camera to a monochrome black-and-white mode will help eliminate the hue and increase the contrast of the image.
 
 Run `color on` to switch the camera to full color mode and `color off` to monochrome black and white mode.
+
+## Troubeshooting
+
+### Image in my preview appears pink-ish
+
+Your IRCUT filter maybe controlled in reverse. To check the camera's IRCUT mode. Point the camera at a reflective surface. Run `ircut on; irled on` in the console. You should see slightly visible IR LEDs on the camera.
+
+![image](https://github.com/themactep/thingino-firmware/assets/37488/eb0baeac-d882-4029-85f8-e633354e5ea8)
+
+If, instead, you see brightly glowing IR LEDs, the order of your IR cut filter pins in the environment needs to be reversed.
+
+![image](https://github.com/themactep/thingino-firmware/assets/37488/c9660287-502b-4c3a-91cc-e5f9950c0c29)
+
+Read the values from the environment and then save them in the reverse order as shown below.
+
+```
+[root@wyze-v3-test ~]# fw_printenv -n gpio_ircut
+25 26
+[root@wyze-v3-test ~]# fw_setenv gpio_ircut 26 25
+```
+
