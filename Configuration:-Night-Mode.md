@@ -95,4 +95,4 @@ The `ircut` script toggles the position of the IR cut filter. Run `ircut on` to 
 
 When the scene is illuminated by infrared light, everything takes on a purple hue. Switching the camera to a monochrome black-and-white mode will help eliminate the hue and increase the contrast of the image.
 
-Run `color on' to switch the camera to full color mode and `color off' to monochrome black and white mode.
+Run `color on` to switch the camera to full color mode and `color off` to monochrome black and white mode.
