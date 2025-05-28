@@ -22,7 +22,7 @@ mount -t nfs -o nolock 192.168.1.1:/mnt/share /mnt/nfs
 
 ## Prerequisites
 - Ensure the mount point directory exists before mounting
-- The NFS server must have the share properly exported
+- The NFS server must have the share properly exported. On a Linux server use `# exportfs -rav` after adding your shares to `/etc/exports`
 - Network connectivity must be established between server and device
 
 # SMB (CIFS)
