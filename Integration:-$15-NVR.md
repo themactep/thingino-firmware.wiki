@@ -52,12 +52,14 @@ Where to buy
 
 https://www.aliexpress.com/item/1005006224516280.html
 
+
 #### Bare module
 
 [![image](https://github.com/user-attachments/assets/e5e3da82-a172-4865-99d9-7905a107765c)](https://www.aliexpress.com/item/1005005445051845.html)
 
 https://www.aliexpress.com/item/1005005445051845.html
 
+*now $25.42 and new link*  https://www.aliexpress.us/item/3256805258467297.html
 
 Resources
 ---------
