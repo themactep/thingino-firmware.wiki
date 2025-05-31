@@ -71,4 +71,4 @@ Thingino does not collect any data, metrics, or telemetry, ensuring your data re
 
 ### How to revert camera back to stock firmware?
 
-Place the original stock firmware backup file on an SD card and name as `autoupdate-full.bin`. Insert the card with the file into the camera and reboot.
+Place the original stock firmware backup file on an SD card and name as autoupdate-full.bin. Insert the card with the file into the camera and reboot.
