@@ -40,6 +40,11 @@ or
 make upgrade_ota IP=192.168.1.10
 ```
 
+### From SD Card
+
+If all else fails, place the firmware file on a blank SD card, rename it `autoupdate-full.bin`, insert it into the camera, and reboot. This would perform a full upgrade.
+
+
 ### From the Camera Itself
 
 When the camera is installed at its final location, the firmware can be upgraded to a newer version directly from within the camera’s Linux system. Log in via `ssh` and use the `sysupgrade` script to install a newer version of the firmware.
@@ -51,10 +56,6 @@ To use the `sysupgrade` command, you can run it with one of the following option
 ```sh
 sysupgrade [-x] [-f | -p | <file> | <URL>]
 ```
-
-### From SD Card
-
-If all else fails, place the firmware file on a blank SD card, rename it `autoupdate-full.bin`, insert it into the camera, and reboot. This would perform a full upgrade.
 
 #### Options
 
