@@ -83,7 +83,7 @@
 		1. [Yandex Disk](../wiki/Plugin:-Yandex-Disk)
 	1. [SSH Access Keys](../wiki/SSH-Access-Keys)
 	1. [Wi-Fi Access](../wiki/Configuration:-Wi%E2%80%90Fi-Access)
-	1. [Provisioning](https://../wiki/Provisioning)
+	1. [Provisioning](../wiki/Provisioning)
 1. Integration
 	1. [Home Assistant](../wiki/Integration-:-Home-assistant)
 	1. [Frigate](../wiki/Integration:-Frigate)
