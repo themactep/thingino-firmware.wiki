@@ -11,6 +11,7 @@ This guide provides direction on setting up the current best option, being integ
 - Thingino flashed to Wyze v2
 - A static IP / DHCP reservation on your router for the camera
 - Text editor that allows for changing the line-endings format. If you are on Windows, use [Notepad++](https://notepad-plus-plus.org) to edit/save files. If you are on macOS, use [BBEdit](https://www.barebones.com/products/bbedit/).  The two important things either way are that the file extension is proper for each saved file, and that your line endings are set to Unix/LF, as Windows line endings tend to screw up scripts/config files saved for use on Linux. If you're comfortable with CLI, and are using Linux or macOS, just use nano or vim and you should be good 🙂
+- A running Mainsail instance that can reach your camera's IP address.
 
 
 ## Instructions
@@ -38,7 +39,7 @@ webrtc:
     - stun:8555
 ```
 
-*(two notes here:  1) I removed the API user/pass. These are already being transmitted in the clear via HTTP, so I see almost no value in adding complexity, and cleartext user/pass is in some ways worse by potentially providing plaintext creds to an attacker sniffing network traffic. If there was an easy way to do HTTPS and migrate creds to headers I'd probably add back in. But I'm fine with not having them in the meantime.   2) I added origin: "\*" to the api section. Without it, a request from a host that is not the camera itself (i.e. Mainsail) will be denied. There's certainly a safer way to accomplish this, but I accepted the tradeoff given this whole setup is already not great on security)*
+*(two notes here:  1) I removed the API user/pass. These are already being transmitted in the clear via HTTP, so I see almost no value in adding complexity, and cleartext user/pass is in some ways worse by potentially providing plaintext creds to an attacker sniffing network traffic. If there was an easy way to do HTTPS and migrate creds to headers I'd probably add back in. But I'm fine with not having them in the meantime.   2) I added origin: "\*" to the api section. Without it, a request from a host that is not the camera itself (i.e. Mainsail) will be denied. There's certainly a safer way to accomplish this, but I accepted the tradeoff given this whole setup is already not great on security). It should be said, be sure your camera is not reachable outside of your private network!*
 
 - Check that you have the following files in the root of your SD card (it's okay if there are others, as long as you have at least these files):
 ```
