@@ -13,7 +13,7 @@ This guide provides direction on setting up the current best option, being integ
 
 
 ## Instructions
-1) Load go2rtc on the Thingino camera: 
+1) Load go2rtc on the Thingino camera. This largely follows the [guide](https://github.com/themactep/thingino-firmware/wiki/go2rtc), but with changes to the go2rtc.yaml file. Full instructions listed below: 
 - Put go2rtc binary in root of SD card (https://github.com/AlexxIT/go2rtc/releases/download/v1.9.9/go2rtc_linux_mipsel). Do NOT change the name of this file. It should still be named `go2rtc_linux_mipsel`
 - Put run.sh with the given contents above directly into root of SD card (make sure to use an editor like Notepad++ (https://notepad-plus-plus.org), and ensure your line endings are set to Unix (LF). Also ensure your filename is saved as an .sh file, and not something like .sh.txt. ):
 ```bash
