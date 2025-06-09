@@ -10,6 +10,7 @@ This guide provides direction on setting up the current best option, being integ
 ## Prerequisites
 - Thingino flashed to Wyze v2
 - A static IP / DHCP reservation on your router for the camera
+- Text editor that allows for changing the line-endings format. If you are on Windows, use [Notepad++](https://notepad-plus-plus.org) to edit/save files. If you are on macOS, use [BBEdit](https://www.barebones.com/products/bbedit/).  The two important things either way are that the file extension is proper for each saved file, and that your line endings are set to Unix/LF, as Windows line endings tend to screw up scripts/config files saved for use on Linux. If you're comfortable with CLI, and are using Linux or macOS, just use nano or vim and you should be good 🙂
 
 
 ## Instructions
