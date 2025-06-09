@@ -1,6 +1,11 @@
 ## Background
 This process has been tested with Wyze V2 running Thingino build master+0a66547 (2025-05-08), with go2rtc v1.9.9, and Mainsail v2.14.0. 
-Mainsail provides several options for integration of camera feeds. The primary is Crowsnest, a service typically deployed alongside Mainsail to expose/restream directly-connected (i.e. USB or serial) cameras. Despite theoretical support for use of RTSP streams, testing has not proven Crowsnest able to utilize an RTSP feed from Thingino (or likely any other) cameras for integration. The second is a series of camera services exposed through the Webcam frontend interface in Mainsail. Some of those (such as MJPG-STREAMER) allow the ingest of an MJPG feed, like that exposed through Thingino. However, performance on this service is extremely poor, and subject to frequent disconnects should no RTSP consumers connect to the camera (causing the camera to go to sleep). This guide provides direction on setting up the current best option, being integration with the WebRTC (go2rtc) service. This provides acceptable framerates and resolution, alongside a stable feed to the camera. 
+
+Mainsail provides several options for integration of camera feeds. The primary is **Crowsnest**, a service typically deployed alongside Mainsail to expose/restream directly-connected (i.e. USB or serial) cameras. Despite theoretical support for use of RTSP streams, testing has not proven Crowsnest able to utilize an RTSP feed from Thingino (or likely any other) cameras for integration. 
+
+The second is a series of camera services exposed through the Webcam frontend interface in Mainsail. Some of those (such as MJPG-STREAMER) allow the ingest of an MJPG feed, like that exposed through Thingino. However, performance on this service is **extremely poor**, and subject to frequent disconnects should no RTSP consumers connect to the camera (causing the camera to go to sleep). 
+
+This guide provides direction on setting up the current best option, being integration with the WebRTC (go2rtc) service. This provides acceptable framerates and resolution, alongside a stable feed to the camera. 
 
 ## Prerequisites
 - Thingino flashed to Wyze v2
