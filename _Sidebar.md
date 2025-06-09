@@ -91,6 +91,7 @@
 	1. [Mobile Apps](../wiki/Integration:-Mobile-Apps)
 	1. [MQTT Integration](../wiki/MQTT)
 	1. [Virtual Webcam on Linux](../wiki/Virtual-Webcam-on-Linux)
+	1. [Mainsail (Klipper)](../wiki/Mainsail-(Klipper))
 1. [Development](../wiki/Development)
 	1. Booting
 		1. [Boot: MMC SD](../wiki/Boot:-MMC-SD)
