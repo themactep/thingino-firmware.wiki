@@ -18,11 +18,11 @@ Alternatively, you can factory reset your device: turn off the camera's power. P
 
 ### How do I change the MAC address on an interface?
 
-Change it in bootloader environment with `fw_setenv` command. Use `ethaddr` parameter for ethernet interface, `wlanmac` for wireless interface.
+Change it in bootloader environment with `fw_setenv` command. Use `ethaddr` parameter for ethernet interface, `wlan_mac` for wireless interface.
 
 ```
 fw_setenv ethaddr 12:34:56:78:AB:CD
-fw_setenv wlanmac 12:34:56:78:AB:EF
+fw_setenv wlan_mac 12:34:56:78:AB:EF
 ```
 This method to set the MAC should survive future firmware updates done using the `sysupgrade -p` method.   
 
