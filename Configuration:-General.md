@@ -3,7 +3,7 @@ Most camera firmware images already have environment settings in them, and you o
 
 ### Networking MAC Addressing
 
-When the system is installed, it generates and assigns MAC addresses to the `ethaddr` and `wlanmac` environment variables. These MAC addresses are based on the SoC (System on Chip) serial number. They are unique to your device. If the serial number is not available, random MAC addresses are created instead. 
+When the system is installed, it generates and assigns MAC addresses to the `ethaddr` and `wlan_mac` environment variables. These MAC addresses are based on the SoC (System on Chip) serial number. They are unique to your device. If the serial number is not available, random MAC addresses are created instead. 
 
 You can change or clear these variables if needed. It's important to note that some WiFi modules might not provide a consistent MAC address without these generated values.
 
