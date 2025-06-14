@@ -28,3 +28,6 @@ webrtc:
     - stun:8555
 ```
 5. Insert the sdcard into your camera, restart it, and navigate to port 1984 to verify that it is working.
+
+## Note:
+** will not work on cameras with 64mb memory
