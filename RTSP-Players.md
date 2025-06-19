@@ -1,5 +1,3 @@
-RTSP Players
-============
 Commands Reference
 
 FFplay
