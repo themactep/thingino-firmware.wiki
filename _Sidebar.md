@@ -97,7 +97,7 @@
 		1. [Boot: MMC SD](../wiki/Boot:-MMC-SD)
 		1. [Boot: NFS](../wiki/Boot:-NFS)
 	1. [CH341A Programmer](../wiki/CH341A-Programmer)
-        1. [RTSP Players](../wiki/RTSP-Players)
+	1. [RTSP Players](../wiki/RTSP-Players)
 	1. [Debugging libimp](../wiki/Debugging-libimp)
 	1. [Flash Chips](../wiki/Flash-Chips)
 	1. [go2rtc](../wiki/go2rtc)
