@@ -32,4 +32,10 @@ The SPI flash chip is located on the underside of the main board, and you'll nee
 Please note that _neither of the provided USB cables have data pins_, so **you can't use them for this**; so grab a previously verified micro USB cable that fits. Then follow the instructions on the [generic tutorial](https://github.com/themactep/thingino-firmware/wiki/Ingenic-USB-Cloner).
 
 ## Installation from other firmware
-Follow the generic guide [here](https://github.com/cocus/t31-test-tar-upgrader). The u-boot file to use is "u-boot-t31x.bin".
+
+Follow the [generic guide](https://github.com/cocus/t31-test-tar-upgrader). The u-boot file to use is `u-boot-t31x.bin`.
+
+## Videos
+
+- [EXPLOTÁ el potencial de tus cámaras Cam 2 y Pan Cam con Thingino - firmware open source!](https://youtu.be/do7VYb76DFQ)
+- [Reviví tu cámara Cam 2, Pan Cam u otros modelos tipo Wyze con este paso a paso!](https://youtu.be/Y6Mg8rSDOS4)
