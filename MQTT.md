@@ -4,7 +4,7 @@ Thingino already has the [MQTT](https://mqtt.org/) `mosquitto_pub` and `mosquitt
 ### Publishing
 Publish on motion is built-in. See **Tools** > **Send to MQTT** in the web ui to set it up with your MQTT broker information.  Motion Guard must be enabled and the box for "Send to MQTT" checked.
 
-As of May 2025, the default MQTT message {"camera_id": "020c113b8530", "timestamp": "%timestamp"} causes a publishing error.  Change your message to remove the "%timestamp" substitution.  _(Remove this line from the Wiki when corrected)._
+> **NOTE:** Until this [commit](https://github.com/themactep/thingino-firmware/commit/4ce3bff351b29e622697c15982b6e40b2533c9b5) in june 2025, the default configuration had a bug. The default MQTT message {"camera_id": "020c113b8530", "timestamp": "%timestamp"} causes a publishing error. If you haven't updated yet, change the MQTT message by replacing the "%timestamp" parameter with "%s".
 
 The script that publishes on motion is `/usr/sbin/send2mqtt` which is called from the `/sbin/motion` script.
 
