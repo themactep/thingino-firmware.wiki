@@ -134,7 +134,7 @@ root@openipc-t31:~# flash_eraseall /dev/mtd1
 root@openipc-t31:~# reboot
 ```
 
-**If your camera has an SD card slot**, download the latest Thingino firmware for your camera from https://github.com/themactep/thingino-firmware/releases/tag/firmware and save it as `autoupdate-full.bin` to a FAT32 formatted SD card. Insert the card into the camera and reboot. The camera will reflash itself and reboot again to populate the environment. You should now have a Thingino camera.
+**If your camera has an SD card slot**, download the latest Thingino firmware for your camera from https://github.com/themactep/thingino-firmware/releases and save it as `autoupdate-full.bin` to a FAT32 formatted SD card. Insert the card into the camera and reboot. The camera will reflash itself and reboot again to populate the environment. You should now have a Thingino camera.
 
 **If your camera does not have an SD card slot**, update the boot arguments to replace the dynamic overlay size with a hard-coded value to overcome the limitations of the existing kernel, enable the updates, and reboot again.
 
