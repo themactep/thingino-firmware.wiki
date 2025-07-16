@@ -25,5 +25,5 @@ Our [Telegram Channel][2] not only provides the latest releases but also archive
 For a more detailed history and to access the exact build artifacts, you can visit our [Actions Page](https://github.com/themactep/thingino-firmware/actions) on GitHub. Here, you can view each individual workflow job, including successful builds and their corresponding artifacts. This method is particularly useful for developers and users interested in specific build variants or in contributing to the project.
 
 
-[1]: https://github.com/themactep/thingino-firmware/releases/tag/firmware
+[1]: https://github.com/themactep/thingino-firmware/releases
 [2]: https://t.me/thingino
