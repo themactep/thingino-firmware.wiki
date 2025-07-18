@@ -8,6 +8,8 @@ Publish on motion is built-in. See **Tools** > **Send to MQTT** in the web ui to
 
 The script that publishes on motion is `/usr/sbin/send2mqtt` which is called from the `/sbin/motion` script.
 
+### mosquitto_pub
+
 Basic syntax no password:
 ```
 # mosquitto_pub -h host -t topic -m message
@@ -28,6 +30,8 @@ See full syntax:
 See this `mqtt_full.sh` script at [thingino-scripts](https://github.com/gtxaspec/thingino-scripts) for an example using MQTT to control a Thingino camera.
 
 You will need to make it persistent across boots (/etc/init.d, etc/rc.local, etc).
+
+### mosquitto_sub
 
 See full syntax:
 ```
