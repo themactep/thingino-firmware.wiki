@@ -16,5 +16,4 @@ T23 version WiFi Module:
 
 
 ### T31 Version
-The T31 version comprises T31L, SC3336, RTL8188FTV, 16MB.  Here is the [current T31L firmware](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-aosu_c5l_t31l_sc3336_rtl8188ftv.bin).  Currently, the installation of Thingino firmware requires camera disassembly along with putting the firmware on an SD card and using the flash glitch (shorting pin 5+6) method.
-
+The T31 version comprises T31L, SC3336, RTL8188FTV, 16MB.  Here is the [current T31L firmware](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-aosu_c5l_t31l_sc3336_rtl8188ftv.bin).  Currently, the installation of Thingino firmware requires camera disassembly along with putting the firmware on an SD card and using the flash glitch (shorting pin 5+6) method, or using programming inplace with a CH341A programmer.
