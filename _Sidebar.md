@@ -26,6 +26,7 @@
 	1. Cinnado
 		1. [Cinnado D1 2K](../wiki/Installation:-No-Tool-Methods)
 		1. [Cinnado D1 3K](../wiki/Camera:-Cinnado-D1-3K)
+	1. [Dekco DC5L](../wiki/Camera:-Aosu_C5L)
 	1. Eufy
 		1. [Eufy E210 Outdoor Cam](../wiki/Camera:-Eufy-E210-Outdoor-Cam)
 		1. [Eufy E220](../wiki/Camera:-Eufy-E220-%E2%80%90-Ingenic-usb-firmware-installation)
