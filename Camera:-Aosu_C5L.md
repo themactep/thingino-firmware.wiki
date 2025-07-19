@@ -1,4 +1,4 @@
-# Aosu C5L (Preliminary 7/19/25)
+# Aosu C5L (also Dekco DC5L) (Preliminary 7/19/25)
 <img height="480" alt="image" src="https://github.com/user-attachments/assets/ba6f11f8-4b2f-46f3-8f14-7c2e5de1bddd" />
 
 2K Security Camera Outdoor/Home, 360°Pan-Tilt View 2.4G WiFi Security Camera, IP66 rating
