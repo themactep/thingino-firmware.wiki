@@ -13,6 +13,9 @@ T23 version WiFi Module:
 
 <img height="480" alt="image" src="https://github.com/user-attachments/assets/e8c2fc91-ce44-4a02-92c4-cc786cc8d131" />
 
+T23 version Main Board:
+
+![Aosu_C5L_main_board](https://github.com/user-attachments/assets/130b2fef-23df-456b-a35d-8ca66a7f807c)
 
 
 ### T31 Version
