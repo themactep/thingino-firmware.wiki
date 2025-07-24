@@ -230,63 +230,64 @@ Note: Not all sensors supported on all SOC models
 
 **Broadcom**  
 1. AP6181  
-2. AP6212[a]  
+1. AP6212[a]  
   
 **Atheros**  
-3. ATH9k  
+1. ATH9k  
   
 **Altobeam** [Vendor: 0x007a]  
-4. ATBM6011B  
-5. ATBM6012B  
-6. ATBM6012BX  
-7. ATBM6021  
-8. ATBM6022  
-9. ATBM6031  
-10. ATBM6031X  
-11. ATBM6032  
-12. ATBM6032X  
-13. ATBM6132S  
-14. ATBM6132U  
-15. ATBM6062U  
-16. ATBM6062S  
-17. ATBM6041  
-18. ATBM6441  
+1. ATBM6011B  
+1. ATBM6012B  
+1. ATBM6012BX  
+1. ATBM6021  
+1. ATBM6022  
+1. ATBM6031  
+1. ATBM6031X  
+1. ATBM6032  
+1. ATBM6032X  
+1. ATBM6132S  
+1. ATBM6132U  
+1. ATBM6062U  
+1. ATBM6062S  
+1. ATBM6041  
+1. ATBM6441  
   
 **HiSilicon**  
-19. Hi3881  
-  
+1. Hi3881  
+1. ws73v100
+
 **Mediatek**  
-20. MT7601  
+1. MT7601  
   
 **Realtek**   
-21. RTL8188EU  
-22. RTL8188FTV  
-23. RTL8189ES  
-24. RTL8189FTV  
-25. RTL8192eu  
-26. RTL8192fs  
-27. RTL8733  
+1. RTL8188EU  
+1. RTL8188FTV  
+1. RTL8189ES  
+1. RTL8189FTV  
+1. RTL8192eu  
+1. RTL8192fs  
+1. RTL8733  
   
 **iComm Semiconductor**  
-28. SSV6x5x  
-29. SSV6xxx  
+1. SSV6x5x  
+1. SSV6xxx  
   
 **Sigmastar**  
-30. SSW101B  
+1. SSW101B  
   
 **WuQi Micro**  
-31. WQ9001  
+1. WQ9001  
   
 **TiaXin Semiconductor**  
-32. TXW901  
+1. TXW901  
 
 **AIC Semiconductor**  
-33. AIC8800 series  
+1. AIC8800 series  
 
 ## WWAN Modems (GSM/LTE/5g)
 1. Yuga CLM920  
 
 ## USB Ethernet Adapters  
 1. ASIX AX88772(A-E)  
-2. CDC-NCM  
-3. CDC-ECM (cdc_ether)
+1. CDC-NCM  
+1. CDC-ECM (cdc_ether)
