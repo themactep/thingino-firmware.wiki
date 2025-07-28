@@ -21,13 +21,22 @@ Here's how:
    make sdk
    ```
 
-   The resulting bundle will reside in the `images` subdirectory, e.g. `output/images/mipsel-thingino-linux-musl_sdk-buildroot.tar.gz`
+   The resulting bundle will reside in the `images` subdirectory, e.g. `~/output/images/mipsel-thingino-linux-musl_sdk-buildroot.tar.gz`
 
-2. Update your Buildroot configuration to use this pre-compiled toolchain. Add or change these lines:
+2. Extract the bundle to a local directory and update the toolchain for the new path.
+
+   ```
+   mkdir -p ~/opt/toolchains/thingino-musl-gcc14
+   cd ~/opt/toolchains/thingino-musl-gcc14
+   tar xvf ~/output/images/mipsel-thingino-linux-musl_sdk-buildroot.tar.gz
+   ./relocate-sdk.sh
+   ```
+
+3. Update your Buildroot configuration to use this pre-compiled toolchain. Add or change these lines:
    ```
    BR2_TOOLCHAIN_EXTERNAL=y
    BR2_TOOLCHAIN_EXTERNAL_CUSTOM=y
-   BR2_TOOLCHAIN_EXTERNAL_PATH="/opt/toolchains/mipsel-thingino-linux-uclibc_sdk-buildroot"
+   BR2_TOOLCHAIN_EXTERNAL_PATH="/opt/toolchains/thingino-musl-gcc14"
    BR2_TOOLCHAIN_EXTERNAL_PREFIX="mipsel-linux"
    BR2_TOOLCHAIN_EXTERNAL_GCC_14=y
    BR2_TOOLCHAIN_EXTERNAL_HEADERS_3_10=y
