@@ -21,6 +21,8 @@ Here's how:
    make sdk
    ```
 
+   The resulting bundle will reside in the `images` subdirectory, e.g. `output/images/mipsel-thingino-linux-musl_sdk-buildroot.tar.gz`
+
 2. Update your Buildroot configuration to use this pre-compiled toolchain. Add or change these lines:
    ```
    BR2_TOOLCHAIN_EXTERNAL=y
