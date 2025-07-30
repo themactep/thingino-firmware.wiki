@@ -50,6 +50,7 @@
 	1. [Jooan A6M](../wiki/Camera:-Jooan-A6M)
 	1. [LaView L2](../wiki/Camera:-LaView-L2)
 	1. [LongPlus X07](../wiki/Camera:-LongPlus-X07)
+	1. [LSC 3215672](../wiki/Camera:-LSC-3215672)
 	1. [Sannce I21AG](../wiki/Camera:-Sannce-I21AG)
 	1. [Sonoff Cam‐S2](../wiki/Camera:-Sonoff-Cam%E2%80%90S2)
 	1. [Wuuk Y0510](../wiki/Camera:-Wuuk-Y0510)
