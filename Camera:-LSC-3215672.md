@@ -26,12 +26,14 @@ Create a file named update.nor.sh on the sdcard with content:
 /bin/dd if=/dev/mtd8 of=/mnt/backup-firmware.bin
 ```
 unmount the sdcard, place it in the camera and let it boot, once booted, power it off, eject the sdcard.
+
 The camera should have created a file named backup-firmware.bin on the sdcard now, this is your backup, save it.
 ## Backup the original firmware with u-boot <a name="backup-with-u-boot"></a>
 Open the case of the camera:
 There are 4 clips between the black face and the white body located N,E,S and W, you can force it open with an old credit card or a prying tool.
 
 Solder 3 wires to the test pads marked GND, RX and TX and connect them to an USB-serial.
+
 Power on the camera and quickly press a key on your serial emulator to interrupt u-boot:
 ```
 U-Boot SPL 2013.07-gfc0af3c (Oct 28 2024 - 18:27:53)
@@ -86,7 +88,8 @@ eject the sdcard and dump it's firmware content on your pc:
 dd bs=512 skip=16 count=16384 if=/dev/mmcblk0 of=fulldump-action-2ndcam.bin
 ```
 ## Flash Thingino with sdcard <a name="flash-with-sdcard"></a>
-Download thingino-lsc_3215672_t23n_sc2331_atbm6012bx.bin and rename it as autoupdate-full.bin on the sdcard
+Download thingino-lsc_3215672_t23n_sc2331_atbm6012bx.bin and rename it as autoupdate-full.bin on the sdcard.
+
 Create a file named update.nor.sh on the sdcard with the following content:
 ```
 #!/bin/sh
@@ -97,7 +100,9 @@ Put the sdcard in the camera and let it boot 2 times to completely flash the cam
 
 ## Flash Thingino with u-boot <a name="flash-with-u-boot"></a>
 Download thingino-lsc_3215672_t23n_sc2331_atbm6012bx.bin and place it on the sdcard
+
 Connect an USB-serial to the camera and interupt u-boot see: [backup with u-boot](#backup-with-u-boot) 
+
 At the u-boot prompt, run the following commands one at a time:
 ```
 watchdog 0
