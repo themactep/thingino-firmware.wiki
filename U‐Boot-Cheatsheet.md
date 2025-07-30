@@ -109,10 +109,9 @@ Since the reading process will take a considerable amount of time
 (literally hours), you may want to disconnect from the terminal session
 to prevent accidental keystrokes from contaminating the output.
 
-Press `Ctrl-a` then `d` to disconnect the session from the active terminal.
-
-Run `screen -r` when you need to reconnect it later, after the size of the log
-file has stopped growing.
+>[!NOTE]
+>Press `Ctrl-a` then `d` to disconnect the session from the active terminal.  
+>Run `screen -r` when you need to reconnect it later, after the size of the log file has stopped growing.
 
 Reading of an 8 MB flash memory should result in about 40 MB log file,
 and for a 16 MB chip the file should be twice that size.
@@ -126,7 +125,8 @@ xxd -revert -plain fulldump.hex fulldump.bin
 
 Use it for further investigation or to restore the camera to its original state.
 
-Use [binwalk](https://github.com/ReFirmLabs/binwalk) to unpack the binary file.
+>[!NOTE]
+>Use [binwalk](https://github.com/ReFirmLabs/binwalk) to unpack the binary file.
 
 
 ### Burn 8MB firmware image from SD card
