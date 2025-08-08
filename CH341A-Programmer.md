@@ -96,6 +96,26 @@ Restore power to the chip by re-routing the 3.3V voltage from the 3v3 pin to pin
 ![image](https://github.com/user-attachments/assets/310e4b82-d7ac-4e03-a6fc-9222b21d6108)
 
 
+***
+
+### Update: August 2025 V1612 version from Amazon US
+
+Some of the trace routing is slightly different, and C3 in the pictures above is now labeled C4.  I drilled out the via on the 5v trace as shown.  The rest was done as above.
+
+<img width="1020" height="507" alt="CH341A Programmer Mod1" src="https://github.com/user-attachments/assets/26e3580c-d158-4c1a-a46c-ac069c750209" />
+
+<img width="665" height="435" alt="CH341A Programmer Mod2" src="https://github.com/user-attachments/assets/a3a18fda-371d-4f3f-8fa4-4801f0007657" />
+
+<img width="852" height="577" alt="CH341A Programmer Mod3" src="https://github.com/user-attachments/assets/3d90a30f-8da5-4227-af95-1b7881de9c96" />
+
+<img width="1023" height="650" alt="CH341A Programmer Mod4" src="https://github.com/user-attachments/assets/21375633-a2d6-4a49-9880-119eb6da52e0" />
+
+
+
+Correct orientation of clip adapter
+
+<img width="688" height="564" alt="Screenshot 2025-08-01 134739" src="https://github.com/user-attachments/assets/c3122e87-9a87-46cf-98b0-a0f54e98e27d" />
+
 Resources
 ---------
 
