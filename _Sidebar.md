@@ -57,6 +57,7 @@
 	1. Xiaomi
 		1. [Xiaomi Mijia1080p (SXJ02ZM)](../wiki/Camera:-Xiaomi-Mijia1080p-(SXJ02ZM))
 		1. [Xiaomi MJSXJ03HL](../wiki/Camera:-Xiaomi-MJSXJ03HL)
+		1. [Xiaomi Outdoor Camera AW200 (MJSXJ05HL)](../wiki/Camera:-Xiaomi-Outdoor-Camera-AW200-(MJSXJ05HL))
 1. Configuration
 	1. [Administration](../wiki/Administration)
 	1. [Automation](../wiki/Automation)
