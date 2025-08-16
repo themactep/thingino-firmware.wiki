@@ -70,9 +70,13 @@ Resources
 
 ### 3D-Printed Shell
 
-![image](https://github.com/user-attachments/assets/bf639f4b-febf-4d0a-b042-c191c088aaa0)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/e5a9d5ad-a0fb-4c1c-910f-d5cc1c1a9c60" />
 
-<https://www.printables.com/model/1094266-ingenic-a1-nvr-case>
+newer board/port layout: <https://www.printables.com/model/1148794-ingenic-a1-nvr-case-new-board-layout>
 
-Alternate case for newer board/port layout:
-<https://www.printables.com/model/1148794-ingenic-a1-nvr-case-new-board-layout>
+
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/bf639f4b-febf-4d0a-b042-c191c088aaa0" />
+
+legacy board/port layout: <https://www.printables.com/model/1094266-ingenic-a1-nvr-case>
+
