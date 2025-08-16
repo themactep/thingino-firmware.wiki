@@ -107,5 +107,71 @@ variant (same PCB):
 
 ![cam2](https://github.com/user-attachments/assets/5a3ad5d5-66e9-436b-8cde-10421c6d113e)
 
+## Getting night vision to work
+
+I got a LTIA-65DJZ-AP from https://www.aliexpress.com/item/1005004371376288.html The T31N + GC2083. Its comes with a T31_F37_2L_V1_21 board in it.
+
+I chose to use the Vanhua L34 Module because I think my board actually came with the T31L, not a T31N according to `ipctool`.
+
+This camera did not come with a light sensor and the white light and IR LEDs are switched on and off via the PWM output of the chip.
+
+### 1. Check if PWM is working:
+By running `pwm -c 0 -q`
+```
+root@ing-vanhua-l34-4ace ~# pwm -c 0 -q
+Error opening /dev/pwm, make sure pwm drivers are enabled: No such file or directory
+```
+If its working then skip to 3
+
+### 2. Enable kernel PWM modules
+```
+echo "pwm_core" >> /etc/modules.d/pwm
+echo "pwm_hal" >> /etc/modules.d/pwm
+```
+Reboot and then check again:
+```
+root@ing-vanhua-l34-4ace ~# pwm -c 0 -q
+PWM Channel 0 Status:
+Enabled: Disabled
+Polarity: Normal
+Duty: -1 ns
+Period: -1 ns
+```
+
+### 3. Test out the lights
+On this board there are 2 lights, white LED and IR LED each on a separate PWM channel. You can manually activate the lights by running:
+```
+pwm -c 0 -e -p 1 -P 1000000 -n 0 -x 1000000 -r 50000
+```
+The `-c 0` is the channel. Now you should see the white lights on or the IR light. Switch it off by:
+```
+pwm -c 0 -d
+```
+Hopefully you were able to switch on and off the lights
+
+### 4. Update daynight script to switch the IR LEDs on and off
+Modify the `daynight` script by:
+```
+vi /sbin/daynight
+```
+Look for the function named `switch_to_day()`
+In that function you need to add the switch off command `pwm -c 1 -d`:
+```
+switch_to_day() {                               
+        echo_info "Switching to day mode..."     
+        pwm -c 1 -d                                         
+```
+Next look for the function `switch_to_night()`
+Then add the switch on command:
+```
+switch_to_night() {                             
+        echo_info "Switched to night mode"        
+        pwm -c 1 -e -p 1 -P 1000000 -n 0 -x 1000000 -r 50000                                                
+```
+
+Now test it out. You should have fully functioning night vision on your AliExpress camera with Thingino
+
+
+
 
 
