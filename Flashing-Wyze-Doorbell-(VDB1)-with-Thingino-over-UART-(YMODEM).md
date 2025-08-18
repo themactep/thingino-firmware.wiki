@@ -11,7 +11,9 @@ What You’ll Need
 • Connect GND to GND
 • Do NOT connect VCC — power the doorbell using its normal power source
 The UART pads are here
+
 <img width="455" height="619" alt="image" src="https://github.com/user-attachments/assets/ffe44207-0656-4708-83d3-c1cfd924933e" />
+
 2. Set Up Minicom
 sudo minicom -D /dev/ttyUSB0 -b 115200
 • Replace /dev/ttyUSB0 with your adapter's device
