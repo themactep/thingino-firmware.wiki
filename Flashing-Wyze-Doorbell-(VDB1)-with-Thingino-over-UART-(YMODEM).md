@@ -48,7 +48,9 @@ Generate a minimal config (only a network block):
 wpa_passphrase "SSID" "PASSWORD" > /etc/wpa_supplicant.conf
 
 Make sure this AP is 2.4GHz only.
+
 8. Find the IP and open the web interface
+
 Run:
 ip addr show wlan0
 
