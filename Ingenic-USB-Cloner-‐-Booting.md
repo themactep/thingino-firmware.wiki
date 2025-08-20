@@ -55,7 +55,7 @@ By using these cable adapters, you can save time and avoid the hassle of opening
 
 Units confirmed to support USB Cloner Mode via OTG:
 
-- Eufy Outdoor E210, Indoor E220
+- Eufy Outdoor E210, Indoor E220, Indoor C120
 - Wyze Pan v2
 - Wyze Doorbell V1
 
