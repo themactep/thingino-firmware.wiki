@@ -18,7 +18,7 @@ The Wyze Doorbell is easy to flash with Thingino without any disassembly needed.
 2. If using Windows be sure to install the driver (included with cloner download)
 3. Make your connections:
 * One end of the USB-A cable goes into the OTG adapter, The other USB-A end goes to your computer
-* The microUSB female plug on the OTG adapter plugs into the camera
+* The microUSB male plug on the OTG adapter plugs into the camera
 * You may want to add a power adapter and plug it into the OTG Adapter for more power
 4. After these connections are made, validate the cloner device shows up under dmesg in Linux or Device Manager on Windows. Under Windows make sure the driver was found, and if not, click the device and update the driver using the included files. Also refer to [this video](https://www.youtube.com/watch?v=GqStXVXOPWg) for Windows.
 5. Unplug the camera temporarily. 
