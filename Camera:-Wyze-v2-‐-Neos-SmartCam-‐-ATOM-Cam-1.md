@@ -17,14 +17,15 @@ That's entirely upto you, the first method is the simplest and the second allows
 ## Non-intrusive 1 Disk Installation method. 
 This consolidated installer takes our 4 step method, combines these together into one card and includes firmware for both SOC types and automatically chooses the correct one. 
 
-1. Download [this Zip file](https://github.com/themactep/thingino-installers/raw/refs/heads/main/wyze-cam-2/wyze-cam-2.zip), extract it to your computer. 
-2. Format the SD card as FAT32, copy the contents of the Zip file to the root of the SD card. 
+You can follow along with the process at [this video](https://www.youtube.com/watch?v=SyJ05t_pgEQ) or proceed with written instructions. note that the instructions at the installer repository override any other source!
+1. Download [the Zip file from this repo](https://github.com/themactep/thingino-installers/raw/refs/heads/main/wyze-cam-2/)
+2. Use a SD card burner application like Rufus or Raspberry Pi Imager to write the image to an SD. Most will handle the zip file directly without needing to extract it manually.
 3. Insert the SD card into the Camera. 
 4. Press and Hold the SETUP button, and power on the camera.
 5. After 5 seconds and the light changes, release the button.
 6. Wait for the flash process to complete. The process takes just under 4 minutes all up.
 
-Congratulations, thingino should now be installed.  Now you do not need the SD card at all. You can remove it forever.
+Congratulations, Thingino should now be installed.  Now you do not need the SD card at all. You can remove it forever.
 Press the setup button and you should hear a beep. Power cycle the device or Hold the Setup button to create the temporary Wifi network for configuration. Be patient, this device can take almost 30 seconds to reboot entirely.  
 
 
