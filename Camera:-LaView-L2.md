@@ -21,10 +21,10 @@ Remove the 2 screws holding the motor in place, and set to the outside. Optional
 
 You can flash the device in one of two ways:
 
-* Short pins 5 and 6 on the flash chip to interrupt boot, so that a firmware file will flash itself from SD card.
+* Use a specially prepared SD card, short pins 5 and 6 on the flash chip to interrupt boot, firmware file will flash itself from SD card.
 * Use a clip to flash the chip directly.
 
-Regarding the first, arguably more accessible method: It's done in the same manner as the Wansview G6. There's a video that shows the process in detail available [here](https://www.youtube.com/watch?v=LchoSa5Ws1M). You'll need an SD card and a metal tool (screwdriver, pick, etc).
+Regarding the first, arguably more accessible method: It's done in the same manner as the Wansview G6. There's a video that shows the process in detail available [here](https://www.youtube.com/watch?v=LchoSa5Ws1M). You'll need an SD card and a metal tool (screwdriver, pick, etc) and to prepare it per [these instructions](https://github.com/themactep/thingino-firmware/wiki/Boot:-MMC-SD)
 
 If you don't have an SD card but somehow have a SOIC8 clip, can't get the short timing right, or like to do things the hard way, the process for flashing by clip follows.
 
