@@ -29,7 +29,7 @@ webrtc:
 ```
 5. Insert the sdcard into your camera, restart it, and navigate to port 1984 to verify that it is working.
 
-#HomeKit
+# HomeKit
 Omit setting any username and password for the api if you intend to use the HomeKit integration as it is otherwise broken right now
 
 ## Note:
