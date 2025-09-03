@@ -68,6 +68,7 @@
 	1. [Media Streaming Endpoints](../wiki/Media-Streaming-Endpoints)
 	1. [Network Storage](../wiki/Network-Storage)
 	1. Networking
+		1. [Wireless Networking](../wiki/Wireless-Networking)
 		1. [USB Direct w CDC](../wiki/Networking-%E2%80%90-USB-Direct-w--CDC)
 		1. [USB Ethernet Networking](../wiki/USB-Ethernet-Networking)
 		1. [Remote Access](../wiki/Remote-Access)
