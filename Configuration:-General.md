@@ -16,8 +16,8 @@ The camera will reboot and attempt to connect to your wireless network using the
 
 ### Configuration with an SD card
 
-Find your camera model in [/environment/][envdir] directory, copy its configuration file and save it as `uEnv.txt`.
-Replace the `wlanssid` and `wlanpass` values with your wireless network credentials.
+Find your camera model in [/configs/cameras/][camdir] directory, copy its configuration file and save it as `uEnv.txt`.
+Add the `wlan_ssid` and `wlan_pass` values with your wireless network credentials.
 Copy the file to an SD card, insert the card into your camera and reboot.
 
 ### Bootloader environment explained
@@ -125,4 +125,4 @@ reboot
 ```
 
 
-[envdir]: https://github.com/themactep/thingino-firmware/tree/master/environment
+[camdir]: https://github.com/themactep/thingino-firmware/tree/master/configs/cameras
