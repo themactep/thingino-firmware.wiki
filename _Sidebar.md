@@ -107,6 +107,7 @@
 	1. [go2rtc](../wiki/go2rtc)
 	1. [Porting Guide](../wiki/Porting-Guide)
 	1. [Ingenic Platform Capability Matrix](../wiki/Ingenic-Platform-Capability-Matrix)
+	1. [Ingenic Image Processor](../wiki/Ingenic-Image-Processor)
 	1. [ISP Reserved Memory (RMEM)](../wiki/ISP-Reserved-Memory-(RMEM))
 	1. [Debugging libimp](../wiki/Debugging-libimp)
 	1. [Software](../wiki/Software)
