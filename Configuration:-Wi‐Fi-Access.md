@@ -32,7 +32,9 @@ After you've reached the camera, you should see the form for entering initial se
 ![portal-1](https://github.com/user-attachments/assets/5adb3b2b-6ee4-4ac3-8478-b0e77f94c83d)
 
 Fill in the form with the current information and click the "Save Credentials" button at the bottom.
-Note that both SSID and password are case-sensitive, so you must type them exactly as they are.
+
+> [!IMPORTANT]
+> Both SSID and password are case-sensitive, so you must type them exactly as they are!
 
 > [!NOTE]
 > Make sure your wireless network uses 2.4GHz band!
