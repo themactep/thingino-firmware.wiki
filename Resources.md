@@ -22,3 +22,14 @@
 ### Data Sheets
 
 - [Ingenic Beijing HQ Data Sheets](https://github.com/Ingenic-community/datasheets)
+
+### Software
+
+- [AtomicParsley](https://atomicparsley.sourceforge.net/)  
+  AtomicParsley is a lightweight command line program for reading, parsing and setting metadata into MPEG-4 files.
+- [FFmpeg, FFprobe](https://ffmpeg.org/)  
+  A complete, cross-platform solution to record, convert and stream audio and video.
+- [GPAC, MP4Box](https://gpac.io/)  
+  Ultramedia OSS for Video Streaming & Next-Gen Multimedia Transcoding, Packaging & Delivery.
+- [MPV](https://mpv.io/)  
+  A free, open source, and cross-platform media player.
