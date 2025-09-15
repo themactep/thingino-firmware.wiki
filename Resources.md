@@ -33,3 +33,9 @@
   Ultramedia OSS for Video Streaming & Next-Gen Multimedia Transcoding, Packaging & Delivery.
 - [MPV](https://mpv.io/)  
   A free, open source, and cross-platform media player.
+- [Bento4](https://github.com/axiomatic-systems/Bento4)  
+  Full-featured MP4 format, MPEG DASH, HLS, CMAF SDK and tools.
+- [fq](https://github.com/wader/fq)  
+  CLI REPL for binary decoding, MP4 support, tree/hex views.
+- [mp4viewer](https://github.com/amarghosh/mp4viewer)  
+  CLI atom tree display.
