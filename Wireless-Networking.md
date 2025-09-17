@@ -92,7 +92,7 @@ This is often due to a weak or unstable signal. Move the camera closer to the ro
 
 **Camera Frequently Disconnects:**
 
-Check for interference from other devices (like microwaves or cordless phones). Change your Wi-Fi channel to a less congested one. Ensure 802.11b mode is disabled on your router.
+Check for interference from other devices (like microwaves or cordless phones). Change your Wi-Fi channel to a less congested one. Ensure 802.11b mode and 40 MHz channel width are disabled on your router.
 
 **Cannot Connect to Camera:**
 
