@@ -1,6 +1,6 @@
 ## Setting up passwordless access to the camera via SSH
 
-Create a secret key on your desktop computer if it does not already exists.
+Create a secret key on your desktop computer if it does not already exist.
 Then use `ssh-copy-id` to upload the key to the target and establish secure authentication.
 
 ```
