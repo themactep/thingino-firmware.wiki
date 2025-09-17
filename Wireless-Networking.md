@@ -92,7 +92,9 @@ This is often due to a weak or unstable signal. Move the camera closer to the ro
 
 **Camera Frequently Disconnects:**
 
-Check for interference from other devices (like microwaves or cordless phones). Change your Wi-Fi channel to a less congested one. Ensure 802.11b mode and 40 MHz channel width are disabled on your router.
+Check for interference from other devices (like microwaves or cordless phones). Change your Wi-Fi channel to a less congested one. Ensure 802.11b mode and HT40 (40 MHz channel width) are disabled on your router.
+
+HT20 and HT40 refer to Wi-Fi channel widths in 802.11n/ac standards. HT20 uses a 20 MHz channel, offering lower bandwidth but better stability and less interference, ideal for crowded environments like apartments. HT40 uses a 40 MHz channel, doubling potential throughput but increasing interference risk, better suited for open spaces with fewer networks. HT20 is more reliable in dense settings, while HT40 maximizes speed where interference is minimal.
 
 **Cannot Connect to Camera:**
 
