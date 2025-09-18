@@ -20,7 +20,7 @@ These cameras are the same device, so the process applies to both. The Galayou Y
 ### Installation
 
 Follow along with this video: https://www.youtube.com/watch?v=jCRiIljSWlw !
-1. Verify which processor your cam has (T31 or T23) by following this video: https://www.youtube.com/shorts/e_rv_HYj_28
+1. Verify which processor your cam has (T31 or T23) by following this video: https://www.youtube.com/shorts/8dlMDv3GmZ0
 1. Download the installer proper image from https://github.com/wltechblog/thingino-installers
 2. Use your favorite SD card writer (I suggest Raspberry Pi Imager) to write it to your SD card
 3. Boot with the SD card inserted
