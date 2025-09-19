@@ -7,7 +7,7 @@ Prudynt offers multiple video streaming endpoints that allow you to access your 
 - **1080p Feed:** `rtsp://thingino:thingino@ip/ch0`
 - **360p Feed:** `rtsp://thingino:thingino@ip/ch1`
 
-You can adjust streaming settings using web interface (Settings -> Streamer).
+You can adjust streaming settings using web interface (Settings -> Streamer/OSD).
 
 **ONVIF Support:**
 
@@ -20,6 +20,8 @@ Thingino also supports ONVIF for integrating with network video recorders (NVRs)
 - **Port:** `80`
 
 To modify the ONVIF settings, you can edit the configuration file located at `/etc/onvif.conf`.
+
+Please take into account that the default username "thingino" can't be changed. Just the password.
 
 **M-JPEG Stream:**
 
