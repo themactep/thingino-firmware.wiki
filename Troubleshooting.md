@@ -49,7 +49,7 @@ reset
 ```
 
 You will still need to set the correct environment for your hardware.
-Interrupt the boto process once again, set the GPIO pin for MMC,
+Interrupt the boot process once again, set the GPIO pin for MMC,
 check the card is recognized
 
 ```
