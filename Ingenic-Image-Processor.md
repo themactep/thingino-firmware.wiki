@@ -61,5 +61,16 @@ etc
 - RGB IR-Sensor
 etc
 
-
 https://en.ingenic.com.cn/technology/id-27.html
+
+### ISP
+
+Ingenic SoCs use a proprietary ISP (Image Signal Processor) that while grew out of V4L2, doesn't follow standard V4L2 patterns.
+Instead of common `/dev/video0`, `/dev/video1` we see Ingenic-specific devices:
+
+- `/dev/isp-m0` - ISP control interface
+- `/dev/tx-isp` - Transmit ISP interface
+- `/dev/tisp` - ISP interface
+- `/dev/framechan0` - Frame channel
+- `/dev/framechan1` - Frame channel
+- `/dev/framechan2` - Frame channel
