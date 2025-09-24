@@ -114,7 +114,7 @@
 		1. [Building From Sources](../wiki/Building-from-sources)
 		1. [Buildroot](../wiki/Buildroot)
 		1. [Toolchain](../wiki/Development:-Toolchain)
-		1. [Choice of JSON library](../Choice-of-JSON-lib)
+		1. [Choice of JSON library](../wiki/Choice-of-JSON-lib)
 	1. [SSL and TLS Web UI in thingino](../wiki/SSL-and-TLS-Web-UI-in-thingino)
 	1. [Tech Info](../wiki/Tech-Info)
 		1. [Hardware](../wiki/Tech-Info-%E2%80%90-Hardware)
