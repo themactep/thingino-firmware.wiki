@@ -29,6 +29,8 @@ To boot your device from an SD card, you'll need a U-Boot binary specifically bu
 > [!CAUTION]  
 > Double-check that `/dev/sdX` corresponds to your SD card to avoid overwriting data on other devices.
 
+If you are using this method to install firmware to your device, the firmware file should be named `autoupdate-full.bin` to be picked up.
+
 #### Booting the Device
 
 The CPU will boot from the SD card, so long as the on board bootloader is damaged, or if the flash chip is empty ( has been erased ).
