@@ -23,7 +23,7 @@ https://aoqee.com/C11pack
 
 The Aoqee C1 can be flashed without disassembly by using an SD card only. For more detailed information, please check [No Tool Installation](https://github.com/themactep/thingino-firmware/wiki/Installation:-No-Tool-Methods). For other cameras, check the list at [Thingino Installers](https://github.com/wltechblog/thingino-installers).
 
-1. Download the zip image for the Aoqee C1 from the repo above.
+1. Download the [zip image for the Aoqee C1 from the repo](https://github.com/wltechblog/thingino-installers/tree/main/aoqee-c1) above.
 2. Use [Rufus](https://rufus.ie/en/) to take the zip file and put it on your SD card (FAT32 format recommended). Don't unzip it first.  Don't use a huge SD card. [Raspberry Pi Imager](https://www.raspberrypi.com/software/) or [balenaEtcher](https://etcher.balena.io/) are probably OK also to put the image on the SD card.
 3. Open the newly written SD card, rename autoupdate-full.bin to v4_all.bin if necessary.
 4. With the camera powered off, insert the SD card into the camera.
