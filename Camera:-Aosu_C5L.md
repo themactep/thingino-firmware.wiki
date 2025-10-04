@@ -20,3 +20,8 @@ T23 version Main Board:
 
 ### T31 Version
 The T31 version comprises T31L, SC3336, RTL8188FTV, 16MB.  Here is the [current T31L firmware](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-aosu_c5l_t31l_sc3336_rtl8188ftv.bin).  Currently, the installation of Thingino firmware requires camera disassembly along with putting the firmware on an SD card and using the flash glitch (shorting pin 5+6) method, or doing programming [inplace with a CH341A device.](https://github.com/themactep/thingino-firmware/wiki/Installation:-General#programming-with-ch341a-in-place).
+
+FOR THE V3 version of the T31 motherboard, the 8-pin chip to the right of the T31 **IS NOT** the memory chip (it's actually the audio amplifier ...the big hint being the speaker plug/socket right next to it), so **do not** short pins 5 & 6 when trying to flash new firmware.
+
+![Aosu-C5L-V3](https://github.com/user-attachments/assets/501ee61b-50f1-4216-8ee7-cc4b654f8700)
+
