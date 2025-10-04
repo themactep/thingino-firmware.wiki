@@ -151,7 +151,7 @@ Short pins 5 and 6 ON THE FLASH CHIP, not SoC or any other chip, use the photos 
 
 ![](https://thingino.com/a/flash-chip-short.png)
 
-While maintaining the short, connect the USB cable to the computer. Wait 5 seconds, then release the short.
+While maintaining the short, connect the USB cable to the computer. Wait about 1-2 seconds, then release the short.
 
 It may take up to 30 seconds for Cloner to recognize the device. On Windows, you can check if the device is detected via Device Manager, and on Linux, you can use dmesg to verify detection of the Ingenic Cloner device.
 
