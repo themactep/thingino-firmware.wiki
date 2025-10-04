@@ -25,8 +25,7 @@ FOR THE V3 version of the T31 motherboard, the 8-pin chip to the right of the T3
 
 ![Aosu-C5L-V3](https://github.com/user-attachments/assets/501ee61b-50f1-4216-8ee7-cc4b654f8700)
 
-The actual memory chip is on the other side of the PCB next to the lens, meaning you have to unscrew the four corner, black-headed screws (but not the two in the middle which hold the lens assembly) and take the board out of the housing shell to be able to program it.  It also means that the programming procedure becomes even more finicky, as you now need to hold the board still while holding your screwdriver across pins 5 & 6, while also toggling power.  Or train your pet octopus.
+The actual memory chip (labelled "U7") is on the other side of the PCB next to the lens, meaning you have to unscrew the four corner, black-headed screws (but not the two in the middle which hold the lens assembly) and take the board out of the housing shell to be able to program it.  It also means that the programming procedure becomes even more finicky, as you now need to hold the board still while holding your screwdriver across pins 5 & 6, while also toggling power.  Or train your pet octopus.
 
-![fr_1351](https://github.com/user-attachments/assets/eea049ad-619c-4b8c-9869-a7e714622b33)
 
 
