@@ -3,11 +3,12 @@ AOQEE C1
 
 https://aoqee.com/C11pack
 
+**Note: As of late September 2025, Amazon US began shipping the AOQEE C1 with a new WiFi chip variant labeled ATBM6062CU. Firmware development is underway. Follow the progress on Discord.**
 ### Hardware
 
 - SoC: Ingenic T23N (64MB)
 - Image Sensor: SmartSense SC2336 (2MP)
-- WiFi Module: ATBM6062 (USB)
+- WiFi Module: ATBM6062 (USB), later versions: ATBM6062CU
 - Flash Chip: NOR 8MB
 - Power: 5V DC USB-A hardwired
 
