@@ -1,11 +1,3 @@
-> [!IMPORTANT]
-> If you are trying to upgrade thingino from a really old build, you might need to update the upgrading script first.
-> Run the following command on the camera:
-> ```sh
->curl -sL -o /sbin/sysupgrade https://raw.githubusercontent.com/themactep/thingino-firmware/refs/heads/master/package/thingino-sysupgrade/files/sysupgrade && chmod +x /sbin/sysupgrade
->```
-> then run `sysupgrade -f` as usual.
-
 ## Updating Thingino Firmware
 
 When it comes to installing a newer version of the firmware, there are several ways to do it. Some methods are easier than others, and some are more appropriate for different situations.
@@ -18,36 +10,23 @@ First, it’s important to understand the two approaches to updating the camera 
 
 2. **Full Update (upgrade):** This method includes the bootloader and environment, leaving the camera in a pristine state, similar to after a hard factory reset.
 
-### From the Web Interface
+Full upgrade with provisioning is preferable as it leaves you with a clean fresh system. Provisioning is faster then hunting bugs from residual configs.
 
-Head to the "Tools > Flash Operations" within the web interface. The sysupgrade tool runs the sysupgrade command (see below) and posts the output of the command in the web page so you can see the progress of the upgrade.  
+Partial upgrade preserves configuration which may conflict with the changes in the firmware. So if you have experience issues after a partial upgrade, perform a full upgrade and reconfigure the system.
 
-![image](https://github.com/user-attachments/assets/954c274c-492f-46ea-974a-8c136cc513c8)
+### Upgrade From SD Card (where supported)
 
-### From the Development Environment
+- Download the latest firmware image for your camera from https://thingino.com/
+- Place the firmware file on a blank SD card
+- Rename the file to `autoupdate-full.bin`
+- Insert the card into the camera, and reboot
 
-During development, you may need to update or upgrade your firmware frequently. To make this process easier, two commands have been added to the Thingino makefile: `make update_ota` and `make upgrade_ota`. Both commands require the IP address of the camera as the value of the `IP=` argument. Note that the camera should be online to use this method.
+This would perform a **full upgrade**.
 
-The usual routine to build and install the new firmware would be as follows:
+### Upgrade From the Camera Itself
 
-```sh
-make update_ota IP=192.168.1.10
-```
-
-or
-
-```sh
-make upgrade_ota IP=192.168.1.10
-```
-
-### From SD Card
-
-If all else fails, place the firmware file on a blank SD card, rename it `autoupdate-full.bin`, insert it into the camera, and reboot. This would perform a full upgrade.
-
-
-### From the Camera Itself
-
-When the camera is installed at its final location, the firmware can be upgraded to a newer version directly from within the camera’s Linux system. Log in via `ssh` and use the `sysupgrade` script to install a newer version of the firmware.
+When the camera is installed at its final location, the firmware can be upgraded to a newer version directly from within the camera’s Linux system.
+Log in via `ssh` and use the `sysupgrade` script to install a newer version of the firmware.
 
 #### `sysupgrade`
 
@@ -60,15 +39,10 @@ sysupgrade [-x] [-f | -p | <file> | <URL>]
 #### Options
 
 - **`-f`**: Perform a full upgrade. This option upgrades the entire system, including the bootloader. It is the most thorough update method but will reset the U-Boot environment, which includes settings like your Wi-Fi SSID, password, and root password.
-
 - **`-p`**: Perform a partial upgrade. This is the recommended option for most users as it upgrades the system while preserving the U-Boot environment. Your Wi-Fi SSID, password, and root password will remain intact.
-
 - **`<filename>`**: Perform a full upgrade using a local file. This option is useful if you have already downloaded the firmware binary and want to upgrade without fetching it from a remote source.
-
 - **`<URL>`**: Perform a full upgrade using a URL. This option allows you to specify a direct URL to the firmware binary for the upgrade.
-
 - **`-x`**: Skip automatic online self-update of the sysupgrade script before performing the system upgrade.
-
 - **`-h`**: Display help information for the `sysupgrade` command.
 
 #### Recommendations
@@ -114,10 +88,44 @@ The `sysupgrade` script automatically downloads the latest precompiled build for
 
 - Updating your Thingino device is straightforward with the `sysupgrade` command. Most users will find the `-p` option sufficient for keeping their device up to date while preserving their settings. Reserve the `-f` option for situations where a complete system update, including the bootloader, is required.
 
+> [!IMPORTANT]
+> If you are trying to upgrade thingino from a really old build, you might need to update the upgrading script first.
+> Run the following command on the camera:
+> ```sh
+>curl -sL -o /sbin/sysupgrade https://raw.githubusercontent.com/themactep/thingino-firmware/refs/heads/master/package/thingino-sysupgrade/files/sysupgrade && chmod +x /sbin/sysupgrade
+>```
+> then run `sysupgrade -f` as usual.
+
+### From the Web Interface
+
+Head to the "Tools > Flash Operations" within the web interface.
+The sysupgrade tool runs the `sysupgrade` command (see below) and posts the output of the command in the web page so you can see the progress of the upgrade.  
+
+![image](https://github.com/user-attachments/assets/954c274c-492f-46ea-974a-8c136cc513c8)
+
+### From the Development Environment
+
+During development, you may need to update or upgrade your firmware frequently.
+To make this process easier, two commands have been added to the Thingino makefile: `make update_ota` and `make upgrade_ota`.
+Both commands require the IP address of the camera as the value of the `IP=` argument.
+Note that the camera should be online to use this method.
+
+The usual routine to build and install the new firmware would be as follows:
+
+```sh
+make update_ota IP=192.168.1.10
+```
+
+or
+
+```sh
+make upgrade_ota IP=192.168.1.10
+```
 
 ### Switching between camera models
 
-If you happen to flash the wrong version of thingino, you can switch to another image from within the system. Change `IMAGE_ID` in `/etc/-os-release` to the one you want to install and run `sysupgrade -p`.
+If you happen to flash a wrong version of Thingino, you can switch to another image from within the system.
+Run `gestalt` and select a correct camera configuration fomr the list, then run `sysupgrade -f`.
 
 
 ### Troubleshooting
