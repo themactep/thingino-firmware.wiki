@@ -99,3 +99,11 @@ HT20 and HT40 refer to Wi-Fi channel widths in 802.11n/ac standards. HT20 uses a
 **Cannot Connect to Camera:**
 
 Verify the Wi-Fi password was entered correctly during setup. Ensure the camera is within a reasonable range of the router for the initial configuration.
+
+### WPA Supplicant Settings
+
+**ap_scan** parameter in `wpa_supplicant.conf` means:
+
+- `ap_scan=0`: `wpa_supplicant` does not perform scanning or roaming; driver handles it.
+- `ap_scan=1`: `wpa_supplicant` requests scans and uses results to select AP.
+- `ap_scan=2`: `wpa_supplicant` attempts to associate with configured networks one by one without scanning, using the SSID and security policy (but not BSSID). It's for cases like hidden SSIDs or proprietary drivers, but not recommended for the nl80211 driver, as it can cause failures.
