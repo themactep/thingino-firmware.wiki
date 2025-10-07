@@ -74,6 +74,18 @@ After successful processing, the system reboots by default (unless disabled in P
 
 To configure DHCP option 160 on your network, consult your router or network administrator documentation. The option should be set to the full URL of your provisioning server including the protocol (e.g., `http://192.168.1.10:8080` or `https://provision.lan`).
 
+
+For an OpenWRT router, in luci, go to Network/Interfaces, edit the relevant interface. Go to the "DHCP Server" tab, "Avanced Settings" sub-tab and add your option:
+
+<img src="https://github.com/user-attachments/assets/358f5d84-553e-44f0-bf0a-468a1cc85907" width="900">
+
+
+On camera boot, in the provisioning server access log, one should see the client trying to get the configuration file:
+
+<img src="https://github.com/user-attachments/assets/00dd7247-973f-45c1-856c-a57be663d14a" width="900">
+
+
+
 ### Provisioning Server Setup
 
 The provisioning server can be any HTTP(S) server (Apache, Nginx, etc.) serving configuration files.
