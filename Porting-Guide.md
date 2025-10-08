@@ -29,7 +29,7 @@ Connect to the UART port on your camera and read the boot log of the stock firmw
 
 ### Stock Firmware Analysis
 
-Unpack the stock firmware dump file using [binwalk](https://themactep.com/notes/how-to-install-binwalk-with-jffs-ubi-and-cramfs-support). Analyze its contents for clues about GPIO pin settings. You may need to use [Ghidra](https://github.com/NationalSecurityAgency/ghidra/) to read hardcoded values from appropriate drivers and applications.
+Unpack the stock firmware dump file using [binwalk](https://themactep.com/notes/how-to-install-binwalk-with-jffs-ubi-yaffs-and-cramfs-support). Analyze its contents for clues about GPIO pin settings. You may need to use [Ghidra](https://github.com/NationalSecurityAgency/ghidra/) to read hardcoded values from appropriate drivers and applications.
 
 Locate the password hash in the extracted files. Check the Internet to see if the hash has already been bruteforced to reveal the plaintext password.
 
