@@ -3,6 +3,11 @@ Galayou G2
 
 https://www.galayou-store.com/g2
 
+### NOTE
+
+This camera comes in 3 versions. The original used a T31LC processor, which was replaced with the version using the T23N processor. Both
+are marketed as 2K. There is a new version marketed as 5MP which is not yet supported. This guide covers the T23N version.
+
 ### Hardware
 
 - SoC: Ingenic T31LC or Ingenic T23N
@@ -10,9 +15,6 @@ https://www.galayou-store.com/g2
 - Wi-Fi Module: Altobeam ATBM6012B (USB)
 - Flash Chip: NOR 8MB
 - Power: 5V SD USB-C
-
-> This page reflects some notes from the development of Thingino for devices sold as Galayou G2. It is accurate as of July 2024.
-> The Galayou G2 comes in 2 variations. One uses a T31LC SoC and the other a T23N SoC. This page discusses only the T23N variant.
 
 #### Attempting to update via the Stock Firmware Update process
  
