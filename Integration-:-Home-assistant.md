@@ -134,3 +134,12 @@ camera_image: camera.camera.camera_profile_0 #update to your entity name
 
 
 ```
+# Set Motion Guard
+Since Thingino doesn't expose Motion Guard settings via the ONVIF interface, Home Assistant shows an error when using the built-in Enable/Disable Motion Detection actions.
+While enabling or disabling the Motion Guard service in Thingino is only possible through a websocket, changing the notification target is possible via a simple HTTP GET request.
+
+The URL is `http://[user]:[password]@[camera IP address]/x/json-motion.cgi?target=[target]&state=[true|false]`
+
+Where the target is one of: `email | ftp | mqtt | telegram | webhook | ntfy | yadisk`
+
+See also the source in [json-motion.cgi](/themactep/thingino-firmware/blob/23564aa9d127cd6a794e4f7d7b559b7b459d3d7c/package/thingino-webui/files/www/x/json-motion.cgi)
