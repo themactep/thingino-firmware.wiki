@@ -24,9 +24,17 @@ parameter4=
 
 Insert the card and reboot the camera. New values will be imported into the bootloader environment, adding to or overwriting existing parameters in it. Values without a definition will be unset (removed) from the bootloader environment.
 
+#### `uEnv.txt` Parameter References:
+* [WiFi Setup](https://github.com/themactep/thingino-firmware/wiki/Configuration:-Wi%E2%80%90Fi-Access#wifi-setup-via-sd-card)
+
 ### Running scripts from an SD card
 
 Thingino recognizes two shell script names on an SD card that are executed on boot:
 
 - `run.sh` will be executed every time the system boots, as long as it is found on the card.
 - `runonce.sh` is executed the first time it's found, then a stop file `runonce.done` is created to prevent consecutive executions. Delete this stop file if you need to run the `runonce.sh` script again.
+
+
+### DHCP Configuration Auto-Discovery
+
+Automatic configuration discovery via DHCP (option 160) is available for self-compiled builds[](https://github.com/themactep/thingino-firmware/wiki/Provisioning#how-it-works)
