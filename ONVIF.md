@@ -39,3 +39,23 @@ Add `-d 5` to its command line then check `/tmp/wsd.log` file for debug ouput.
 Further details available here:
 https://github.com/roleoroleo/onvif_simple_server/blob/master/README.md
 
+
+## Protocol
+
+ONVIF requests that must be accessible without authentication are those in the PRE_AUTH access class, as specified in the ONVIF Core Specification.
+These enable initial device discovery and basic queries without credentials, ensuring compatibility and security for other operations.
+
+### Device Service (tds:Device)
+- **GetWsdlUrl**: Retrieves the WSDL URL for service definitions.
+- **GetServices**: Returns a list of available services and their capabilities.
+- **GetServiceCapabilities**: Provides capabilities of the device service.
+- **GetCapabilities**: Returns base device capabilities (backward-compatible).
+- **GetHostname**: Retrieves the device's hostname configuration.
+- **GetSystemDateAndTime**: Gets the current system date and time.
+- **GetEndpointReference**: Returns the endpoint reference for authentication setup.
+
+### Event Service (tev:Events)
+- **GetServiceCapabilities**: Provides capabilities of the event service.
+
+These are the only methods explicitly required to support unauthenticated access per the specification.
+
