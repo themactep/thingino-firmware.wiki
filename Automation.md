@@ -34,6 +34,9 @@ Thingino recognizes two shell script names on an SD card that are executed on bo
 - `run.sh` will be executed every time the system boots, as long as it is found on the card.
 - `runonce.sh` is executed the first time it's found, then a stop file `runonce.done` is created to prevent consecutive executions. Delete this stop file if you need to run the `runonce.sh` script again.
 
+### With Ansible Automation
+
+Refer to Ansible documentation <https://docs.ansible.com/>
 
 ### DHCP Configuration Auto-Discovery
 [Automatic configuration discovery via DHCP (option 160) is available for self-compiled builds](https://github.com/themactep/thingino-firmware/wiki/Provisioning#how-it-works)
