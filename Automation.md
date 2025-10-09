@@ -36,5 +36,4 @@ Thingino recognizes two shell script names on an SD card that are executed on bo
 
 
 ### DHCP Configuration Auto-Discovery
-
-Automatic configuration discovery via DHCP (option 160) is available for self-compiled builds[](https://github.com/themactep/thingino-firmware/wiki/Provisioning#how-it-works)
+[Automatic configuration discovery via DHCP (option 160) is available for self-compiled builds](https://github.com/themactep/thingino-firmware/wiki/Provisioning#how-it-works)
