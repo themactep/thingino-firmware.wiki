@@ -184,7 +184,7 @@ You'll also need to make sure your Frigate is being served via HTTPS. The easies
 - Optional: Configure MQTT switches in Scrypted to follow Frigate motion events.
   - Add MQTT extension in Scrypted
   - Add `mqtt:` config block to Frigate to have it send motion events to MQTT.
-  - Add Dummy Switch Sensors per Camera as a Custom Motion Sensor by subscribing to `mqtt:://[MQTT_IP]/frigate/cam1`:
+  - Add Dummy Switch Sensors per Camera as a Custom Motion Sensor by subscribing to `mqtt://[MQTT_IP]/frigate/cam1`:
 ```yaml
 mqtt.subscribe({
     'motion': value => {
