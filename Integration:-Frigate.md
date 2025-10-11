@@ -180,6 +180,18 @@ You'll also need to make sure your Frigate is being served via HTTPS. The easies
     - Main stream: `rtsp://[GO2RTC_IP]:8554/cam1`
     - Substream: `rtsp://[GO2RTC_IP]:8554/cam1_sub`
 - Optional: Configure MQTT switches in Scrypted to follow Frigate motion events.
+  - Add MQTT extension in Scrypted
+  - Add `mqtt:` config block to Frigate to have it send motion events to MQTT.
+  - Add Dummy Switch Sensors per Camera as a Custom Motion Sensor:
+```yaml
+mqtt.subscribe({
+    'motion': value => {
+        return device.motionDetected = value.text === 'ON';
+    },
+});
+
+mqtt.handleTypes(ScryptedInterface.MotionSensor);
+```
 - Tune FPS and bitrate for HKSV compatibility:
   - Suggested: ch0 at 2000 kbps, ch1 at 500 kbps, both at 24 FPS.
 
