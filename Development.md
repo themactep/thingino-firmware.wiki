@@ -238,6 +238,15 @@ make clean all
 > [!TIP]
 > Include `debug=1` when you intend to iterate rapidly on firmware build changes.  This removes the requirement to set `root` credentials on the device after each flash.   It's also possible to set `wlanssid` and `wlanpass` here so you don't need to manually configure WiFi credentials with each flash.
 
+## Modifying packages
+To modify a package sources, clone the repo of the package locally.
+Create, if it does not exist, a file named local.mk at the root of the thingino repo, and set up override for that package to point to the local copy, e.g. for package foobar:
+```
+FOOBAR_OVERRIDE_SRCDIR=$(HOME)/path/to/foobar
+```
+Then it will be picking up these sources for building the packages. Run make rebuild-foobar to rebuild the package clean with the changes you make to the local sources.
+
+
 ## Flashing new builds
 Once you have a shiny new `.bin` file, you'll want to flash it onto the camera to actually run and test:
 
