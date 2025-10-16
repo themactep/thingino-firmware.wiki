@@ -176,7 +176,7 @@ Remote Debugging
 
 ### Build Thingino using development packages and gdb.
 
-Add two lines to the `/path/to/thingino/local.fragment` file:
+Add two lines to the `/path/to/thingino/configs/local.fragment` file:
 ```
 BR2_THINGINO_DEV_PACKAGES=y
 BR2_PACKAGE_GDB=y
