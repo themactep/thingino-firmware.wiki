@@ -246,6 +246,8 @@ FOOBAR_OVERRIDE_SRCDIR=$(HOME)/path/to/foobar
 ```
 Then it will be picking up these sources for building the packages. Run make rebuild-foobar to rebuild the package clean with the changes you make to the local sources.
 
+Refer to [Buildroot](https://github.com/themactep/thingino-firmware/wiki/Buildroot)
+
 
 ## Flashing new builds
 Once you have a shiny new `.bin` file, you'll want to flash it onto the camera to actually run and test:
