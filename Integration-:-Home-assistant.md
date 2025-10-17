@@ -36,8 +36,7 @@ template:
         unique_id: z55_light_status
         state: >
           {{ z55_response['content']['message']['white'] == 1 }}
-        
-      
+
 rest_command:
   z55_camera_light_on:
     url: "http://z55.home/x/json-imp.cgi?cmd=white&val=1"
@@ -61,85 +60,78 @@ rest_command:
     method: get
     headers:
       Accept: "*/*"
-
-
-
 ```
 
 # Add a Picture Glance Card with PTZ Controls
 
 The ONVIF implementation in Home Assistant does not expose PTZ controls as entities. You will need to add custom code to add the controls. The following is the full YAML for a Picture Glance Card with PTZ control. Be sure to update with the proper camera entity name.
-```
 
+```
 camera_view: live
 fit_mode: cover
 type: picture-glance
-title: [title]
-image: http://[user]:[password]@[camera IP address]/image.jpg
+title: Cinnado T23
+image: http://thingino:thingino@192.168.1.123/image.jpg
+camera_image: camera.cinnado_profile_1
 entities:
-  - entity: camera.camera_profile_0 #update to your entity name
+  - entity: camera.cinnado_profile_1
+    name: Pan Left
+    icon: mdi:arrow-left
     tap_action:
       action: call-service
       service: onvif.ptz
       service_data:
-        entity_id: camera.camera.camera_profile_0 #update to your entity name
+        entity_id: camera.cinnado_profile_1
         pan: LEFT
         speed: 1
-        distance: 0.1
+        distance: 0.01
         move_mode: ContinuousMove
-    name: Pan Left
-    show_state: false
-    icon: mdi:arrow-left
-    show_icon: true
-  - entity: camera.camera.camera_profile_0 #update to your entity name
-    tap_action:
-      action: call-service
-      service: onvif.ptz
-      service_data:
-        entity_id: camera.camera.camera_profile_0 #update to your entity name
-        tilt: UP
-        speed: 1
-        distance: 0.1
-        move_mode: ContinuousMove
+  - entity: camera.cinnado_profile_1
     name: Tilt Up
     icon: mdi:arrow-up
-  - entity: camera.camera.camera_profile_0 #update to your entity name
     tap_action:
       action: call-service
       service: onvif.ptz
       service_data:
-        entity_id: camera.camera.camera_profile_0 #update to your entity name
-        tilt: DOWN
+        entity_id: camera.cinnado_profile_1
+        tilt: UP
         speed: 1
-        distance: 0.1
+        distance: 0.01
         move_mode: ContinuousMove
+  - entity: camera.cinnado_profile_1
     name: Tilt Down
     icon: mdi:arrow-down
-  - entity: camera.camera.camera_profile_0 #update to your entity name
     tap_action:
       action: call-service
       service: onvif.ptz
       service_data:
-        entity_id: camera.camera.camera_profile_0 #update to your entity name
-        pan: RIGHT
+        entity_id: camera.cinnado_profile_1
+        tilt: DOWN
         speed: 1
-        distance: 0.1
+        distance: 0.01
         move_mode: ContinuousMove
+  - entity: camera.cinnado_profile_1
     name: Pan Right
     icon: mdi:arrow-right
-    show_icon: true
-camera_image: camera.camera.camera_profile_0 #update to your entity name
-
-
-
-
+    tap_action:
+      action: call-service
+      service: onvif.ptz
+      service_data:
+        entity_id: camera.cinnado_profile_1
+        pan: RIGHT
+        speed: 1
+        distance: 0.01
+        move_mode: ContinuousMove
+  - entity: binary_sensor.cinnado_motion_alarm
 ```
+
 # Set Motion Guard
+
 Since Thingino doesn't expose Motion Guard settings via the ONVIF interface, Home Assistant shows an error when using the built-in Enable/Disable Motion Detection actions.
 While enabling or disabling the Motion Guard service in Thingino is only possible through a websocket, changing the notification target is possible via a simple HTTP GET request.
 
 The URL is `http://[user]:[password]@[camera IP address]/x/json-motion.cgi?target=[target]&state=[true|false]`
 
-Where the target is one of: `email | ftp | mqtt | telegram | webhook | ntfy | yadisk`
+Where the target is one of: `email | ftp | mqtt | telegram | webhook | ntfy`
 
 See also the source in [json-motion.cgi](/themactep/thingino-firmware/blob/23564aa9d127cd6a794e4f7d7b559b7b459d3d7c/package/thingino-webui/files/www/x/json-motion.cgi)
