@@ -35,7 +35,7 @@ Configure on DHCP servers like MikroTik, pfSense, or OpenWRT:
 Renew client leases to apply.
 
 ## Client Support
-Embedded Linux (udhcpc) requests with `-O 100 -O 101`. Windows and Raspberry Pi support via APIs. Verify with tcpdump or Wireshark.
+Embedded Linux (udhcpc) requests with `-O 100 -O 101`. Thingino uses udhcpc as dhcp client. Windows and Raspberry Pi support via APIs. Verify with tcpdump or Wireshark.
 
 - Thingino gets ntp server from DHCP Option 42 ($ntpsrv) and sets this server in /etc/ntp.conf
 - Thingino gets timezone from DHCP Option 101 ($tzdbstr) and uses tzselect to setup this timezone
