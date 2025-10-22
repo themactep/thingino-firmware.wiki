@@ -37,8 +37,9 @@ Renew client leases to apply.
 ## Client Support
 Embedded Linux (udhcpc) requests with `-O 100 -O 101`. Windows and Raspberry Pi support via APIs. Verify with tcpdump or Wireshark.
 
-Thingino gets ntp server from DHCP Option 42 and sets this server in /etc/ntp.conf.
-Thingino gets timezone from DHCP Option 101 and uses tzselect to setup this timezone.
+- Thingino gets ntp server from DHCP Option 42 and sets this server in /etc/ntp.conf
+- Thingino gets timezone from DHCP Option 101 and uses tzselect to setup this timezone
+- Thingino currently doesnt do anything with $tzstr (DHCP Option 100) from dhcp server
 
 ## Configuration Examples
 
