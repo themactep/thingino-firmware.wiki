@@ -20,11 +20,25 @@ Configure on DHCP servers like MikroTik, pfSense, or OpenWRT:
   /ip dhcp-server option add code=101 name=tcode value="'America/New_York'"
   /ip dhcp-server network set 0 dhcp-option="pcode,tcode"
   ```
+- Example (Openwrt - /etc/config/dhcp):
+  ```
+  config dhcp 'lan'
+    option interface 'lan'
+    option start '100'
+    option limit '150'
+    option leasetime '12h'
+    option dhcpv4 'server'
+    list dhcp_option '42,192.168.10.1'
+    list dhcp_option '101,"Europe/Berlin"'
+  ```
 
 Renew client leases to apply.
 
 ## Client Support
 Embedded Linux (udhcpc) requests with `-O 100 -O 101`. Windows and Raspberry Pi support via APIs. Verify with tcpdump or Wireshark.
+
+Thingino gets ntp server from DHCP Option 42 and sets this server in /etc/ntp.conf
+Thingino gets timezone from DHCP Option 101 and uses tzselect to setup this timezone.
 
 ## Configuration Examples
 
