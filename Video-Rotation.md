@@ -1,5 +1,3 @@
-# Video Rotation in Thingino
-
 Video rotation is a software-based feature available in Thingino with limited platform support. Currently, rotation functionality is only available on T31 platform devices.
 
 ## Platform Support
