@@ -10,7 +10,7 @@ Video rotation is a software-based feature available in Thingino with limited pl
 
 ## Configuration
 
-Video rotation can be manually enabled by editing the Prudynt configuration file.
+Video rotation can be manually enabled by editing the Prudynt configuration file.  Rotation configuration is not currently supported in the Web-UI.
 
 ### Configuration Parameters
 
