@@ -5,7 +5,7 @@ https://aoqee.com/C11pack
 
 **Note: As of late September 2025, Amazon US began shipping the AOQEE C1 with a new WiFi chip variant labeled ATBM6062CU.**
 
-Try the ATBM6062CU installer first if you purchased your camera after that date. If you chose the wrong firmware, Thingino will install but you will not see the provisioning AP. If this is the case, download the other firmware image from thingino.com and copy it to a FAT32 formatted SD card with the name `autoupdate-full.bin`. Insert the card in the camera and power it up. After a few minutes, power cycle the card after removing the SD card.
+Try the ATBM6062CU installer first if you purchased your camera after that date. If you chose the wrong firmware, Thingino will install but you will not see the provisioning AP. If this is the case, download the other firmware image from thingino.com and copy it to a FAT32 formatted SD card with the name `autoupdate-full.bin`. Insert the card in the camera and power it up. After a few minutes, power cycle the camera after removing the SD card.
 
 **Do not use the installer method a second time. Use the `autoupdate-full.bin` method instead if a non-working version of Thingino has been installed. The installer method is intended only for first-time factory firmware replacement.**
 
