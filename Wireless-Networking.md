@@ -107,3 +107,61 @@ Verify the Wi-Fi password was entered correctly during setup. Ensure the camera 
 - `ap_scan=0`: `wpa_supplicant` does not perform scanning or roaming; driver handles it.
 - `ap_scan=1`: `wpa_supplicant` requests scans and uses results to select AP.
 - `ap_scan=2`: `wpa_supplicant` attempts to associate with configured networks one by one without scanning, using the SSID and security policy (but not BSSID). It's for cases like hidden SSIDs or proprietary drivers, but not recommended for the nl80211 driver, as it can cause failures.
+
+### FAQ
+
+#### Q: What can cause invalid crypt error and excessive retries?
+```
+ # iwconfig wlan0
+
+ › wlan0     IEEE 802.11  ESSID:"thingino"                                                                                                                     
+           Mode:Managed  Frequency:2.412 GHz  Access Point: 8E:D8:1B:DD:3E:C8                                                                                  
+           Bit Rate=65 Mb/s   Tx-Power:32 dBm                                                                                                                  
+           Retry limit:15   RTS thr:off   Fragment thr:off                                                                                                     
+           Encryption key:off                                                                                                                                  
+           Power Management:off                                                                                                                                
+           Link Quality=5/5  Signal level=-34 dBm  Noise level=-91 dBm                                                                                         
+           Rx invalid nwid:0  Rx invalid crypt:1  Rx invalid frag:0
+           Tx excessive retries:32  Invalid misc:0   Missed beacon:0
+```
+
+**Rx invalid crypt**
+
+Count of received frames that were marked “protected” but failed decryption/MIC check.
+
+Common causes (even on an open network):
+* Overlapping neighbors on the same channel that use WPA/WEP; your radio still hears their traffic and the driver counts failed decrypts.
+* Corrupted frames (collisions/interference) causing MIC/ICV failures.
+* Real key/crypto mismatch if your own link were encrypted (not your case since Encryption key: off).
+* One-off or slowly increasing small numbers (like 1) are normal and harmless.
+                                                                                                                                                               
+**Tx excessive retries**
+
+Your station sent a unicast frame, didn’t get an ACK, and retried up to the retry limit (15) — then gave up. This indicates transmission problems at the MAC layer.
+
+Common causes:
+* Co-channel interference/congestion (busy 2.4 GHz channel → collisions, no ACK).
+* Hidden-node conditions (another station can hear the AP but not you, or vice‑versa).
+* Rate control too aggressive for conditions (trying 65 Mb/s when airtime is noisy).
+* Near/far or front-end saturation (very strong signals/tx power, poor linearity).
+* Antenna/connector issues or poor placement/orientation.
+* Non‑Wi‑Fi interferers (Bluetooth, microwave, etc.) on 2.4 GHz.
+
+#### Things to check/try (low risk)                                                                                                                              
+                                                                                                                                                               
+**Channel selection**
+* Use channel 6 or 11 instead of 1 if possible; 2.4 GHz congestion is the top cause of retries.                                                        
+* On the AP: survey/noise/usage if available; on the client: iw dev wlan0 survey dump to see channel busy time.                                        
+
+**Power and rate sanity**
+* Set Power Management off.
+* Consider capping the data rate to something more robust to reduce retries: `iw dev wlan0 set bitrates legacy-2.4 24`.
+* Or cap HT MCS to, say, mcs 0–5 if your driver supports: `iw dev wlan0 set bitrates ht-mcs-2.4 0-5`.
+* Optionally reduce `txpower` a bit (e.g., 15–18 dBm) to avoid near‑field overdrive and reduce collision footprint: `iwconfig wlan0 txpower 15`.
+
+**Collision mitigation**
+* Enable RTS/CTS at a moderate threshold to help with hidden nodes: `iwconfig wlan0 rts 512`.
+* Fragmentation (fragment thr) can help in very hostile RF, but adds overhead; try only if needed.
+
+**Physical placement**
+* Ensure antennas/connectors are snug and oriented well; avoid metal obstructions and very tight near‑field proximity to the AP.
