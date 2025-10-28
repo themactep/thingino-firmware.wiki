@@ -109,7 +109,7 @@
 	1. [Ingenic Platform Capability Matrix](../wiki/Ingenic-Platform-Capability-Matrix)
 	1. [Ingenic Image Processor](../wiki/Ingenic-Image-Processor)
 	1. [ISP Reserved Memory (RMEM)](../wiki/ISP-Reserved-Memory-(RMEM))
-	1. [Debugging libimp](../wiki/Debugging-libimp)
+	1. [Debugging](../wiki/Debugging)
 	1. [Software](../wiki/Software)
 		1. [Building From Sources](../wiki/Building-from-sources)
 		1. [Buildroot](../wiki/Buildroot)
