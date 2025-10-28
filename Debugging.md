@@ -17,3 +17,17 @@ strace -ff -f -tt -T -s 128 -o /tmp/prudynt.strace /mnt/nfs/prudynt
 - with output into **console**:
 
   `touch /tmp/rcattr`
+
+### More flags checked by IMP:
+```
+/dev/shm/imp_deubg_sem_tos
+/dev/shm/imp_deubg_sem_toc
+/tmp/closesimd
+/tmp/dumpFrameTime
+/tmp/dumpEncTime
+/tmp/dumpEncParam
+/tmp/mountdir/ispsnap0.nv12
+/tmp/mountdir/encsnap0.nv12
+/tmp/mountdir/encsnap1.nv12
+```
+
