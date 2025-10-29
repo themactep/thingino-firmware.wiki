@@ -165,3 +165,54 @@ Common causes:
 
 **Physical placement**
 * Ensure antennas/connectors are snug and oriented well; avoid metal obstructions and very tight near‑field proximity to the AP.
+
+### Camera to PC Wireless Link Troubleshooting
+
+If you have a wireless IP camera and a laptop or desktop connected via wireless link, troubleshooting such a setup could be hard due to multiple points of failure.
+
+Start with eliminating PC side connection issues - connected the client machine to the router with an Ethernet cable. 
+If that improves stability - the culprit is your PC connection. If not - than it's on the camera or the AP/router side.
+
+#### Check for periodic latency spikes with ping from your PC to the camera IP address:
+```
+ping -i 0.1 -s 1400 192.168.1.123
+```
+Watch for spikes/loss every few seconds. If you see them, it's the Wi‑Fi link, not content.
+
+#### Dual capture for gap location
+Run on camera via SSH
+```
+tcpdump -i wlan0 -s 0 -w /tmp/cam.pcap tcp and host YOUR_PC_IP and port 8081
+```
+
+On the PC run 
+```
+sudo tcpdump -i wlan0 -s 0 -w /tmp/pc.pcap tcp and host YOUR_CAMERA_IP and port 8081
+```
+
+Compare resulting files. If `cam.pcap` has steady data but `pc.pcap` shows a few seconds gaps, AP→PC is the issue. If both show gaps, camera→AP is the issue (or AP is pausing the uplink).
+
+#### Common root causes of short stalls on 2.4 GHz
+
+* AP features that "slice" airtime. Airtime fairness, Smart QoS/Media prioritization, Band steering. These can starve a lone TCP stream periodically.
+* Background scanning on the PC Wi‑Fi NIC. Some drivers scan frequently, causing brief receive blackouts.
+* Co‑channel congestion/hidden nodes on the channel. Collisions trigger TCP backoff bursts you perceive as pauses.
+* Near/far and overdrive. Camera at in close proximity can saturate the front‑end; reducing txpower often stabilizes.             
+
+#### Targeted fixes to try (fast, reversible)                       
+
+On the AP
+* Fix channel to 6 or 11 (20 MHz), not "auto"
+* Disable Airtime Fairness, Band Steering, and any Smart QoS shaping
+* DTIM = 1, beacon = 100 ms, keep WMM enabled
+
+On the camera:
+* Force a robust fixed data rate (drops 11n, reduces retries): `iwconfig wlan0 rate 24M fixed`. Try 24M; if not stable, try 18M or 12M.
+* Reduce TX power to avoid near-field overdrive and shrink collision domain: `iwconfig wlan0 txpower 15`. 15 dBm; try 12–18 if needed.
+* Enable RTS/CTS to cut hidden-node/collisions: `iwconfig wlan0 rts 512`. 512 bytes; use 256 if needed.
+* Optional: fragment in very noisy RF (adds overhead; try only if pauses persist): `iwconfig wlan0 frag 512`.
+* Roll back to defaults if needed: `iwconfig wlan0 rts off frag off rate auto txpower auto`
+
+On the PC:
+* Disable Wi‑Fi power save: `iwconfig wlan0 power off`
+* If you must stay on Wi‑Fi, try 5 GHz for the PC while keeping the camera on 2.4 GHz (separate bands reduces contention).
