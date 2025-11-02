@@ -39,7 +39,7 @@ webrtc:
     - stun:8555
 ```
 
-*(two notes here:  1) I removed the API user/pass. These are already being transmitted in the clear via HTTP, so I see almost no value in adding complexity, and cleartext user/pass is in some ways worse by potentially providing plaintext creds to an attacker sniffing network traffic. If there was an easy way to do HTTPS and migrate creds to headers I'd probably add back in. But I'm fine with not having them in the meantime.   2) I added origin: "\*" to the api section. Without it, a request from a host that is not the camera itself (i.e. Mainsail) will be denied. There's certainly a safer way to accomplish this, but I accepted the tradeoff given this whole setup is already not great on security). It should be said, **be sure your camera is not reachable outside of your private network!***
+*(two notes here:  1) I removed the API user/pass. These are already being transmitted in the clear via HTTP, so I see almost no value in adding complexity, and clear text username/password is in some ways worse by potentially providing plain-text credentials to an attacker sniffing network traffic. If there was an easy way to do HTTPS and migrate credentials to headers I'd probably add back in. But I'm fine with not having them in the meantime.   2) I added origin: "\*" to the API section. Without it, a request from a host that is not the camera itself (i.e. Mainsail) will be denied. There's certainly a safer way to accomplish this, but I accepted the trade-off given this whole setup is already not great on security). It should be said, **be sure your camera is not reachable outside of your private network!***
 
 - Check that you have the following files in the root of your SD card (it's okay if there are others, as long as you have at least these files):
 ```
@@ -49,18 +49,18 @@ go2rtc.yaml
 ```
 - Put SD back in camera, and power it back on
 
-2) Verify that go2rtc is running properly by browsing to: `http://[camera IP]:1984/`.
+2) Verify that go2rtc is running properly by browsing to: `http://cameraIP:1984/`.
 
 3) Add a new Webcam in Mainsail, with whatever name you choose, and the below configuration:
 
     **Service**: WebRTC (go2rtc)
-    **URL Stream**: http://[camera IP]:1984/stream.html?src=ch0
-    **URL Snapshot**: http://thingino:thingino@[camera IP]/image.jpg
+    **URL Stream**: http://cameraIP:1984/stream.html?src=ch0
+    **URL Snapshot**: http://thingino:thingino@cameraIP/image.jpg
 
 4) Verify upon addition that the camera feed displays properly in Mainsail (it may take a moment for the feed to display).
 
 
 ## Troubleshooting
 - make sure you still include your Thingino creds in the URL snapshot. That's not coming from go2rtc. Probably could just use the frame.jpeg URL, but I chose to just use the Thingino one. Just laziness at this point causing me not to change it.
-- You can access go2rtc's web interface at http://[webcam IP]:1984. When there, one super useful thing to keep an eye on is the Log section at the top menu. When you pop open Mainsail, you can look there to see if there are any errors. That's how I was able to identify the CORS configuration issue and add the origin override to the go2rtc config.
-- Should you encounter lag or drops, it may be worth lowering the feed resolution in Thingino. I have noticed occasional drops for some reason, usually it takes much longer than 5min for these drops when it actually gets going. Two things you could try are rebooting your camera, as well as adjusting down your resolution a bit. Make sure you’ve got a good connection between your pi/mainsail system, the cam, and your access point. Ideally things are hardwired but that’s not always that easy to do.
+- You can access go2rtc's web interface at http://cameraIP:1984. When there, one super useful thing to keep an eye on is the Log section at the top menu. When you pop open Mainsail, you can look there to see if there are any errors. That's how I was able to identify the CORS configuration issue and add the origin override to the go2rtc config.
+- Should you encounter lag or drops, it may be worth lowering the feed resolution in Thingino. I have noticed occasional drops for some reason, usually it takes much longer than 5 minutes for these drops when it actually gets going. Two things you could try are rebooting your camera, as well as adjusting down your resolution a bit. Make sure you’ve got a good connection between your pi/mainsail system, the cam, and your access point. Ideally things are hardwired but that’s not always that easy to do.
