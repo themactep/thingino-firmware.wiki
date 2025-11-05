@@ -50,16 +50,21 @@ Format the SSD using FAT32 and connect it to the board, it should be automatical
 Then edit /etc/lightnvr/lightnvr.ini as such:
 
 Under [storage] change:
+
 path = /var/lib/lightnvr/recordings to path = /mnt/sda1/lightnvr/recordings
+
 mp4_path = /var/lib/lightnvr/recordings/mp4 to mp4_path = /mnt/sda1/lightnvr/recordings/mp4
 
 Under [database] change:
+
 path = /var/lib/lightnvr/lightnvr.db to path = /mnt/sda1/lightnvr/lightnvr.db
 
 Under [models] change:
+
 path = /var/lib/lightnvr/models to path = /mnt/sda1/lightnvr/models
 
 Under [memory] change:
+
 swap_file = /var/lib/lightnvr/swap to swap_file = /mnt/sda1/lightnvr/swap
 
 Reboot the NVR and after a bit the thingino web ui should be available at the board ip while lightnvr will be at the same ip but port 8080.
