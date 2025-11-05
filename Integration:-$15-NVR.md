@@ -40,7 +40,7 @@ tftpdownload autoupdate-full.bin
 reset
 ```
 
-The last command will automatically download the image from your tftp server and then proceed to first erase the flash and then write the new firmware.
+The second to last command will automatically download the image from your tftp server and then proceed to first erase the flash and then write the new firmware.
 With the reset command the board will reboot now with thingino.
 
 ### LightNVR required configuration
@@ -71,7 +71,7 @@ Reboot the NVR and after a bit the thingino web ui should be available at the bo
 
 Swapping ports
 -----
-If you think for an NVR board the main webui should be lightnvr you can easily swap ports between thigino web ui and lightnvr.
+If you prefer lighnvr to be the main webui as this is an NVR and not a camera you can easily swap ports with thingino.
 
 To put thingino on port 8080 edit /etc/init.d/S50httpd and change:
 
@@ -94,7 +94,7 @@ fi
 ```
 Note how we have now told the http daemon to use port (-p) 8080.
 
-To put lightnvr on port 80 edit /etc//etc/lightnvr/lightnvr.ini and under [web] change port = 8080 to port = 80.
+To put lightnvr on port 80 edit /etc/lightnvr/lightnvr.ini and under [web] change port = 8080 to port = 80.
 
 Reboot and now the two webui should've swapped places.
 
