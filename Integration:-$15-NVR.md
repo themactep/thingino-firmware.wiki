@@ -31,7 +31,7 @@ To prepare the bootloader to receive the image and then download it from your se
 If you want to preserve the stock firmware you have to make a backup before this procedure.
 
 ```
-watchdog 0;
+watchdog 0
 setenv ipaddr 192.168.1.10
 setenv netmask 255.255.255.0
 setenv gatewayip 192.168.1.1
