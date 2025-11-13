@@ -18,6 +18,7 @@ Software
 I prefer [this fork of SNANDer](https://github.com/Droid-MAX/SNANDer), but there is also
 
 - Original [SNANDer](https://github.com/McMCCRU/SNANDer)
+- [scriba](https://github.com/themactep/scriba)
 - [microsnander](https://github.com/OpenIPC/microsnander) from OpenIPC
 - [ch341prog](https://github.com/setarcos/ch341prog/)
 - [flashrom](https://www.flashrom.org/Flashrom)
