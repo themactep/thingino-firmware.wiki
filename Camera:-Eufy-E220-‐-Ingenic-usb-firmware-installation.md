@@ -4,7 +4,7 @@ At the time of writing, there are 5 possible firmwares:
 - [T31X, SC3335, SYN4343, 32MB](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-eufy_t8410x_t31x_sc3335_syn4343.bin)
 - [T31X, SC3336, SYN4343, 32MB](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-eufy_t8410x_t31x_sc3336_syn4343.bin)
 - [T31X, SC3338, SYN4343, 32MB](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-eufy_t8410x_t31x_sc3338_syn4343.bin)
-- [T31X, SC3338, SYN4343, 32MB, t8410c](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-eufy_t8410c_t31x_sc3338_syn4343.bin)
+- [T31X, SC3338, ATBM6031X, 32MB, t8410c](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-eufy_t8410c_t31x_sc3338_atbm6031x.bin)
 
 The correct one will depend on the image sensor. There is no way to know without trying each one of these. I recommend starting from last to first, assuming you bought the camera recently.
 
