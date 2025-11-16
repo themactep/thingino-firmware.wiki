@@ -111,7 +111,7 @@ fatload mmc 0 0x82000000 thingino-lsc_3215672_t23n_sc2331_atbm6012bx.bin
 sf probe 0
 sf erase 0x0 0x800000
 sf write 0x82000000 0x0 0x800000
-reboot
+reset
 ```
 ## Change sensor IQ file
 Original sensor file from LSC gives a better image, it can be uploaded in the Settings -> sensor submenu
