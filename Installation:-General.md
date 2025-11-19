@@ -77,6 +77,9 @@ If your camera has a USB port, there is a good chance that you can install the f
 
 ### From the U-Boot Shell
 
+> [!IMPORTANT]
+> Some manufacturers customize the bootloader by changing the key sequence or stop string to enter the shell, limit the commands available, etc. The following are general instructions.
+
 1. Follow steps 1-4 from the previous chapter.
 2. Create a [serial connection to the UART port](UART-Connection) of the camera.
 3. While booting, press `Ctrl-c` to get into the bootloader shell.
