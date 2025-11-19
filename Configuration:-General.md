@@ -82,7 +82,11 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 ### Configuring via SSH
 If your camera is already connected to a wireless network, you can access an SSH shell using the same credentials as the WebUI (`root` / whatever password you've set).
 
-Modifications to `/etc/prudent.cfg` should be made using the `/bin/prudyntcfg` script.
+> [!IMPORTANT]
+> Newer versions of Thingino use JSON for configuration files. The tool to edit JSON configurations is `jct`. See below.
+
+#### Older versions using `libconfig`
+Modifications to `/etc/prudynt.cfg` should be made using the `/bin/prudyntcfg` script.
 
 Example:
 ```
@@ -99,6 +103,22 @@ rm /etc/prudynt.cfg && cp /rom/etc/prudynt.cfg /etc/prudynt.cfg
 ```
 NOTE: Removing `/etc/prudynt.cfg` is only really necessary if you're using an idempotent configuration manager (like Ansible) to reset the configuration when no changes have been made since flashing the firmware due to the overlay filesystem.  Failure to remove a the stock file may result in the error: `cp: '/rom/etc/prudynt.cfg' and '/etc/prudynt.cfg' are the same file`
 
+#### Newer versions using JSON
+
+Recent builds use JSON for configuration files. These can be edited with the command line tool `jct`. For example:
+
+```bash
+jct /etc/prudynt.json set stream0.fps 15
+jct /etc/prudynt.json set stream0.osd.enabled false
+```
+
+The configuration can be easily restored to its original state with:
+
+```bash
+jct /etc/prudynt.json restore
+```
+
+For more details see the `jct` [project repository](https://github.com/themactep/jct).
 
 ## DEPRECATED
 
