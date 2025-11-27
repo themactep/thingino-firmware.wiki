@@ -43,32 +43,6 @@ reset
 The second to last command will automatically download the image from your tftp server and then proceed to first erase the flash and then write the new firmware.
 With the reset command the board will reboot now with thingino.
 
-### LightNVR required configuration
-
-By default lightnvr tries to use /var/lib/lightnvr/ for recordings and other things which won't work on such small flash chip so you must configure it to use another storage, for example a SATA ssd.
-Format the SSD using FAT32 and connect it to the board, it should be automatically recognized and mounted to /mnd/sda1.
-Then edit /etc/lightnvr/lightnvr.ini as such:
-
-Under [storage] change:
-
-path = /var/lib/lightnvr/recordings to path = /mnt/sda1/lightnvr/recordings
-
-mp4_path = /var/lib/lightnvr/recordings/mp4 to mp4_path = /mnt/sda1/lightnvr/recordings/mp4
-
-Under [database] change:
-
-path = /var/lib/lightnvr/lightnvr.db to path = /mnt/sda1/lightnvr/lightnvr.db
-
-Under [models] change:
-
-path = /var/lib/lightnvr/models to path = /mnt/sda1/lightnvr/models
-
-Under [memory] change:
-
-swap_file = /var/lib/lightnvr/swap to swap_file = /mnt/sda1/lightnvr/swap
-
-Reboot the NVR and after a bit the thingino web ui should be available at the board ip while lightnvr will be at the same ip but port 8080.
-
 Swapping ports
 -----
 If you prefer lighnvr to be the main webui as this is an NVR and not a camera you can easily swap ports with thingino.
