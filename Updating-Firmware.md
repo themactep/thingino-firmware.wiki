@@ -152,7 +152,7 @@ To upgrade such a camera from Linux, you first need to change the memory mapping
 fw_setenv osmem 52M@0x0; fw_setenv rmem 12M@0x3400000; reboot
 ```
 
-Then do the upgrade and reset the memory mapping back:
+Then do the upgrade and reset the memory mapping back if needed (not needed with full upgrades):
 
 ```
 fw_setenv osmem 32M@0x0; fw_setenv rmem 32M@0x2000000; reboot
