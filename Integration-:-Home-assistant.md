@@ -135,3 +135,7 @@ The URL is `http://[user]:[password]@[camera IP address]/x/json-motion.cgi?targe
 Where the target is one of: `email | ftp | mqtt | telegram | webhook | ntfy`
 
 See also the source in [json-motion.cgi](/themactep/thingino-firmware/blob/23564aa9d127cd6a794e4f7d7b559b7b459d3d7c/package/thingino-webui/files/www/x/json-motion.cgi)
+
+# WebRTC integration
+
+Some users may encounter a problem where the WebRTC integration unexpectedly falls back to MSE instead of establishing a proper WebRTC stream. This behavior is often caused by the camera streaming audio using the AAC codec. If you run into this issue, update the camera's audio codec from AAC to OPUS via the camera's web interface: "Settings → Streamer/OSD → Audio"
