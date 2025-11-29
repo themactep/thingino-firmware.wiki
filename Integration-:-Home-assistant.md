@@ -123,6 +123,7 @@ entities:
         move_mode: ContinuousMove
   - entity: binary_sensor.cinnado_motion_alarm
 ```
+*Note for Wuuk camera owners:* The PTZ examples using "distance: 0.01" don't seem to work -- the camera ignores distance and moves too far. Using "continuous_duration: 0.07" instead provides accurate, controlled movement.
 
 # Set Motion Guard
 
