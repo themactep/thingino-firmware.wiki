@@ -138,9 +138,10 @@ See also the source in [json-motion.cgi](/themactep/thingino-firmware/blob/23564
 
 # WebRTC integration
 
-Some users may encounter a problem where the WebRTC integration unexpectedly falls back to MSE instead of establishing a proper WebRTC stream. This behavior is often caused by the camera streaming audio using the AAC codec. If you run into this issue, update the camera's audio codec from AAC to OPUS via the camera's web interface: "Settings → Streamer/OSD → Audio"
+Some users may encounter a problem where the WebRTC integration (`https://github.com/AlexxIT/WebRTC`) unexpectedly falls back to MSE instead of establishing a proper WebRTC stream. This behavior is often caused by the camera streaming audio using the AAC codec. If you run into this issue, update the camera's audio codec from AAC to OPUS via the camera's web interface: "Settings → Streamer/OSD → Audio"
 
-The following is working with two-way audio once the microphone is enabled in the camera’s web interface (WUUK):
+If HTTPS is properly configured in your go2rtc setup (`https://github.com/AlexxIT/go2rtc`), the configuration below enables two-way audio, provided that the camera’s microphone is turned on in the web interface. (tested with a WUUK camera)
+
 ```
 type: custom:webrtc-camera
 url: wuuk1   # this is the stream defined in your "streams" session in go2rtc.yaml
