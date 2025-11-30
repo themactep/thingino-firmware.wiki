@@ -154,7 +154,7 @@ media: video,audio,microphone
 
 Manage multiple WUUK / Thingino cameras in Home Assistant using a **single** `rest_command`, while keeping all IP addresses cleanly stored in a separate YAML file.
 
-n this example, we will show how to reboot multiple cameras. With this setup you can:
+In this example, we will show how to reboot multiple cameras. With this setup you can:
 
 - Store all camera IPs in one file  
 - Assign each camera a simple alias (`wuuk1`, `wuuk2`, etc.)  
@@ -166,9 +166,9 @@ n this example, we will show how to reboot multiple cameras. With this setup you
 To find the URL used by your camera’s Reboot button in the web interface, open the camera’s web UI in your browser. Then, move your mouse over the Reboot button (without clicking it). Your browser should show the target address, usually at the bottom of the window.
 
 For example, in the web interface of one of my cameras, I click on the Tools menu in the top toolbar and then hover over Reboot. The browser shows the URL:
-192.168.1.1/x/reboot.cgi
+192.168.1.2/x/reboot.cgi
 
-In this case, 192.168.1.1 is the IP address of the camera, and /x/reboot.cgi is the reboot endpoint we will use in the Home Assistant REST command.
+In this case, 192.168.1.2 is the IP address of the camera, and /x/reboot.cgi is the reboot endpoint we will use in the Home Assistant REST command.
 
 ---
 
@@ -177,9 +177,9 @@ In this case, 192.168.1.1 is the IP address of the camera, and /x/reboot.cgi is 
 Create a file named **`ip.yaml`** in your Home Assistant `config` directory (usually `/config` on most installs):
 
 ```yaml
-wuuk1: 192.168.2.98
-wuuk2: 192.168.2.99
-wuuk3: 192.168.2.100
+wuuk1: 192.168.1.2
+wuuk2: 192.168.1.3
+wuuk3: 192.168.1.4
 ```
 
 This file contains all camera IPs centrally.  
@@ -208,9 +208,9 @@ Home Assistant will create an entity:
 Example attributes (in Developer Tools → States):
 
 ```yaml
-wuuk1: 192.168.2.98
-wuuk2: 192.168.2.99
-wuuk3: 192.168.2.100
+wuuk1: 192.168.1.2
+wuuk2: 192.168.1.3
+wuuk3: 192.168.1.4
 ```
 
 ---
@@ -336,7 +336,7 @@ This approach:
 To add or update a camera, just edit **`ip.yaml`**:
 
 ```yaml
-wuuk4: 192.168.2.101
+wuuk4: 192.168.1.5
 ```
 
 Once Home Assistant reloads the **template entities** (or after a restart), the new alias is automatically available everywhere:
