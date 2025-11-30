@@ -148,7 +148,7 @@ url: wuuk1   # this is the stream defined in your "streams" session in go2rtc.ya
 mode: webrtc
 media: video,audio,microphone
 ```
-
+*Remark:* On my WUUK camera, the built-in speaker wasn’t loud enough, and it seems that there is no speaker volume control exposed in the web UI. I was able to increase the volume by connecting to the camera via SSH and editing /etc/iad.json. In the AO_attributes section, raise the SetVol value (for example, to 90) to make the speaker significantly louder after a reboot.
 
 # Tutorial: Dynamic REST Commands for WUUK / Thingino Cameras
 
