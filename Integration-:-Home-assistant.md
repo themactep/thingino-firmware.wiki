@@ -149,3 +149,200 @@ mode: webrtc
 media: video,audio,microphone
 ```
 
+
+# Tutorial: Dynamic REST Commands for WUUK / Thingino Cameras
+
+Manage multiple WUUK / Thingino cameras in Home Assistant using a **single** `rest_command`, while keeping all IP addresses cleanly stored in a separate YAML file.
+
+n this example, we will show how to reboot multiple cameras. With this setup you can:
+
+- Store all camera IPs in one file  
+- Assign each camera a simple alias (`wuuk1`, `wuuk2`, etc.)  
+- Call a generic REST command dynamically  
+- Create buttons that reboot any camera  
+- Avoid duplicating IPs everywhere  
+
+
+To find the URL used by your camera’s Reboot button in the web interface, open the camera’s web UI in your browser. Then, move your mouse over the Reboot button (without clicking it). Your browser should show the target address, usually at the bottom of the window.
+
+For example, in the web interface of one of my cameras, I click on the Tools menu in the top toolbar and then hover over Reboot. The browser shows the URL:
+192.168.1.1/x/reboot.cgi
+
+In this case, 192.168.1.1 is the IP address of the camera, and /x/reboot.cgi is the reboot endpoint we will use in the Home Assistant REST command.
+
+---
+
+## ✅ 1. Create `ip.yaml` (Alias → IP Mapping)
+
+Create a file named **`ip.yaml`** in your Home Assistant `config` directory (usually `/config` on most installs):
+
+```yaml
+wuuk1: 192.168.2.98
+wuuk2: 192.168.2.99
+wuuk3: 192.168.2.100
+```
+
+This file contains all camera IPs centrally.  
+You’ll use these aliases (`wuuk1`, `wuuk2`, etc.) everywhere else.
+
+---
+
+## ✅ 2. Expose the Mapping Using a Template Sensor
+
+Add this block to your `configuration.yaml`:
+
+```yaml
+template:
+  - sensor:
+      - name: "Camera IP Map"
+        unique_id: camera_ip_map
+        state: "ok"
+        attributes: !include ip.yaml
+```
+
+Home Assistant will create an entity:
+
+- **Entity ID:** `sensor.camera_ip_map`  
+- **Attributes:** All camera names and their IPs from `ip.yaml`
+
+Example attributes (in Developer Tools → States):
+
+```yaml
+wuuk1: 192.168.2.98
+wuuk2: 192.168.2.99
+wuuk3: 192.168.2.100
+```
+
+---
+
+## ✅ 3. Create a Generic REST Command
+
+Add this to `configuration.yaml` (or your split-out `rest_command.yaml` if you use one):
+
+```yaml
+rest_command:
+  wuuk_restart_streamer:
+    url: "http://{{ ip }}/x/config-streamer.cgi?do=restart"
+    method: get
+    authentication: basic
+    username: root
+    password: !secret camera_password
+```
+
+Notes:
+
+- `{{ ip }}` is a **template variable** that will be provided when the service is called.
+- `camera_password` should be defined in your `secrets.yaml`.
+
+---
+
+## ✅ 4. Create a Script to Restart Cameras by Alias
+
+Add this to `configuration.yaml` or `scripts.yaml`:
+
+```yaml
+script:
+  wuuk_restart_by_alias:
+    alias: "Restart WUUK by alias"
+    mode: single
+    fields:
+      alias:
+        description: "Camera alias (e.g. wuuk1)"
+        example: "wuuk1"
+    sequence:
+      - variables:
+          ip: "{{ state_attr('sensor.camera_ip_map', alias) }}"
+      - service: rest_command.wuuk_restart_streamer
+        data:
+          ip: "{{ ip }}"
+```
+
+What this script does:
+
+1. Receives an **alias** (e.g. `wuuk1`) as input.  
+2. Looks up the **IP address** from `sensor.camera_ip_map` using that alias.  
+3. Calls the REST command `rest_command.wuuk_restart_streamer` with the resolved IP.
+
+You can call this script manually from the **Services** panel or trigger it from automations and dashboards.
+
+---
+
+## ✅ 5. Add Dashboard Buttons to Control Each Camera
+
+Example Lovelace card using a **grid** with reboot buttons for three cameras:
+
+```yaml
+type: grid
+columns: 3
+square: false
+cards:
+  - type: button
+    name: Reboot WUUK1
+    icon: mdi:restart
+    tap_action:
+      action: call-service
+      service: script.wuuk_restart_by_alias
+      data:
+        alias: wuuk1
+
+  - type: button
+    name: Reboot WUUK2
+    icon: mdi:restart
+    tap_action:
+      action: call-service
+      service: script.wuuk_restart_by_alias
+      data:
+        alias: wuuk2
+
+  - type: button
+    name: Reboot WUUK3
+    icon: mdi:restart
+    tap_action:
+      action: call-service
+      service: script.wuuk_restart_by_alias
+      data:
+        alias: wuuk3
+```
+
+Pressing a button will:
+
+- Call `script.wuuk_restart_by_alias`
+- Pass the correct alias (`wuuk1`, `wuuk2`, etc.)
+- Automatically resolve the correct IP and send the reboot request
+
+---
+
+## 🧠 How It Works (Concept Overview)
+
+| Component         | Purpose                                      |
+|-------------------|----------------------------------------------|
+| `ip.yaml`         | Stores **alias → IP** mapping                |
+| Template sensor   | Makes the map available inside templates     |
+| `rest_command`    | A generic command with an `ip` placeholder   |
+| Script            | Converts alias into IP and calls REST command|
+| Lovelace buttons  | Trigger the script with a chosen alias       |
+
+This approach:
+
+- Eliminates duplicated IPs  
+- Simplifies maintenance  
+- Keeps your Home Assistant YAML clean and organized  
+- Lets you add cameras easily without touching automations/scripts
+
+---
+
+## 🧼 Updating or Adding Cameras
+
+To add or update a camera, just edit **`ip.yaml`**:
+
+```yaml
+wuuk4: 192.168.2.101
+```
+
+Once Home Assistant reloads the **template entities** (or after a restart), the new alias is automatically available everywhere:
+
+- No need to change scripts  
+- No need to change automations  
+- No need to modify UI buttons  
+
+Everything continues to work using the new or updated alias → IP mapping.
