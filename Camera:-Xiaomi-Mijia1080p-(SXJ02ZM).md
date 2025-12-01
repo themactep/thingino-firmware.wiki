@@ -7,7 +7,7 @@ This page outlines the necessary changes required to run the Thingino firmware o
 The camera specifications are as follows:
 
 * Processor: Ingenic T20L  
-* SPI Flash: Windbond W25Q128JVSO  
+* SPI Flash: Winbond W25Q128JVSO  
 * Audio Amp: Chipstar CS8122S  
 * Wifi Chip: Realtek RTL8189FTV  
 * CMOS Image Sensor: PS5250  
