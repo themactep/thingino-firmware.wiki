@@ -154,21 +154,21 @@ media: video,audio,microphone
 
 Manage multiple WUUK / Thingino cameras in Home Assistant using a **single** `rest_command`, while keeping all IP addresses cleanly stored in a separate YAML file.
 
-In this example, we will show how to reboot multiple cameras. With this setup you can:
+This example shows how to restart the streamer on several cameras without performing a full device reboot. The same approach can be adapted to trigger any other commands exposed in the webUI. Using this setup, you will be able to:
 
 - Store all camera IPs in one file  
 - Assign each camera a simple alias (`wuuk1`, `wuuk2`, etc.)  
 - Call a generic REST command dynamically  
-- Create buttons that reboot any camera  
+- Create buttons that restart the streamer in any camera  
 - Avoid duplicating IPs everywhere  
 
 
-To find the URL used by your camera’s Reboot button in the web interface, open the camera’s web UI in your browser. Then, move your mouse over the Reboot button (without clicking it). Your browser should show the target address, usually at the bottom of the window.
+To find the URL used by your camera’s Restart streamer button in the web interface, open the camera’s web UI in your browser. Then, move your mouse over the Setting -> Streamer/OSD -> Restart streamer button (without clicking it). Your browser should show the target address, usually at the bottom of the window.
 
-For example, in the web interface of one of my cameras, I click on the Tools menu in the top toolbar and then hover over Reboot. The browser shows the URL:
-192.168.1.2/x/reboot.cgi
+For example, in the web interface of one of my cameras, I click on the Tools menu in the top toolbar and then hover over "Restart streamer." The browser shows the URL:
+http://192.168.1.2/x/config-streamer.cgi?do=restart
 
-In this case, 192.168.1.2 is the IP address of the camera, and /x/reboot.cgi is the reboot endpoint we will use in the Home Assistant REST command.
+In this case, 192.168.1.2 is the IP address of the camera, and /x/config-streamer.cgi?do=restart is the endpoint we will use in the Home Assistant REST command.
 
 ---
 
