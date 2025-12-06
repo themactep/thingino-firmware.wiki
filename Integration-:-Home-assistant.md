@@ -277,7 +277,7 @@ columns: 3
 square: false
 cards:
   - type: button
-    name: Reboot WUUK1
+    name: Restart streamer - WUUK1
     icon: mdi:restart
     tap_action:
       action: call-service
@@ -286,7 +286,7 @@ cards:
         alias: wuuk1
 
   - type: button
-    name: Reboot WUUK2
+    name: Restart streamer - WUUK2
     icon: mdi:restart
     tap_action:
       action: call-service
@@ -295,7 +295,7 @@ cards:
         alias: wuuk2
 
   - type: button
-    name: Reboot WUUK3
+    name: Restart streamer - WUUK3
     icon: mdi:restart
     tap_action:
       action: call-service
@@ -308,7 +308,7 @@ Pressing a button will:
 
 - Call `script.wuuk_restart_by_alias`
 - Pass the correct alias (`wuuk1`, `wuuk2`, etc.)
-- Automatically resolve the correct IP and send the reboot request
+- Automatically resolve the correct IP and send the "Restart streamer" request
 
 ---
 
