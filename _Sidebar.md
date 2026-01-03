@@ -89,6 +89,7 @@
 	1. [SSH Access Keys](../wiki/SSH-Access-Keys)
 	1. [Wi-Fi Access](../wiki/Configuration:-Wi%E2%80%90Fi-Access)
 	1. [Provisioning](../wiki/Provisioning)
+        1. [Streamer Bitrate Control](../wiki/Bitrate)
 1. Integration
 	1. [Home Assistant](../wiki/Integration-:-Home-assistant)
 	1. [Frigate](../wiki/Integration:-Frigate)
