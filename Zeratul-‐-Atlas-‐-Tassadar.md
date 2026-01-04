@@ -44,7 +44,7 @@ Each manufacturer:
 - Implements a proprietary communication protocol between the MCU and main SoC
 - Never documents any of it
 
-So when you flash Thingino, the main SoC boots and runs fine — but it has **no idea how to talk to the power management MCU**. It can't:
+So when you flash Thingino, the main SoC boots and runs fine, but it has **no idea how to talk to the power management MCU**. It can't:
 - Tell the MCU to enter low-power mode
 - Wake up on motion/schedule
 - Read battery voltage
