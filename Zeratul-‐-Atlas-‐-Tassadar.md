@@ -48,7 +48,7 @@ So when you flash Thingino, the main SoC boots and runs fine, but it has **no id
 - Tell the MCU to enter low-power mode
 - Wake up on motion/schedule
 - Read battery voltage
-- Prevent the MCU from killing power unexpectedly
+- **Prevent the MCU from killing power unexpectedly**
 
 **Without vendor source code or extensive reverse-engineering of each specific device**, we can't replicate this functionality. It's not a missing feature, it's missing hardware documentation for dozens of different proprietary designs.
 
