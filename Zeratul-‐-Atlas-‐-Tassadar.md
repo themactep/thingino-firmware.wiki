@@ -34,8 +34,8 @@ Power efficiency is achieved through:
 
 Battery-powered cameras use a **two-chip architecture**:
 
-1. **Main SoC** (T31/T41/etc.) — runs Linux, handles video
-2. **Power Management MCU** — a tiny external microcontroller that controls when the main SoC sleeps, wakes, and how it monitors battery state
+1. **Main SoC** (T31/T41/etc.) = runs Linux, handles video
+2. **Power Management MCU** - a tiny external microcontroller that controls when the main SoC sleeps, wakes, and how it monitors battery state
 
 The problem: **the main SoC doesn't control its own power**. The external MCU does. And there's no standard for how these MCUs work.
 
