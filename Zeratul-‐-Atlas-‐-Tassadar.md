@@ -1,4 +1,4 @@
-The Ingenic Zeratul, Atlas, and Tassadar platforms are a series of System-on-Chip (SoC) solutions designed primarily for battery-powered IoT cameras and smart home devices. The platforms emphasize low power consumption while maintaining persistent Wi-Fi connectivity.
+The Ingenic Zeratul, Atlas, and Tassadar platforms are a series of System-on-Chip (SoC) solutions designed primarily for **battery-powered** IoT cameras and smart home devices. The platforms emphasize low power consumption while maintaining persistent Wi-Fi connectivity.
 
 ## Features
 
