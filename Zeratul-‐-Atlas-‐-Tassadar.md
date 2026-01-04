@@ -30,9 +30,25 @@ Power efficiency is achieved through:
 
 ## Third-Party Support
 
-Due to the wide variation in:
-- Power management micro-controller choices
-- Wi-Fi module integrations
-- Custom hardware designs
+**Why Thingino Can't Support Battery-Powered Devices**
 
-Third-party firmware like Thingino cannot currently provide universal support for low power devices. Each device requires specific power management micro-controller code tailored to its hardware configuration that is impossible without complete vendor software support for each specific design.
+Battery-powered cameras use a **two-chip architecture**:
+
+1. **Main SoC** (T31/T41/etc.) — runs Linux, handles video
+2. **Power Management MCU** — a tiny external microcontroller that controls when the main SoC sleeps, wakes, and how it monitors battery state
+
+The problem: **the main SoC doesn't control its own power**. The external MCU does. And there's no standard for how these MCUs work.
+
+Each manufacturer:
+- Chooses a different MCU (or hides one inside the Wi-Fi module)
+- Implements a proprietary communication protocol between the MCU and main SoC
+- Never documents any of it
+
+So when you flash Thingino, the main SoC boots and runs fine — but it has **no idea how to talk to the power management MCU**. It can't:
+- Tell the MCU to enter low-power mode
+- Wake up on motion/schedule
+- Read battery voltage
+- Prevent the MCU from killing power unexpectedly
+
+**Without vendor source code or extensive reverse-engineering of each specific device**, we can't replicate this functionality. It's not a missing feature, it's missing hardware documentation for dozens of different proprietary designs.
+
