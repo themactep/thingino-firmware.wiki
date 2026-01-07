@@ -16,6 +16,7 @@
 	1. [Troubleshooting](../wiki/Troubleshooting)
 	1. [UART Connection](../wiki/UART-Connection)
 	1. [Updating Firmware](../wiki/Updating-Firmware)
+      1. [Unbricking](../wiki/Unbricking)
 	1. [Web UI](../wiki/Web-UI)
 1. [Supported Cameras](../wiki/Supported-Cameras)
 	1. [Cameras](../wiki/Cameras)
