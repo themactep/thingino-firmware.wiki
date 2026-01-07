@@ -1,5 +1,3 @@
-# Unbricking
-
 So you find yourself with a cam that doesn't boot? Well don't despair, short of hitting your camera
 with a hammer, they are quite robust.
 
