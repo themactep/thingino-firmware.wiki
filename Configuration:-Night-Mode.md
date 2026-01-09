@@ -1,32 +1,33 @@
-### Day/Night Mode Switching
+### Day and Night Modes
 
-Switching between night and day mode is controlled by the `/sbin/nightmode` script, which, when enabled, is run by the `cron` daemon according to the record in the `crontab` file:
-
-```
-*/1 * * * *  daynight
-```
-
-The `nightmode` script reads the current gain value from the image sensor and compares it to two threshold values stored in the environment: `day_night_max` and `day_night_min`.
+Prudynt streamer reads the current gain value from the image sensor and compares it to the threshold values preset in `/etc/prudynt.json` configuration file: `daynight.total_gain_night_threshold` and `daynight.total_gain_day_threshold`.
 
 ![image](https://github.com/user-attachments/assets/11cb282d-eab6-47f5-b0c8-ab87dcda18e9)
 
 The gain value is opposite to the brightness of the scene. It is the amount of gain needed to normalize the image.
 
-If the gain value is below the preset `day_night_min` and the camera is in night mode, the script activates day mode, or if the gain value is above the preset `day_night_max` and the camera is in day mode, the script activates night mode.
+When the monitored parameter value (Total Gain) goes beyond a preset threshold and stays there for five consecutive read, prudynt sends a signal to switch the mode.
 
-The `daynight` script toggles the following three components: infrared illumination, infrared wavelength filter, and color mode as follows:
+If the gain value is below the preset `total_gain_night_threshold` and the camera is in the Night mode, the script activates the Day mode, or if the gain value is above the preset `total_gain_day_threshold` and the camera is in the Day mode, the script activates the Night mode.
+
+Switching between Day and Night modes is controlled by `/sbin/daynight` script which orchestrate individual controls of IR Cut (infrared wavelength filter), IR LEDs (infrared illumination), and ISP color mode in accordance with user presets for these controls.
+
+```
+/sbin/daynight day
+/sbin/daynight night
+```
 
 Day mode:
 
-    IR LED is OFF
-    IR cut filter is ON
-    Full Color Mode
+- IR LED is OFF
+- IR cut filter is ON
+- Full Color Mode
 
 Night Mode:
 
-    IR LED is ON
-    IR cut filter is OFF
-    Black & White Mode
+- IR LED is ON
+- IR cut filter is OFF
+- Black & White Mode
 
 Each of the three components can be controlled separately by its own script.
 
