@@ -1,12 +1,18 @@
 ## Updating Thingino Firmware
 
-When it comes to installing a newer version of the firmware, there are several ways to do it. Some methods are easier than others, and some are more appropriate for different situations.
+### How Often Should I Update?
+
+Unlike most software, we don't recommend arbitrary upgrades. If your firmware is working great for you and you're not missing any of the new features, upgrading your firmware is generally unnecessary. Our nightly release system creates nightly builds, which contain new fixes and features but also new bugs. If you're contributing to the firmware as a developer, by all means we encourage you to follow our nightly builds, but for most folks this is unnecessary.
+
+If you are experiencing problems, or if we've released a new feature you'd like to use, that's when it's time to update! Chances are high that whatever issue you've found has already been solved, and bug reports from old versions are likely to start with instructions to test on the current build. or, if you're a contributor who is helping to develop the firmware, staying current is important on the device you're developing with!
 
 ### Update vs. Upgrade
 
+Note: We have supported a "partial" upgrade that leaves the bootloader and certain configuration options intact, however this has proven unreliable in practice and its use is discouraged outside of development use. The partial upgrades may be officially deprecated soon. 
+
 First, it’s important to understand the two approaches to updating the camera firmware:
 
-1. **Partial Update (update):** This method updates only the kernel, userland applications, and the overlay partition, leaving the bootloader and its environment settings intact.
+1. **Partial Update (update):** This method updates only the kernel, userland applications, and the overlay partition, leaving the bootloader and its environment settings intact. 
 
 2. **Full Update (upgrade):** This method includes the bootloader and environment, leaving the camera in a pristine state, similar to after a hard factory reset.
 
@@ -43,6 +49,7 @@ sysupgrade [-x] [-f | -p | <file> | <URL>]
 - **`<filename>`**: Perform a full upgrade using a local file. This option is useful if you have already downloaded the firmware binary and want to upgrade without fetching it from a remote source.
 - **`<URL>`**: Perform a full upgrade using a URL. This option allows you to specify a direct URL to the firmware binary for the upgrade.
 - **`-x`**: Skip automatic online self-update of the sysupgrade script before performing the system upgrade.
+> **`-d <date>`**: Install the release from the specified date, using the format YYYY-MM-DD. Requires `-f` or `-p` as well.
 - **`-h`**: Display help information for the `sysupgrade` command.
 
 #### Recommendations
