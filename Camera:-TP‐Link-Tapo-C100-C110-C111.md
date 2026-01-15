@@ -1,4 +1,4 @@
-# TP-Link Tapo V100/C110/C111
+# TP-Link Tapo C100/C110/C111
 *(UART + SD card method)*
 
 This guide documents the process of flashing **Thingino firmware** onto a **TP-Link Tapo C100/C110/C111 using **UART access to U-Boot** and an **SD card**.
