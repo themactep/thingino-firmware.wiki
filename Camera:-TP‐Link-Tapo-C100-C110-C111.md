@@ -1,12 +1,33 @@
-# TP-Link Tapo C110 v3.6 → Thingino Firmware Guide
+# TP-Link Tapo V100/C110/C111
 *(UART + SD card method)*
 
-This guide documents the process of flashing **Thingino firmware** onto a **TP-Link Tapo C110 v3.6** using **UART access to U-Boot** and an **SD card**.
+This guide documents the process of flashing **Thingino firmware** onto a **TP-Link Tapo C100/C110/C111 using **UART access to U-Boot** and an **SD card**.
 
-> ⚠️ **WARNING**
+> ℹ️ **Information**
 >  
-> This process can permanently brick the camera if done incorrectly.  
-> You **must** create and verify a full firmware backup before flashing.
+> The Tapo C100/C110 have several different hardware revisions and not all are compatible with Thingino. See Below for known information.
+>
+> ### C100
+> | Version        | Supported | Comments                                               |
+> | -------------- | --------- | --------                                                |
+> |v1.0            |     ❌   | Uses Realtek RTS3903N SoC.                              |
+> |v4.0 (v2.0)     |     ❌   | Uses Realtek RTS3903N SoC. Sticker on board shows v2.0  |
+> |v4.20           |     ✅   | T31L, SC2336, RTL8188FTV, 8MB                           |
+> |v4.26           |     ✅   | T31L, SC2336, RTL8188FTV, 8MB                           |
+> |v4.60           |     ✅   | T31L, SC2336, RTL8188FTV, 8MB                           |
+> |v4.80           |     ✅   | T31L, SC2336, RTL8188FTV, 8MB                           |
+> |v5.0            |     ✅   | T23N, SC2336P, WQ9001, 8MB                              |
+> |v5.6            |     ✅   | T23N, SC2336P, WQ9001, 8MB                              |
+>
+> ### C110/C111
+> | Version        | Supported | Comments                                                                          |
+> | -------------- | --------- | --------                                                                          |
+> |v1.80           |     ❔    |                                                                                   |
+> |v2.26           |     ❔    |                                                                                   |
+> |v2.60 (v2.20)   |     ❌   | Uses SigmaStar SSC333 SoC. Sticker on board show v2.2. Appears to be supported by OpenIPC [(1)](https://github.com/OpenIPC/builder/issues/2) [(2)](https://github.com/OpenIPC/builder/issues/33)                   |
+> |v3.0            |     ✅   | T23N, SC3336, WQ9001, 8MB                                                          |
+> |v3.60           |     ✅   | T23N, SC3336, WQ9001, 8MB. Missing UART resistors, require bridging resistor pads. |
+> 
 
 ---
 
@@ -36,6 +57,9 @@ You may need to **bridge the resistor pads with solder** to restore UART communi
 
 
 ### 3. Wire the UART adapter
+
+<img width="984" height="457" alt="c110uart" src="https://github.com/user-attachments/assets/b4a2b29d-cdc9-4698-a156-ca09d04932ad" />
+
 
 | Camera | UART Adapter |
 |------|--------------|
@@ -126,6 +150,13 @@ Store this backup safely.
 
 ## Part 3 — Flashing Thingino firmware
 
+> ⚠️ **WARNING**
+>  
+> This process can permanently brick the camera if done incorrectly.  
+> You **must** create and verify a full firmware backup before flashing.
+
+---
+
 Reference (camwit):  
 https://github.com/themactep/thingino-firmware/discussions/400#discussioncomment-14468801
 
@@ -158,6 +189,8 @@ fatload mmc 0:1 0x82000000 upg.bin
 ```
 sf erase 0 0x800000
 ```
+> **NOTE:**  
+> `sf erase` wipes the entire flash. This is the **point of no return**.
 (This will take a minute to complete)
 ```
 sf write 0x82000000 0 ${filesize}
@@ -166,8 +199,6 @@ sf write 0x82000000 0 ${filesize}
 reset
 ```
 
-> **NOTE:**  
-> `sf erase` wipes the entire flash. This is the **point of no return**.
 
 ### 4. Optional: verify the flash (recommended)
 
