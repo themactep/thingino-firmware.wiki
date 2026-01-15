@@ -54,7 +54,7 @@
 	1. [LSC 3215672](../wiki/Camera:-LSC-3215672)
 	1. [Sannce I21AG](../wiki/Camera:-Sannce-I21AG)
 	1. [Sonoff Cam‐S2](../wiki/Camera:-Sonoff-Cam%E2%80%90S2)
-	1. [TP-Link Tapo C110 v3.x](../wiki/Camera:-TP%E2%80%90Link-Tapo-C110-v3.x)
+	1. [TP-Link Tapo C100/C110/C111](../wiki/Camera:-TP%E2%80%90Link-Tapo-C100-C110-C111)
 	1. [Wuuk Y0510](../wiki/Camera:-Wuuk-Y0510)
 	1. Xiaomi
 		1. [Xiaomi Mijia1080p (SXJ02ZM)](../wiki/Camera:-Xiaomi-Mijia1080p-(SXJ02ZM))
