@@ -35,6 +35,8 @@ $ ssh root@192.168.1.46
 [root@thingino-t31n ~]# 
 ```
 
+If you are still prompted for a password, you may need to create the `/root/.ssh` folder on the camera, and then create a symbolic link from `/root/.ssh/authorized_keys to /etc/dropbear/authorized_keys`. Ensure the `/root/.ssh` folder has correct permissions, e.g. `chmod 755 /root/.ssh` after making the directory.
+
 ## Setting up passwordless SSH access from the camera to a remote host
 
 ### Generating an SSH key on the camera
