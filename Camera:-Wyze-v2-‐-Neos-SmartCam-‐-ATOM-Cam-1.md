@@ -11,11 +11,7 @@ The device itself is very simple, it has an SD card slot, a Setup button and a S
 ## Support status
 This camera is fully supported by Thingino. Grab the latest release from [releases](https://github.com/themactep/thingino-firmware/releases/latest), or use `sysupgrade -p` for an in-place upgrade if you're already running Thingino.
 
-#### Which method should I use to install?
-That's entirely upto you, the first method is the simplest and the second allows a user to revert back to the legacy firmware and backup the SOC version. The intrusive method requires opening up the camera and should be used when the other methods are no longer working.  
-
-## Non-intrusive 1 Disk Installation method. 
-This consolidated installer takes our 4 step method, combines these together into one card and includes firmware for both SOC types and automatically chooses the correct one. 
+## Installation
 
 You can follow along with the process at [this video](https://www.youtube.com/watch?v=SyJ05t_pgEQ) or proceed with written instructions. note that the instructions at the installer repository override any other source!
 1. Download [the Zip file from this repo](https://github.com/themactep/thingino-installers/raw/refs/heads/main/wyze-cam-2/)
@@ -23,103 +19,20 @@ You can follow along with the process at [this video](https://www.youtube.com/wa
 3. Insert the SD card into the Camera. 
 4. Press and Hold the SETUP button, and power on the camera.
 5. After 5 seconds and the light changes, release the button.
-6. Wait for the flash process to complete. The process takes just under 4 minutes all up.
+6. Wait for the flash process to complete. The process takes just under 4 minutes all up, and the camera should audible announce that it is ready to be configured.
 
-Congratulations, Thingino should now be installed.  Now you do not need the SD card at all. You can remove it forever.
-Press the setup button and you should hear a beep. Power cycle the device or Hold the Setup button to create the temporary Wifi network for configuration. Be patient, this device can take almost 30 seconds to reboot entirely.  
-
+Congratulations, Thingino should now be installed. You can remove the SD card from the device.
 
 #### Wifi setup. 
 Use your mobile or Computer, search for a Wifi network called Thingino_xxxx and connect to it. 
-Goto your browser and browse to the thingino.local address or 172.16.0.1 
-(There is a possible bug in thingino which prevents onvif authentication after first install. Workaround is to hard-reset the camera after first install by pressing the button at bottom, doesn't matter if sd card is inserted or not. Keep the button pressed for about 10 seconds and release it. One way to make sure that it was reset is to first set a non-default hostname on your camera and then reset. After a successful hard reset , the hostname should revert back to default value)
+Your device should automatically take you to the provisioning page, if not you can open your browser and go to 172.16.0.1.
 
 Configure a device name, root password, Wifi SSID + Password, click save, confirm the details and save to let the device reboot. 
-
-Use the short link on the redirect page or goto your router/networking device to determine which IP the camera got.  Goto that url and login with the username root and the password you provided during the setup. 
-
-## Non-intrusive 4 Disk Installation method. 
-We have created these instructions to use as a guide for a non-Intrusive method to flash the camera. It consists of a Zip file with 3 Images and the 3rd Image will be needed to determine the correct firmware file to download from the website. 
-
-You will need a computer, Micro SD card(s) depending if you want to reuse and reformat each time.  
-
-Download this zip file and extract it to your computer.  
- [niti-wyze_c2_cp1.7z](https://thingino.com/dl/niti-wyze_c2_cp1.7z)
-
-#### Disk 1 
-`
-This step in the process will upgrade the bootloader to the one that can load a custom kernel for use in Disk 2.
-`
-1. Format the first SD card to FAT32.
-2. Copy content of the `card1/` directory to the card.
-3. Insert the card into the camera.
-4. Press and Hold the SETUP button, and power on the camera. 
-5. After 5 seconds and the light changes, release the button.
-6. Wait for the device to click and reboot. 
-`The camera lights will change througout the process. Its initially Yellow while the bootup occurs, after you lift your finger from the setup button the light will be solid blue. First click, then the camera completes the flash with a flashing lightshow. You will hear a click and the light will go off then solid yellow.  This process can take anywhere between 1-2minutes`
-
-#### Disk 2
-`
-This step in the process will flash a compatible version (Wyze v2 4.9.8.1002) onto the camera to complete the next steps of backing up the firmware and extracting the sensor and board details. 
-`
-1. Format the second SD card to FAT32.
-2. Copy content of the `card2/` directory to the card.
-3. Insert the card into the camera.
-4. Press and Hold the SETUP button, and power on the camera. 
-5. After 5 seconds and the light changes, release the button.
-6. Wait for the device to click and reboot. 
-
-`The lights will show yellow momentarily, then solid blue.  Wait for the camera to click and reboot. The camera will show a flashing yellow light once complete.  
-`
-
-#### Disk 3
-`
-This step is about backing up the firmware you just installed and dumping the details about the board and sensor and preparing the camera to flash Thingino
-`
-1. Format the second SD card to FAT32.
-2. Copy content of the `card3/` directory to the card.
-3. Insert the card into the camera.
-4. Press and Hold the SETUP button, and power on the camera. 
-5. After 5 seconds and the light changes, release the button.
-6. Wait for the device to click and reboot. 
-`The camera lights will change througout the process. Its initially Yellow while the bootup occurs, after you lift your finger from the setup button the light will be solid blue. First click, then the camera completes the flash with a flashing lightshow. You will hear a click and the light will go off.  This process can take anywhere between 1-2minutes`
-At this point the camera does not have a light when powered on and does not respond to the setup button being pushed. 
-
-The camera has now dumped some additional files on the SD card. Take it out of the camera and inspect it on the computer. 
-
-Goto the folder `WYZE_BACKUP_XXX`
-Inspect the file `SENSOR_VER` and look for the value returned from the Sensor detection. 
-Inspect the file `SOC_VERSION` and look for the value returned for the SOC. 
-
-Goto the [Thingino Main](https://thingino.com/) page and find the model > and Sensor / SOC version to download. 
-
-Download this file you will need it to create disk 4. 
-
-#### Disk 4
-`
-This step is where you will actually flash the thingo image.  Use the specific file you downloaded from the previous step. 
-`
-1. Format the second SD card to FAT32.
-2. Copy the file to the SD card and rename the file to `autoupdate-full.bin`
-3. Insert the card into the camera.
-4. Power on the camera. 
-6. Wait for the device to click and reboot. This process can take 2-3minutes. 
-
-Your camera now has the custom firmware installed. You can confirm this by pressing the setup button and you will hear a beep.
-#### Wifi Setup. 
-
-The camera wifi needs to be configured and will only remain active for (x) minutes initially on boot for security reasons.  
-
-Use your mobile or Computer, search for a Wifi network called Thingino_xxxx and connect to it. 
-Goto your browser and browse to the thingino.local address or 172.16.0.1 
-
-Configure a device name, root password, Wifi SSID + Password, click save, confirm the details and save to let the device reboot. 
-
-Use the short link on the redirect page or goto your router/networking device to determine which IP the camera got.  Goto that url and login with the username root and the password you provided during the setup. 
-
-Congrats, you now have Thingino installed. 
+Once it has rebooted and is connected to your wifi, tap the SETUP button again and it will read out it's IP address. You can now log in via that IP using the username root and the password you provided during the setup. 
 
 ## Camera Bricked/Not Responding?! Use this method to flash the device directly via USB.  
+Once again, we have [a video walking you through this process](https://www.youtube.com/watch?v=HhCVbCq70W4)
+
 In order to use this tool, you'll need to open the camera. This usually breaks the seals, so it's possible the camera won't be "exterior proof" anymore. 
 
 #### Software setup. 
@@ -167,32 +80,16 @@ There are 2 image sensors used in these cameras ([JXF22](https://github.com/them
 
 1. Install one of the versions - just pick one.  If you're not sure, or can't flip a coin to choose, just grab the [JXF23](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-wyze_c2_jxf22.bin) version.
 2. Follow the standard Thingino install instructions.
-3. Log into the camera via web interface.
+3. Log into the camera via web interface. If you see the image on the preview page, you're all set! Otherwise continue with the next steps.
 4. If you don't see an image from your camera, you need to switch to the other version.
-5. Connect via SSH
-6. Edit `/etc/os-release` to point to the new version
-7. Run the upgrade process with the `sysupgrade -p` command, which will auto-switch you to the other firmware version.  After that process finishes, check again and images should show correctly.
+5. Grab the JXF22 firmware image, rename it to autoupdate-full.bin and copy it to a blank sd card 
+6. Boot with the sd card inserted and the device will automatically flash.
 
 -----
 ### Q & A  
 
 #### Thingino seems to be installed but I cant see it on my Wifi? How can I reset the configuration? How do I reset the Wifi ? 
-You might just need to reset the device.  
-Power the device on, click the setup button once and you will hear a beep. 
-Hold down the setup button until you hear a longer beep, you will hear the device click and reboot and the Blue light will begin flashing. 
-
-The camera wifi needs to be configured and will only remain active for (x) minutes initially on boot for security reasons.  
-
-Use your mobile or Computer, search for a Wifi network called Thingino_xxxx and connect to it. 
-Goto your browser and browse to the thingino.local address or 172.16.0.1 
-
-Configure a device name, root password, Wifi SSID + Password, click save, confirm the details and save to let the device reboot. 
-
-Use the short link on the redirect page or goto your router/networking device to determine which IP the camera got.  Goto that url and login with the username root and the password you provided during the setup. 
-
-#### I tried the non-intrusive method but my device does not respond when I connect to power? No lights and no beep or message when I press setup. 
-
-The firmware on the device may be corrupt.  Please follow the instructions above to open the device and connect the USB to the computer to flash manually. 
+You can perform a factory reset bu unplugging the camera, holdoing down the SETUP button, pluggig the power in, and releasing the button after 5 seconds. Remember, the SSID and password are both case sensitive!
 
 #### Do you support the Wyze Sensors?
 No not yet,  we are looking for community contributions to continue to support this hardware. 
