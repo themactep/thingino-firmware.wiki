@@ -7,16 +7,20 @@ Sold by Personal (Argentine telecom company), to be used strictly with their pai
 ## Features
 * Ingenic T31X running at 1.4GHz
 * 128MB of RAM
-* 16 MB of NOR SPI (ZB25VQ128ASIG)
+* 16 MB of NOR SPI (ZB25VQ128ASIG) - See note for the new variant with 32MB flash
 * gc2053 camera
 * AltoBeam ATBM6031
 
 ## Support status
-This camera is fully supported by Thingino. Only missing support is Audio and AI. Grab the latest release from [thingino-personalcam.bin](https://github.com/themactep/thingino-firmware/releases/download/firmware/thingino-personalcam.bin), or use `sysupgrade -p` for an in-place upgrade if you're already running Thingino.
+This camera is fully supported by Thingino. Only missing support is AI. Grab the latest release from [thingino-personalcam.bin](https://github.com/themactep/thingino-firmware/releases/download/firmware/thingino-personalcam.bin), or use `sysupgrade -p` for an in-place upgrade if you're already running Thingino.
+
+> [!NOTE]  
+> Seems like Personal introduced a new variant of the Personal Cam Pan, where the only change is a larger flash chip (a PY25Q256HB chip with 32MB instead of the original 16MB). This new variant is supported as of 11/feb/2026. For all intents and purposes, it's treated as if it were 16MB.
 
 ## Installation from stock firmware using the Test.tar mechanism
-Stock firmware has the backdoor that allows to run any code from a SD card using the Test.tar mechanism. To do so, it's possible to create your own Test.tar and upgrade firmware by just following the instrctions on the [t31-test-tar-upgrader](https://github.com/cocus/t31-test-tar-upgrader) repo.
-In short, clone that repository, and run `make`. Grab the resulting zip file and uncompress its contents to a previously-formatted SD card with FAT32.
+Stock firmware has the backdoor that allows to run any code from a SD card using the Test.tar mechanism.
+Follow PochoLab's instructions [on his repo](https://github.com/Pocho-Labs/thingino-firmware-personal).
+In short, grab the zip file for the camera model you have and uncompress its contents to a previously-formatted SD card with FAT32.
 
 Then, with the camera powered off, stick the SD card on it, and turn the camera on. Wait for a short while, until it reboots (you might see the camera rebooting when it starts moving). If it doesn't reboot in 10 minutes, reboot it manually (we have observed that some cameras enter a ROM mode rather than rebooting, so waiting for 10 minutes is a safe guess).
 
