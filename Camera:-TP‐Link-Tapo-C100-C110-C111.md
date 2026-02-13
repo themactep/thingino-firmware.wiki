@@ -23,7 +23,7 @@ This guide documents the process of flashing **Thingino firmware** onto a **TP-L
 > | Version        | Supported | Comments                                                                          |
 > | -------------- | --------- | --------                                                                          |
 > |v1.80           |     ❔    |                                                                                   |
-> |v2.26           |     ❔    |                                                                                   |
+> |v2.26           |     ❌   | Uses SigmaStar SSC333 SoC. Appears to be supported by OpenIPC [(1)](https://github.com/OpenIPC/builder/issues/2) [(2)](https://github.com/OpenIPC/builder/issues/33) |
 > |v2.60 (v2.20)   |     ❌   | Uses SigmaStar SSC333 SoC. Sticker on board show v2.2. Appears to be supported by OpenIPC [(1)](https://github.com/OpenIPC/builder/issues/2) [(2)](https://github.com/OpenIPC/builder/issues/33)                   |
 > |v3.0            |     ✅   | T23N, SC3336, WQ9001, 8MB                                                          |
 > |v3.60           |     ✅   | T23N, SC3336, WQ9001, 8MB. Missing UART resistors, require bridging resistor pads. |
