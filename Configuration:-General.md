@@ -29,26 +29,11 @@ Copy the file to an SD card, insert the card into your camera and reboot.
   - `o` - Output, Low
   - `i` or `I` - Input
 - `gpio_button` - GPIO pin for reset button
-- `gpio_led_r` - GPIO pin for red LED
-- `gpio_led_g` - GPIO pin for green LED
-- `gpio_led_b` - GPIO pin for blue LED
-- `gpio_led_y` - GPIO pin for yellow LED
-- `gpio_mmc_cd` - GPIO pin for MMC card detection
-- `gpio_mmc_power` - GPIO pin to control power to MMC
-- `gpio_usb_en` - GPIO pin to control power to USB 
-- `gpio_speaker` - GPIO pin to contol power to speaker
-
-#### Night Mode
-
-- `gpio_ircut` - GPIO pins for IRCUT driver, can be one or two pins, depending on drive type
-- `gpio_ir850` - GPIO pin for 850nm IR LEDs
-- `gpio_ir940` - GPIO pin for 940nm IR LEDs
-- `gpio_white` - GPIO pin for white light LEDs
-- `pwm_ch_ir850` - PWM Channel of 850nm IR LED
-- `pwm_ch_ir940` - PWM Channel of 940nm IR LED
-- `pwm_ch_white` - PWM Channel of white light LED
 
 #### Pan and tilt motors
+
+> [!NOTE]
+> DEPRECATED. The following parameters are moved to /etc/motors.json
 
 - `gpio_motor_en` - GPIO pin for enabling the motor controller
 - `gpio_motor_h` - GPIO pins for horizontal (pan) motors
@@ -58,6 +43,9 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 - `disable_homing` - Set to `true` to disable homing of motors on boot
 
 #### Wireless networking
+
+> [!NOTE]
+> DEPRECATED. The following parameters are either moved to /etc/thingino.json or set directly in `/etc/wpa_supplicant.conf`
 
 - `disable_wlan` - Disable WLAN
 - `gpio_wlan` - GPIO pin to control power to wireless card
@@ -70,14 +58,33 @@ Copy the file to an SD card, insert the card into your camera and reboot.
 #### Ethernet networking
 
 - `ethaddr` - MAC address for Ethernet interface
-- `disable_eth` - Disable Ethernet networking for faster boot on Wi-Fi only cameras
 
 #### Miscellaneous
 
-- `disable_streamer` - Disable video streamer
-- `disable_watchdog` - Disable system watchdog
 - `enable_updates` - Enable virtual partitions used for firmware upgrades
 - `debug` - Debug mode
+
+> [!NOTE]
+> DEPRECATED. The following parameters are moved to `/etc/thingino.json`
+
+- `gpio_led_r` - GPIO pin for red LED
+- `gpio_led_g` - GPIO pin for green LED
+- `gpio_led_b` - GPIO pin for blue LED
+- `gpio_led_y` - GPIO pin for yellow LED
+- `gpio_mmc_cd` - GPIO pin for MMC card detection
+- `gpio_mmc_power` - GPIO pin to control power to MMC
+- `gpio_usb_en` - GPIO pin to control power to USB 
+- `gpio_speaker` - GPIO pin to contol power to speaker
+- `gpio_ircut` - GPIO pins for IRCUT driver, can be one or two pins, depending on drive type
+- `gpio_ir850` - GPIO pin for 850nm IR LEDs
+- `gpio_ir940` - GPIO pin for 940nm IR LEDs
+- `gpio_white` - GPIO pin for white light LEDs
+- `pwm_ch_ir850` - PWM Channel of 850nm IR LED
+- `pwm_ch_ir940` - PWM Channel of 940nm IR LED
+- `pwm_ch_white` - PWM Channel of white light LED
+- `disable_eth` - Disable Ethernet networking for faster boot on Wi-Fi only cameras
+- `disable_streamer` - Disable video streamer
+- `disable_watchdog` - Disable system watchdog
 
 ### Configuring via SSH
 If your camera is already connected to a wireless network, you can access an SSH shell using the same credentials as the WebUI (`root` / whatever password you've set).
