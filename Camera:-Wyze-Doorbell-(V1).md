@@ -23,7 +23,7 @@ The Wyze Doorbell is easy to flash with Thingino without any disassembly needed.
 4. After these connections are made, validate the cloner device shows up under dmesg in Linux or Device Manager on Windows. Under Windows make sure the driver was found, and if not, click the device and update the driver using the included files. Also refer to [this video](https://www.youtube.com/watch?v=GqStXVXOPWg) for Windows.
 5. Unplug the camera temporarily. 
 6. Run & configure cloner for the correct SOC (likely T31X) and firmware file using the [setup guide](https://thingino.com/cloner)
-7. Click "Start" and plug the micro USB on the OTG adapter back into the doorbell
-8. Flashing should begin. If you receive an error, check to make sure you have chosen the correct SOC in cloner. The WVDB1 is almost always a T31X and be sure to grab the correct T31X Thingino firmware.
+7. Click "Start" and THEN plug the micro USB on the OTG adapter back into the doorbell
+8. Flashing should begin. If you receive an error, check to make sure you have chosen the correct SOC in cloner. The WVDB1 is almost always a T31X and be sure to grab the correct T31X Thingino firmware.   If the flash reaches 100% and keeps restarting flashing, wait until it gets to 100% complete and then click stop. (this is a result of having the auto restart set to True in the Cloner settings).
 9. If all goes well, cloner will finish and you can click "Stop" and you should see the "THINGINO-" config wifi network appear.
 
