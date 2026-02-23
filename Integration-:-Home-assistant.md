@@ -132,7 +132,7 @@ While enabling or disabling the Motion Guard service in Thingino is only possibl
 
 The URL is `http://[user]:[password]@[camera IP address]/x/json-motion.cgi?target=[target]&state=[true|false]`
 
-Where the target is one of: `email | ftp | mqtt | telegram | webhook | ntfy`
+Where the target is one of: `send2email | send2ftp | send2mqtt | send2telegram | send2webhook | send2ntfy | send2gphotos`
 
 See also the source in [json-motion.cgi](/themactep/thingino-firmware/blob/23564aa9d127cd6a794e4f7d7b559b7b459d3d7c/package/thingino-webui/files/www/x/json-motion.cgi)
 
