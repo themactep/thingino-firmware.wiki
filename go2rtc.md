@@ -33,5 +33,5 @@ webrtc:
 Omit setting any username and password for the api if you intend to use the HomeKit integration as it is otherwise broken right now
 
 ## Note:
-** will not work on cameras with 64mb memory
+** will not work on cameras with 64mb memory  
 ** If you are not seeing a go2rtc stream after starting, SSH to the CAM and verify the mount point in run.sh. Use vi to edit and save the file. (You will probably need to do some Google'ing to learn vi codes).
