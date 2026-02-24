@@ -6,7 +6,7 @@ Alternatively, if your camera supports an sdcard, you can run [go2rtc](https://g
 
 1. Format an sdcard with exfat
 1. Download go2rtc for mipsel at https://github.com/AlexxIT/go2rtc/releases and extract it to the sdcard.
-1. Create a file called `run.sh` and add the contents:
+1. Create a file called `run.sh` and add the contents below:
 ```
 #!/bin/sh
 /mnt/mmcblk0p1/go2rtc_linux_mipsel -c /mnt/mmcblk0p1/go2rtc.yaml -d
@@ -34,3 +34,4 @@ Omit setting any username and password for the api if you intend to use the Home
 
 ## Note:
 ** will not work on cameras with 64mb memory
+** If you are not seeing a go2rtc stream after starting, SSH to the CAM and verify the mount point in run.sh. Use vi to edit and save the file. (You will probably need to do some Google'ing to learn vi codes).
