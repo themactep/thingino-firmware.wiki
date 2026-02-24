@@ -9,6 +9,7 @@
 	1. [Hardware Identification](../wiki/Hardware-Identification)
 	1. [Ingenic USB Cloner](../wiki/Ingenic-USB-Cloner)
 		1. [OTG Booting](../wiki/Ingenic-USB-Cloner-%E2%80%90-Booting)
+	1. [PPSTRONG](../wiki/Working-with-PPSTRONG-cameras)
 	1. [Installation: General](../wiki/Installation:-General)
 	1. [Installation: No Tools Methods](../wiki/Installation:-No-Tool-Methods)
 	1. [Resources and Links](../wiki/Resources-and-Links)
