@@ -16,10 +16,25 @@ This upfront work is optional since the Thingino Configuration Portal could be u
 
 ### uenv.txt
 A file named uenv.txt is on the Fat32 SD Card of the camera to automatically connect to Wi-Fi.  Contents of the uenv.txt:
+
     wlan_ssid=nameofyournetwork
     wlan_pass=yourwirelessnetworkpass
 
+*Even though uenv.txt is used in this workflow, uenv.txt for wifi is obsolete.  It is  still supported but discouraged.  A full* wpa_supplicant.conf *file can be preconfigured with all parameters and copied to /etc/ on the camera, without writing to env.\**
+
 ### Configuration File
+
+#### Config File Option 1 (best practice)
+
+Use a .json file with override settings and run jct import to merge these changes into a config file.
+
+
+***
+ 
+#### Config File Option 2 (careful!)
+
+*Be careful with this method!  Each JCT SET command will cause the flash chip to be erased and written, decreasing the lifespan of the chip.*
+
 The configuration file will set the specific camera settings after the upgrade is complete.  This file is a shell script that is run after the firmware upgrade is complete.  The JCT SET command is used to modify Thingino settings such as FPS and pan/tilt home positions.  Take a look at this example file content and expand on it to fit your needs.  Check out all the settings that can be configured by investigating the .json Thingino configuration files in /etc.
 
     jct /etc/prudynt.json set stream0.fps 20
@@ -40,7 +55,7 @@ Use .sh as the extension for the filename.
 
 * Build updated firmware locally or download the latest file from thingino.com.  Verify it is the correct file for the target camera hardware.
 
-* Copy the firmware to the camera through an ssh session.  Note: if using scp to copy the file from Windows remember to use scp -O option (upper case oh).  scp -O <source> <destination> for example:
+* Copy the firmware to the camera through an ssh session.  Use scp -O option (upper case oh).  scp -O <source> <destination> for example:
 
         scp -O c:\CameraFirmware\firmware_filename.bin root@camera_ip:/tmp/
 
