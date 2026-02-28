@@ -28,9 +28,6 @@ A file named uenv.txt is on the Fat32 SD Card of the camera to automatically con
 
 Use a .json file with override settings and run jct import to merge these changes into a config file.
 
-
-***
- 
 #### Config File Option 2 (careful!)
 
 *Be careful with this method!  Each JCT SET command will cause the flash chip to be erased and written, decreasing the lifespan of the chip.*
