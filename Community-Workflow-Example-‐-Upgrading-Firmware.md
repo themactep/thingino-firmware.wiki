@@ -1,5 +1,7 @@
 # Full upgrade without leaving command line
 
+*This information assumes you have read and comprehend the [Updating Firmware](https://github.com/themactep/thingino-firmware/wiki/Updating-Firmware) wiki page.*
+
 Here is an example workflow for updating cameras that are already running Thingino firmware.  This process is entirely from the command line and performs a Full Update.  The Full Update removes any configuration and settings that you have set in your camera, and this workflow aims to simplify the process to restore those settings and configurations without needing to change each camera through the Web UI.  This example is for cameras that do not have internet access, but the same steps can be used whether the cameras have internet access or not.  SSH from a local pc is used to connect to the cameras from the command line.  Each camera has different settings (fps, pan/tilt home position, etc.) which are applied through the command line after the update.
 
 ***
