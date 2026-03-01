@@ -20,17 +20,33 @@ A file named uenv.txt is on the Fat32 SD Card of the camera to automatically con
     wlan_ssid=nameofyournetwork
     wlan_pass=yourwirelessnetworkpass
 
-*Even though uenv.txt is used in this workflow, uenv.txt for wifi is obsolete.  It is  still supported but discouraged.  A full* wpa_supplicant.conf *file can be preconfigured with all parameters and copied to /etc/ on the camera, without writing to env.\**
+*Even though uenv.txt is used in this workflow, uenv.txt for Wi-Fi is obsolete.  It is still supported but discouraged.  A full* wpa_supplicant.conf *file can be preconfigured with all parameters and copied to /etc/ on the camera, without writing to env.*
 
 ### Configuration File
 
 #### Config File Option 1 (best practice)
 
-Use a .json file with override settings and run jct import to merge these changes into a config file.
+This method uses json configuration files to configure the settings in Thingino.  The configuration files are stored as json files.  Thingino's built in jct import command is used to update the configuration files with your desired settings.  Here is an example of a shell script that builds json files in the /tmp directory on the camera, then imports them into the camera's running configuration.  As a final step it sets the timezone on the camera.
+
+    echo '{"stream0":{"fps": 15, "gop": 15},"stream1":{"fps": 5, "gop": 5}}' > /tmp/myprudynt.json
+    echo '{"motors":{"pos_0": "830,160"}}' > /tmp/mymotors.json
+    echo '{"webui":{"paranoid": true}}' > /tmp/mythingino.json
+    jct /etc/prudynt.json import /tmp/myprudynt.json
+    jct /etc/motors.json import /tmp/mymotors.json
+    jct /etc/thingino.json import /tmp/mythingino.json
+    tzselect -n Chicago
+
+Use .sh as the extension for the filename.
+
+To investigate the settings that can be configured, use the jct print command on the json configuration files within /etc.  To print the prudynt.json use the following command
+
+    jct /etc/prudynt.json print
+
+Check out the full jct capabilities in the [jct repo](https://github.com/themactep/jct)
 
 #### Config File Option 2 (careful!)
 
-*Be careful with this method!  Each JCT SET command will cause the flash chip to be erased and written, decreasing the lifespan of the chip.*
+*Be careful with this method!  Each JCT SET command will cause the flash chip to be erased and written, decreasing the lifespan of the chip.  Use option 1 if possibly by setting the configuration with jct import*
 
 The configuration file will set the specific camera settings after the upgrade is complete.  This file is a shell script that is run after the firmware upgrade is complete.  The JCT SET command is used to modify Thingino settings such as FPS and pan/tilt home positions.  Take a look at this example file content and expand on it to fit your needs.  Check out all the settings that can be configured by investigating the .json Thingino configuration files in /etc.
 
@@ -52,7 +68,7 @@ Use .sh as the extension for the filename.
 
 * Build updated firmware locally or download the latest file from thingino.com.  Verify it is the correct file for the target camera hardware.
 
-* Copy the firmware to the camera through an ssh session.  Use scp -O option (upper case oh).  scp -O <source> <destination> for example:
+* Copy the firmware to the camera through an ssh session.  Use scp -O option (upper case oh).  scp -O \<source\> \<destination\> for example:
 
         scp -O c:\CameraFirmware\firmware_filename.bin root@camera_ip:/tmp/
 
@@ -66,11 +82,12 @@ Use .sh as the extension for the filename.
 
 * From SSH, copy the configuration shell script to the camera and ensure it is executable with
 
-        chmod +x <shell_script_filename>.sh
+        scp -O c:\CameraConfigs\<shell_script_filename>.sh root@camera_ip:/tmp/
+        chmod +x /tmp/<shell_script_filename>.sh
 
 * Run the shell script from SSH.
 
-        <shell_script_filename>.sh
+        /tmp/<shell_script_filename>.sh
 
 * Reboot from SSH
 
@@ -80,7 +97,7 @@ Use .sh as the extension for the filename.
 
 In summary:
 - Obtain the appropriate firmware file and copy it to the camera
-- Run sysupgrade -x <filename>
+- Run sysupgrade -x \<filename\>
 - Configure Wi-Fi connection (this is automatic with uenv.txt on SD) and set root password
 - Copy a configuration script to the camera and run it
 - Reboot
