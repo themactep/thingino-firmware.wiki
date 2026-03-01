@@ -80,7 +80,7 @@ Use .sh as the extension for the filename.
 
 * SSH to the camera to set the root password.  you will be prompted to set the root password after logging in for the first time (default password is root).  *Note: If a person is not utilizing the uenv.txt to configure Wi-Fi, then use the Thingino Configuration Portal will for configuring Wi-Fi and the root password.*
 
-* From SSH, copy the configuration shell script to the camera and ensure it is executable with
+* From SSH, copy the configuration shell script to the camera and ensure it is executable.
 
         scp -O c:\CameraConfigs\<shell_script_filename>.sh root@camera_ip:/tmp/
         chmod +x /tmp/<shell_script_filename>.sh
@@ -89,7 +89,7 @@ Use .sh as the extension for the filename.
 
         /tmp/<shell_script_filename>.sh
 
-* Reboot from SSH
+* Reboot from SSH.
 
         reboot
 
