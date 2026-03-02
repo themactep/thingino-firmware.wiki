@@ -46,7 +46,7 @@ Check out the full jct capabilities in the [jct repo](https://github.com/themact
 
 #### Config File Option 2 (careful!)
 
-*Be careful with this method!  Each JCT SET command will cause the flash chip to be erased and written, decreasing the lifespan of the chip.  Use option 1 if possible*
+*Be careful with this method!  Each JCT SET command will cause the flash chip to be erased and written, decreasing the lifespan of the chip.  Use option 1 if possible.*
 
 The configuration file will set the specific camera settings after the upgrade is complete.  This file is a shell script that is run after the firmware upgrade is complete.  The JCT SET command is used to modify Thingino settings such as FPS and pan/tilt home positions.  Take a look at this example file content and expand on it to fit your needs.  Check out all the settings that can be configured by investigating the .json Thingino configuration files in /etc.
 
