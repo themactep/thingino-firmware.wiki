@@ -17,7 +17,7 @@ A "hard" brick is a device where the bootloader is missing or broken in such a w
 
 When the processor boots up, it looks at the flash chip for the signature of the bootloader. If found, it proceeds to boot it. Otherwise, it will move to the next boot option. In the case of a device where the bootloader's signature is found but the bootloader is otherwise broken, you need to trick it into moving to the next boot option by using a boot select toggle (not usually available on cameras!) or by using a glitch trick on the flash chip.
 
-The processor will try to boot from the SD card, and search for a bootloader written in raw format to a specific sector on the card. If the signature is not found there, it will go into USB boot mode. The majority of these devices use the only available USB port for wifi, but some do have USB data available via the power port. See [USB Cloner](wiki/Ingenic-USB-Cloner) for instructions on unbricking via USB.
+The processor will try to boot from the SD card, and search for a bootloader written in raw format to a specific sector on the card. If the signature is not found there, it will go into USB boot mode. The majority of these devices use the only available USB port for wifi, but some do have USB data available via the power port. See [USB Cloner](Ingenic-USB-Cloner) for instructions on unbricking via USB.
 
 For most users, the flash glitch trick is going to be the easiest option.
 
