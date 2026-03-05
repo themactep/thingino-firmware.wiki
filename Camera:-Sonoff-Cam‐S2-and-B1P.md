@@ -1,10 +1,11 @@
 Sonoff Cam-S2
-=============
+=============  
 https://sonoff.tech/product/security-cameras/cam-s2/
-Installation Video 
+Installation Video  
+https://www.youtube.com/watch?v=_9ZYJ1Lw7DU  
 
 Sonoff Cam-B1P
-=============
+=============  
 
 https://sonoff.tech/en-us/products/sonoff-cam-outdoor-smart-security-camera-cam-b1p
 Installation https://www.youtube.com/watch?v=6ZB_Z8tFD7Y
