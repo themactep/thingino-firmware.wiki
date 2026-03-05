@@ -18,7 +18,7 @@
 - [LaView L2](https://github.com/themactep/thingino-firmware/wiki/Camera:-LaView-L2)
 - [LongPlus X07](https://github.com/themactep/thingino-firmware/wiki/Camera:-LongPlus-X07)
 - [LSC 3215672](https://github.com/themactep/thingino-firmware/wiki/Camera:-LSC-3215672)
-- [Personalcam](https://github.com/themactep/thingino-firmware/wiki/Camera:-Personalcam)
+- [Personal Cam Pan/Cam2](https://github.com/themactep/thingino-firmware/wiki/Camera:-Personal-Cam-Pan-and-Cam-2)
 - [Wansview W6](https://github.com/themactep/thingino-firmware/wiki/Camera:-Wansview-W6)
 - [Wansview W7](https://github.com/themactep/thingino-firmware/wiki/Camera:-Wansview-W7)
 - [Wuuk Y0510](https://github.com/themactep/thingino-firmware/wiki/Camera:-Wuuk-Y0510)
