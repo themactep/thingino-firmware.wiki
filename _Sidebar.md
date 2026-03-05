@@ -54,7 +54,7 @@
 	1. [LongPlus X07](../wiki/Camera:-LongPlus-X07)
 	1. [LSC 3215672](../wiki/Camera:-LSC-3215672)
 	1. [Sannce I21AG](../wiki/Camera:-Sannce-I21AG)
-	1. [Sonoff Cam‐S2](..wiki/Camera:-Sonoff-Cam%E2%80%90S2)
+	1. [Sonoff Cam‐S2 and B1P](..wiki/Camera:-Sonoff-Cam‐S2-and-B1P)
 	1. [TP-Link Tapo C100/C110/C111](../wiki/Camera:-TP%E2%80%90Link-Tapo-C100-C110-C111)
 	1. [Wuuk Y0510](../wiki/Camera:-Wuuk-Y0510)
 	1. Xiaomi
