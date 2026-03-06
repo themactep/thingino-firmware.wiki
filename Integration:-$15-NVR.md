@@ -14,7 +14,7 @@ Hardware
 ![image](https://github.com/user-attachments/assets/ae686f6a-fefd-4e1c-960e-5f8a776327c4)
 ![image](https://github.com/user-attachments/assets/9ed067cb-ec63-4b49-9065-e61fbc1e8d48)
 
-### Installation
+### Lightnvr installation
 A fairly straightforward way to flash thingino/lightnvr is to use the builtin tftpdownload feature of the bootloader.
 
 The first step is to prepare the tftp server on another machine, download the thingino image (thingino-smart_nvr_a1n_eth.bin) from the GitHub repository https://github.com/themactep/thingino-firmware/releases and place it in the tftp server directory (for example /private/tftpboot on a Mac).
@@ -41,9 +41,9 @@ reset
 ```
 
 The second to last command will automatically download the image from your tftp server and then proceed to first erase the flash and then write the new firmware.
-With the reset command the board will reboot now with thingino.
+With the reset command the board will reboot now with thingino. You must have a fat32 harddrive installed for the nvr to work.
 
-Swapping ports
+Swapping ports...doesn't work with newer builds..
 -----
 If you prefer lighnvr to be the main webui as this is an NVR and not a camera you can easily swap ports with thingino.
 
@@ -74,7 +74,7 @@ Reboot and now the two webui should've swapped places.
 
 
 
-Usage
+Useage with factory firmware...
 -----
 
 Pair the NVR with a 2.5" SSD, add a 12V 2A power source, a mouse, and you have a fully working 
