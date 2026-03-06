@@ -74,7 +74,7 @@ Reboot and now the two webui should've swapped places.
 
 
 
-Useage with factory firmware...
+Usage with factory firmware...
 -----
 
 Pair the NVR with a 2.5" SSD, add a 12V 2A power source, a mouse, and you have a fully working 
