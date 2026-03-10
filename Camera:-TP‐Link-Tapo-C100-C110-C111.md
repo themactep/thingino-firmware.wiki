@@ -44,7 +44,7 @@ This guide documents the process of flashing **Thingino firmware** onto a **TP-L
 ## Part 1 — UART setup
 
 ### 1. Locate UART pads
-Open the camera and locate the UART test pads on the PCB (**TX, RX, GND**).  
+Open the camera ([disassembly guide](https://makerworld.com/en/models/157800-tapo-c110-focus-shim)) and locate the UART test pads on the PCB (**TX, RX, GND**).  
 Use a multimeter to confirm **GND**.
 
 ### 2. Missing resistors near UART pads (important)
