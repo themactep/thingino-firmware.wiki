@@ -14,7 +14,7 @@ This camera is fully supported by Thingino. Grab the latest release from [releas
 ## Installation
 
 You can follow along with the process at [this video](https://www.youtube.com/watch?v=SyJ05t_pgEQ) or proceed with written instructions. note that the instructions at the installer repository override any other source!
-1. Download [the Zip file from this repo](https://github.com/themactep/thingino-installers/raw/refs/heads/main/wyze-cam-2/)
+1. Download [the Zip file from this repo](https://github.com/wltechblog/thingino-installers/tree/refs/heads/main/wyze-cam-2)
 2. Use a SD card burner application like Rufus or Raspberry Pi Imager to write the image to an SD. Most will handle the zip file directly without needing to extract it manually.
 3. Insert the SD card into the Camera. 
 4. Press and Hold the SETUP button, and power on the camera.
