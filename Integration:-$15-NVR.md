@@ -14,67 +14,8 @@ Hardware
 ![image](https://github.com/user-attachments/assets/ae686f6a-fefd-4e1c-960e-5f8a776327c4)
 ![image](https://github.com/user-attachments/assets/9ed067cb-ec63-4b49-9065-e61fbc1e8d48)
 
-### Lightnvr installation
-A fairly straightforward way to flash thingino/lightnvr is to use the builtin tftpdownload feature of the bootloader.
 
-The first step is to prepare the tftp server on another machine, download the thingino image (thingino-smart_nvr_a1n_eth.bin) from the GitHub repository https://github.com/themactep/thingino-firmware/releases and place it in the tftp server directory (for example /private/tftpboot on a Mac).
-You can rename it to something shorter for convenience, for example autoupdate-full.bin.
-
-
-Once the tftp server is ready the next step is to establish a serial connection through the J3 header located between the DC power jack and the SATA power connector.
-The pinout starting from left (SATA power) to right (DC power in) is VCC (3.3V), TX, RX, GND. The VCC connection can be omitted and the serial adapter must be 3.3V.
-The parameters for the serial connection are 115200 8N1.
-
-Once the connection is established power the board and using CTRL-C interrupt the bootloader which will drop you to a isvp_a1# prompt.
-To prepare the bootloader to receive the image and then download it from your server these are the commands, mind that serverip and the other network parameters have to match your tftp server prepared earlier and network.
-
-If you want to preserve the stock firmware you have to make a backup before this procedure.
-
-```
-watchdog 0
-setenv ipaddr 192.168.1.10
-setenv netmask 255.255.255.0
-setenv gatewayip 192.168.1.1
-setenv serverip 192.168.1.254
-tftpdownload autoupdate-full.bin
-reset
-```
-
-The second to last command will automatically download the image from your tftp server and then proceed to first erase the flash and then write the new firmware.
-With the reset command the board will reboot now with thingino. You must have a fat32 harddrive installed for the nvr to work.
-
-Swapping ports...doesn't work with newer builds..
------
-If you prefer lighnvr to be the main webui as this is an NVR and not a camera you can easily swap ports with thingino.
-
-To put thingino on port 8080 edit /etc/init.d/S50httpd and change:
-
-```
-if [ -f "$PORTAL_MODE_FLAG" ]; then
-	DAEMON_ARGS="-f -c $PORTAL_CONF"
-else
-	DAEMON_ARGS="-f -c $HTTPD_CONF -r Authentication"
-fi
-```
-
-to
-
-```
-if [ -f "$PORTAL_MODE_FLAG" ]; then
-	DAEMON_ARGS="-p 8080 -f -c $PORTAL_CONF"
-else
-	DAEMON_ARGS="-p 8080 -f -c $HTTPD_CONF -r Authentication"
-fi
-```
-Note how we have now told the http daemon to use port (-p) 8080.
-
-To put lightnvr on port 80 edit /etc/lightnvr/lightnvr.ini and under [web] change port = 8080 to port = 80.
-
-Reboot and now the two webui should've swapped places.
-
-
-
-Usage with factory firmware...
+Using the factory firmware...
 -----
 
 Pair the NVR with a 2.5" SSD, add a 12V 2A power source, a mouse, and you have a fully working 
@@ -138,4 +79,67 @@ newer board/port layout: <https://www.printables.com/model/1148794-ingenic-a1-nv
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/bf639f4b-febf-4d0a-b042-c191c088aaa0" />
 
 legacy board/port layout: <https://www.printables.com/model/1094266-ingenic-a1-nvr-case>
+
+### Lightnvr installation
+---Note: lightnvr does not work well on this device, if you chose to do this make sure to back up the factory firmware. Thingino does run well however and allows you to use this device as a dependable GO2RTC restreamer if you chose to go this route (no harddrive required).
+
+A fairly straightforward way to flash thingino/lightnvr is to use the builtin tftpdownload feature of the bootloader.
+
+The first step is to prepare the tftp server on another machine, download the thingino image (thingino-smart_nvr_a1n_eth.bin) from the GitHub repository https://github.com/themactep/thingino-firmware/releases and place it in the tftp server directory (for example /private/tftpboot on a Mac).
+You can rename it to something shorter for convenience, for example autoupdate-full.bin.
+
+
+Once the tftp server is ready the next step is to establish a serial connection through the J3 header located between the DC power jack and the SATA power connector.
+The pinout starting from left (SATA power) to right (DC power in) is VCC (3.3V), TX, RX, GND. The VCC connection can be omitted and the serial adapter must be 3.3V.
+The parameters for the serial connection are 115200 8N1.
+
+Once the connection is established power the board and using CTRL-C interrupt the bootloader which will drop you to a isvp_a1# prompt.
+To prepare the bootloader to receive the image and then download it from your server these are the commands, mind that serverip and the other network parameters have to match your tftp server prepared earlier and network.
+
+If you want to preserve the stock firmware you have to make a backup before this procedure.
+
+```
+watchdog 0
+setenv ipaddr 192.168.1.10
+setenv netmask 255.255.255.0
+setenv gatewayip 192.168.1.1
+setenv serverip 192.168.1.254
+tftpdownload autoupdate-full.bin
+reset
+```
+
+The second to last command will automatically download the image from your tftp server and then proceed to first erase the flash and then write the new firmware.
+With the reset command the board will reboot now with thingino. You must have a fat32 harddrive installed for the nvr to work.
+
+Swapping ports
+-----
+*this doesn't work on newer builds
+
+If you prefer lighnvr to be the main webui as this is an NVR and not a camera you can easily swap ports with thingino.
+
+To put thingino on port 8080 edit /etc/init.d/S50httpd and change:
+
+```
+if [ -f "$PORTAL_MODE_FLAG" ]; then
+	DAEMON_ARGS="-f -c $PORTAL_CONF"
+else
+	DAEMON_ARGS="-f -c $HTTPD_CONF -r Authentication"
+fi
+```
+
+to
+
+```
+if [ -f "$PORTAL_MODE_FLAG" ]; then
+	DAEMON_ARGS="-p 8080 -f -c $PORTAL_CONF"
+else
+	DAEMON_ARGS="-p 8080 -f -c $HTTPD_CONF -r Authentication"
+fi
+```
+Note how we have now told the http daemon to use port (-p) 8080.
+
+To put lightnvr on port 80 edit /etc/lightnvr/lightnvr.ini and under [web] change port = 8080 to port = 80.
+
+Reboot and now the two webui should've swapped places.
+
 
