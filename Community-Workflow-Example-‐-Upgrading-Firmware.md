@@ -24,13 +24,15 @@ Here is an example of a runonce.sh
     jct /etc/motors.json import /tmp/mymotors.json
     jct /etc/thingino.json import /tmp/mythingino.json
     tzselect -n Chicago
+    reboot
 
 What exactly is this doing?  The configuration files on the camera are stored as .json files, typically in the /etc directory.  Thingino's built in jct import command is being utilized to update the .json configuration files.  
  
 * The wlan configure line sets the WiFi SSID and password.  Replace MyWiFiSSID and MyWiFiPassword with your specific WiFi values.  Match the case exactly for both SSID and Password.  
 * The lines staring with ```echo``` are building temporary .json files in the camera's /tmp directory.  These temporary .json files contain the desired settings for the camera.
 * The temporary .json files are then imported and merged into the camera's respective configuration files with the jct import command.
-* As a final step the time zone on the camera is set.
+* The time zone on the camera is set.
+* The camera is rebooted.  This is optional, but may ensure the time zone is applied properly.
 
 
 To investigate camera settings that can be configured, use the jct print command.  For example, to print the prudynt.json file use the following command
