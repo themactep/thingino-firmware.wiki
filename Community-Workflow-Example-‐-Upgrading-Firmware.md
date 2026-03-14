@@ -55,7 +55,7 @@ Check out the full jct capabilities in the [jct repo](https://github.com/themact
 
 * Remove the runonce.done file from the SD Card if it exists.  This file prevents the runonce.sh from executing on boot.  The mount point of the SD Card may vary.  If your SD Card is mounted at mmcblk0p1 the file can be removed with:
 
-        rm /mnt/mmcblk0p1/runconce.done
+        rm /mnt/mmcblk0p1/runonce.done
 
 * Upgrade the camera from ssh with the firmware file.  Use offline mode for sysupgrade (the -x option) if the camera does not have internet.
 
