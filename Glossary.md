@@ -97,6 +97,7 @@
 - ICR - Infrared Cutfilter Removal
 - Immortal - Ingenic Zeratul T20 Platform code name
 - IMP - Ingenic Media Platform
+- INNO PHY - Innosilicon DDR IP PHY
 - IP - Internet Protocol
 - IPC - IP Camera
 - IR - Infrared
