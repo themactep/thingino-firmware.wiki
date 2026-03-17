@@ -25,7 +25,7 @@ parameter4=
 Insert the card and reboot the camera. New values will be imported into the bootloader environment, adding to or overwriting existing parameters in it. Values without a definition will be unset (removed) from the bootloader environment.
 
 #### `uEnv.txt` Parameter References:
-~~* [WiFi Setup](https://github.com/themactep/thingino-firmware/wiki/Configuration:-Wi%E2%80%90Fi-Access#wifi-setup-via-sd-card)~~
+~~* [WiFi Setup](https://github.com/themactep/thingino-firmware/wiki/Configuration:-Wi%E2%80%90Fi-Access#wifi-setup-via-sd-card)~~ 
 Configuring WiFi using uenv.txt method is deprecated as of recent (i.e. 2026-03-*) firmware builds, use run.sh/runonce.sh scripts to provision WiFi on your camera.
 
 ### Running scripts from an SD card
