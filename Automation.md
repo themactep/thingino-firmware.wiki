@@ -25,7 +25,8 @@ parameter4=
 Insert the card and reboot the camera. New values will be imported into the bootloader environment, adding to or overwriting existing parameters in it. Values without a definition will be unset (removed) from the bootloader environment.
 
 #### `uEnv.txt` Parameter References:
-* [WiFi Setup](https://github.com/themactep/thingino-firmware/wiki/Configuration:-Wi%E2%80%90Fi-Access#wifi-setup-via-sd-card)
+~~* [WiFi Setup](https://github.com/themactep/thingino-firmware/wiki/Configuration:-Wi%E2%80%90Fi-Access#wifi-setup-via-sd-card)~~
+Configuring WiFi using uenv.txt method is deprecated as of recent (i.e. 2026-03-*) firmware builds, use run.sh/runonce.sh scripts to provision WiFi on your camera.
 
 ### Running scripts from an SD card
 
@@ -33,6 +34,9 @@ Thingino recognizes two shell script names on an SD card that are executed on bo
 
 - `run.sh` will be executed every time the system boots, as long as it is found on the card.
 - `runonce.sh` is executed the first time it's found, then a stop file `runonce.done` is created to prevent consecutive executions. Delete this stop file if you need to run the `runonce.sh` script again.
+
+Example:
+* [Configuring camera using runonce.sh script](../wiki/Configuring-camera-using-runonce.sh-script)
 
 ### With Ansible Automation
 
