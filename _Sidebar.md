@@ -17,7 +17,6 @@
 	1. [Troubleshooting](../wiki/Troubleshooting)
 	1. [UART Connection](../wiki/UART-Connection)
 	1. [Updating Firmware](../wiki/Updating-Firmware)
-		1. [Community Workflow Example](../wiki/Updating-Firmware-Community-Workflow-Example)
 	1. [Unbricking](../wiki/Unbricking)
 	1. [Web UI](../wiki/Web-UI)
 1. [Supported Cameras](../wiki/Supported-Cameras)
@@ -65,6 +64,7 @@
 1. Configuration
 	1. [Administration](../wiki/Administration)
 	1. [Automation](../wiki/Automation)
+		1. [Community Workflow Example](../wiki/Configuring-camera-using-runonce.sh-script)
 	1. [Cron jobs](../wiki/Cron-jobs)
 	1. [General](../wiki/Configuration:-General)
 	1. [LED Indicators](../wiki/LED-Indicators)
