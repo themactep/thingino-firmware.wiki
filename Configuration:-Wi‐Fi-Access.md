@@ -68,13 +68,13 @@ Follow the prompts and then reboot the camera afterwards.
 ~~Create an `uenv.txt` file on a blank FAT formatted SD card with the following content~~
 
 ```
-wlan_ssid=nameofyournetwork
-wlan_pass=yourwirelessnetworkpass
+~~wlan_ssid=nameofyournetwork
+wlan_pass=yourwirelessnetworkpass~~
 ```
 
-~~Reboot the camera with the card inserted. The information provided will be added to the environment and reused to log on to the wireless network.
+~~Reboot the camera with the card inserted. The information provided will be added to the environment and reused to log on to the wireless network.~~
 
-If you have an existing Thingino camera set up and connected to your preferred wireless network, you can run `fw_printenv wlan_ssid` and `fw_printenv wlan_pass` via SSH to get the appropriate values. ~~
+~~If you have an existing Thingino camera set up and connected to your preferred wireless network, you can run `fw_printenv wlan_ssid` and `fw_printenv wlan_pass` via SSH to get the appropriate values. ~~
 
 Configuring WiFi using uenv.txt method is deprecated as of recent (i.e. 2026-03-*) firmware builds, use [run.sh/runonce.sh scripts](../wiki/Automation#running-scripts-from-an-sd-card) to provision WiFi on your camera.
 
