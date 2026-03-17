@@ -68,8 +68,8 @@ Follow the prompts and then reboot the camera afterwards.
 ~~Create an `uenv.txt` file on a blank FAT formatted SD card with the following content~~
 
 ```
-~~wlan_ssid=nameofyournetwork~~
-~~wlan_pass=yourwirelessnetworkpass~~
+wlan_ssid=nameofyournetwork
+wlan_pass=yourwirelessnetworkpass
 ```
 
 ~~Reboot the camera with the card inserted. The information provided will be added to the environment and reused to log on to the wireless network.~~
