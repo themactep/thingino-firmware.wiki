@@ -64,7 +64,7 @@
 1. Configuration
 	1. [Administration](../wiki/Administration)
 	1. [Automation](../wiki/Automation)
-		1. [Example](../wiki/Configuring-camera-using-runonce.sh-script)
+		1. [Configuring camera using runonce.sh script](../wiki/Configuring-camera-using-runonce.sh-script)
 	1. [Cron jobs](../wiki/Cron-jobs)
 	1. [General](../wiki/Configuration:-General)
 	1. [LED Indicators](../wiki/LED-Indicators)
