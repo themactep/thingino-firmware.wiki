@@ -48,9 +48,11 @@ NOTE: If `sudo dmesg -w` doesn't show anything OR the camera starts doing the me
 9. Once the reading is done, close the cloner firmware
 10. Find a directory in the form "0_Firmware_Root"
 11. `cd 0_Firmware_Root`
-12. Make sure each of the `.bin` files is 1 MB in size
+12. Make sure each of the `.bin` files is 1 MB (exactly 1024 KB) in size
 13. Run `sudo ./combine.sh`, or if you don't prefer to run this with sudo, change the permissions of the directory
 14. The backup file has a name `fw_backup_full_combined.bin`
+
+Note: Backups made via Windows cloner app are known to be corrupted (with files above 1024 KB). This backup will not be able to be restored. Please use Linux cloner app to remediate.
 
 ## Installing new firmware to the camera
 
