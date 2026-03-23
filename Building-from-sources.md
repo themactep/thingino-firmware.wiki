@@ -1,16 +1,17 @@
 ## Prerequisites
 
-To successfully compile the firmware, you need a modern Linux distribution equipped with up-to-date system libraries and tools. Specifically:
+To successfully compile the firmware natively, you need a modern Linux distribution equipped with up-to-date system libraries and tools. Most users should use our [containerized builder](https://github.com/themactep/thingino-firmware/wiki/Development#containers) which uses Podman or Docker to allow building on any system supported by them. If you have issues with native compilation, please use the container process instead of asking for help.
+
 
 > [!IMPORTANT]  
-> Building is currently supported only on **x86_64** platforms. Attempting to build on RISC-V or ARM64 hosts will result in failure.
+> Building is currently supported only on **x86_64** and **ARM64** platforms. 
 
 - **Required Distribution**: Recent versions of Debian or Ubuntu, are recommended.
 - **Essential Libraries and Tools**:
   - **glibc 2.31 or newer**: Ensure your system's C library is up-to-date to avoid compatibility issues.
   - **GNU awk**: Required for processing scripts during the build.
 
-If you are using an older operating system or prefer not to install additional packages on your existing system, consider using **Podman**, **Docker** or **LXC** containers. These provide a clean and isolated environment, ideal for ensuring compatibility and replicability of the build process.
+A few of our dependencies have version requirements which may not be easily met with your package manager. Again, consider using our containerized builder.
 
 For detailed instructions on setting up and using containers to compile firmware, visit our [Container Development page](https://github.com/themactep/thingino-firmware/wiki/Development#containers).
 
