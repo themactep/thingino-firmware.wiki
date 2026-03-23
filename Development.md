@@ -116,34 +116,34 @@ Up to date Toolchains releases are always available on the [releases](https://gi
 ## Containers
 
 ### Overview
-Are you interested in building or developing with Thingino but concerned about cluttering your system with additional software or needing to upgrade your operating system? Container technologies provide a streamlined solution to maintain a clean and efficient workspace. Whether you're building firmware or developing extensively, containers like Docker and LXC offer isolated environments tailored to your needs.
+Are you interested in building or developing with Thingino but concerned about cluttering your system with additional software or needing to upgrade your operating system? Container technologies provide a streamlined solution to maintain a clean and efficient workspace. Whether you're building firmware or developing extensively, containers like Podman, Docker and LXC offer isolated environments tailored to your needs.
 
-### Docker for Firmware Building
-**Docker** provides a lightweight environment ideal for users focusing on firmware compilation without altering their system setup. It offers:
+### Podman/Docker for Firmware Building
+**Podman** and **Docker** provide a lightweight environment ideal for users focusing on firmware compilation without altering their system setup. It offers:
 - A Debian-based container that ensures consistency across different systems.
 - Minimal setup time with immediate readiness for firmware configuration.
 - A simple interface to facilitate the build process.
 
 ### LXC for Comprehensive Development
-For a more in-depth development experience, **LXC (Linux Containers)** offers a robust environment:
-- Closer-to-metal operations that provide enhanced control over the workspace.
-- Traditional VM-like behavior suitable for detailed testing and debugging.
-- Provides an environment that can handle not only firmware compilation but also detailed testing and debugging.
-- An ideal choice for developers requiring a full Debian system setup.
+For a more in-depth development experience, **LXC (Linux Containers)** offers a robust environment as well.
 
 Both technologies ensure that your development does not interfere with your primary system, enhancing both security and efficiency.
 
 ### Quick Start Guides
 
-#### Docker Setup
-To start with Docker, clone the Docker environment repository and run the setup script:
+NOTE; On Linux systems, we will attempt to detect podman or docker. if neither is installed, we will attempt to install podman, and fall back to attempting to install docker. if you have a preference, install your preferred one first.
+
+#### Podman/Docker Setup
+The podman/docker build is included in the main repository. Instead of using `make`, you simply run `./docker-build.sh` with similar arguments and variables set.
+Example:
 ```bash
-git clone https://github.com/themactep/docker-worker.git ~/docker-worker
-cd ~/docker-worker
-./run.sh thingino
+CAMERA=wyze_cam3_t31x_gc2053_rtl8189ftv ./docker-build.sh cleanbuild
 ```
 
+run `./docker-build.sh -h` for full usage instructions.
+
 #### LXC Setup
+The LXC documentation is longer not because it's better documented, but because it's more involved. podman/docker is easier/faster to get started with, but some folks prefer LXC.
 LXC provides a Debian-like experience and is straightforward for users familiar with Debian systems. Here’s how to set it up:
 ```bash
 git clone https://github.com/gtxaspec/thingino-lxc && cd thingino-lxc
