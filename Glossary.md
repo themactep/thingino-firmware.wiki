@@ -197,7 +197,7 @@
 - TCU - Timer/Counter Unit
 - Temper - Temporal noise reduction
 - TFTP - Trivial File Transfer Protocol
-- Tiziano - Ingenic's ISP (Image Signal Processor)
+- Tiziano - Ingenic's ISP (Image Signal Processor) technology
 - TOPS - TeraOperations Per Second
 - TPL - Tertiary Program Loader
 - TPM - Trusted Platform Module
