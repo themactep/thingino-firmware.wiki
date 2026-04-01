@@ -78,6 +78,7 @@
 
 ### G
 
+- Gekko - Ingenic's next-gen AI enhanced ISP
 - GPU - Graphics Processing Unit
 
 ### H
