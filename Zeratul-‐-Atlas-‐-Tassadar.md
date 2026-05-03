@@ -6,7 +6,7 @@ The Ingenic Zeratul, Atlas, and Tassadar platforms are a series of System-on-Chi
 - **Extended Battery Life**: Power management design allows devices to operate for 6+ months on battery power / solar panels
 - **Remote Access**: Always-available remote viewing capabilities
 - **Power Management**: Uses external micro-controllers for sophisticated power management
-- **Fast Start**: Achieve sub 300 TTFF (time to first frame) cold start time
+- **Fast Start**: Achieve sub 300ms TTFF (time to first frame) cold start time
 
 ## Hardware Architecture
 
