@@ -58,7 +58,7 @@ The most reliable way to identify an image sensor is to get that information fro
 [    8.990483] chip found @ 0x30 (i2c0) is not an sc2336 chip.
 ```
 
-If you have Thingino on your camera and it is connected to the internet, run sensor-info in its shell. This command will download an app from GitHub and scan your hardware to find an image sensor signature match.
+If you have Thingino on your camera and it is connected to the internet, run `sensor-info` in its shell. This command will download an app from GitHub and scan your hardware to find an image sensor signature match.
 
 
 ... to be continued
