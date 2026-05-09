@@ -53,9 +53,11 @@ It's almost impossible to identify an image sensor just by looking at it, unless
 The most reliable way to identify an image sensor is to get that information from the stock firmware. If you have a UART connection, check the boot log. In many cases, the image sensor will be identified during runtime and published in the boot log.
 
 ```
-[    8.989893] -----sensor_detect: 603 ret = 0, v = 0xcb
-[    8.990469] -----sensor_detect: 614 ret = 0, v = 0x5c
-[    8.990483] chip found @ 0x30 (i2c0) is not an sc2336 chip.
+[   95.769736] -----sensor_detect: 1384 ret = 0, v = 0x0f
+[   95.770281] -----sensor_detect: 1393 ret = 0, v = 0x23
+[   95.770291] jxf23 chip found @ 0x40 (i2c0)
+[   95.770296] sensor driver version H20200408a
+[   96.404902] jxf23 stream on
 ```
 
 If you have Thingino on your camera and it is connected to the internet, run `sensor-info` in its shell. This command will download an app from GitHub and scan your hardware to find an image sensor signature match.
