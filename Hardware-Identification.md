@@ -44,4 +44,21 @@ Usually the UART has three contacts labeled G (GND), T (TX), R (RX). Sometimes t
 
 ![image](https://github.com/themactep/thingino-firmware/assets/37488/33f838d8-b4f1-4a5d-9bef-c02ffa2f2853)
 
+### Image Sensor
+
+![image](https://github.com/user-attachments/assets/b105875f-4c40-4fa8-98e0-a3b62c33f6fb)
+
+It's almost impossible to identify an image sensor just by looking at it, unless you're a hardcore hardware engineer with years of experience in the field.
+
+The most reliable way to identify an image sensor is to get that information from the stock firmware. If you have a UART connection, check the boot log. In many cases, the image sensor will be identified during runtime and published in the boot log.
+
+```
+[    8.989893] -----sensor_detect: 603 ret = 0, v = 0xcb
+[    8.990469] -----sensor_detect: 614 ret = 0, v = 0x5c
+[    8.990483] chip found @ 0x30 (i2c0) is not an sc2336 chip.
+```
+
+If you have Thingino on your camera and it is connected to the internet, run sensor-info in its shell. This command will download an app from GitHub and scan your hardware to find an image sensor signature match.
+
+
 ... to be continued
