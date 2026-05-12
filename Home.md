@@ -8,7 +8,7 @@ Instead, we build a firmware which is nicely tailored to the targeted hardware, 
 
 Thingino is young but develops fast. You should expect frequent updates, exciting new features, and occasional breaking changes.
 
-Thingino uses a custom version of [prudynt][1] as a go-to streamer while working on its own fully open modular solution - [Raptor][2].
+Thingino is transitioning from [prudynt][1] to [Raptor][2], its own fully open modular streaming system. Raptor will be the default streamer in an upcoming release, and prudynt is being deprecated.
 
 For more details on our project philosophy, please see the [Project Philosophy](https://github.com/themactep/thingino-firmware/wiki/Project-Philosophy) page.
 
