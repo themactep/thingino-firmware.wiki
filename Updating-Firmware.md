@@ -137,6 +137,8 @@ Run `gestalt` and select a correct camera configuration fomr the list, then run 
 
 ### Troubleshooting
 
+#### Not enough free space
+
 Cameras like Xiaomi MJSXJ03HL with low-end SoC, large sensor resolution, and large flash memory (16MB) can have issues trying to install an update:
 
 ```
@@ -164,3 +166,20 @@ Then do the upgrade and reset the memory mapping back if needed (not needed with
 ```
 fw_setenv osmem 32M@0x0; fw_setenv rmem 32M@0x2000000; reboot
 ```
+
+#### Flashed master branch and cannot revert to stable
+
+If you have flashed master recently then you have a new U-Boot which no longer supports flashing via SD-card and other traditional methods. To get back to stable, first build the stable branch for your device.
+
+Then locate `images/u-boot-lzo-with-spl.bin` and copy the stable branch version of this file to the camera: 
+
+```
+scp -O output/images/u-boot-lzo-with-spl.bin` root@<IP>:/tmp/
+```
+
+Now, carefully, enter the command to flash U-Boot back to the stable version:
+```
+flashcp -v /tmp/u-boot-lzo-with-spl.bin /dev/mtd0
+```
+
+Reboot and you will be able to flash a stable build using the `autoupdate-full.bin` method via SDcard.
