@@ -174,7 +174,7 @@ If you have flashed master recently then you have a new U-Boot which no longer s
 Then locate `images/u-boot-lzo-with-spl.bin` and copy the stable branch version of this file to the camera: 
 
 ```
-scp -O output/images/u-boot-lzo-with-spl.bin` root@<IP>:/tmp/
+scp -O output/images/u-boot-lzo-with-spl.bin root@<IP>:/tmp/
 ```
 
 Now, carefully, enter the command to flash U-Boot back to the stable version:
