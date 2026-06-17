@@ -86,7 +86,25 @@ To enter failsafe mode, users must connect to the device through a UART interfac
 By pressing 'f' within this window, the boot process is halted, and the user is granted access to a minimal emergency shell. This shell can be used to perform troubleshooting tasks, modify system configurations, or recover from errors that prevent the system from booting correctly. If the failsafe mode is not invoked within the given timeframe, the system proceeds to boot normally. This feature is crucial for enabling system accessibility during scenarios where the system may not be operating properly during a normal boot.
 
 ### Collecting logs from thingino:
+
 `thingino-diag`
+
+Upload diagnostics to the server (stored for 1 week):
+```sh
+thingino-diag -u
+```
+
+Upload and get a JSON response with the link:
+```sh
+thingino-diag -j
+```
+
+Force upload without the confirmation prompt:
+```sh
+thingino-diag -f -u
+```
+
+Uploaded diagnostics are sent to `tb.thingino.com` and stored for 1 week. The log may contain sensitive information — please review it before sharing.
 
 ### Collecting logs from prudynt:
 You need to stop prudynt as a daemon and run it in foreground in console. Logging will go directly to the console. Level of logging is set in /etc/prudynt.cfg.  

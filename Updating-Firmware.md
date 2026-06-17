@@ -103,6 +103,13 @@ The `sysupgrade` script automatically downloads the latest precompiled build for
 >```
 > then run `sysupgrade -f` as usual.
 
+> [!IMPORTANT]
+> If `sysupgrade` fails with a message about upgrade partitions, you need to enable updates first:
+> ```sh
+> fw_setenv enable_updates true
+> ```
+> Then **reboot the camera** and run `sysupgrade` again. This only needs to be done once.
+
 ### From the Web Interface
 
 Head to the "Tools > Flash Operations" within the web interface.

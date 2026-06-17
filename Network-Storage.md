@@ -25,7 +25,11 @@ mount -t nfs -o nolock 192.168.1.1:/mnt/share /mnt/nfs
 - The NFS server must have the share properly exported. On a Linux server use `# exportfs -rav` after adding your shares to `/etc/exports`
 - Network connectivity must be established between server and device
 - Thingino supports nfs `v2` and `v3`, not v4
-- Make the mount persistent by adding your mount command (above) to /etc/rc.local instead of /etc/fstab
+- Make the mount persistent by setting the NFS share path with:
+```bash
+jct /etc/thingino.json set nfs_share "<server_ip>:<remote_path>"
+```
+This is automatically mounted at `/mnt/nfs` on boot by the `S43mounts` init script.
 
 # SMB (CIFS)
 
