@@ -140,7 +140,7 @@ Example:
 CAMERA=wyze_cam3_t31x_gc2053_rtl8189ftv ./docker-build.sh cleanbuild
 ```
 
-run `./build-conainer.sh help` for full usage instructions.
+run `./build-container.sh help` for full usage instructions.
 
 #### LXC Setup
 The LXC documentation is longer not because it's better documented, but because it's more involved. podman/docker is easier/faster to get started with, but some folks prefer LXC.
