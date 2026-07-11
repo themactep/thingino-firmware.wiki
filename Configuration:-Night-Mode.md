@@ -43,7 +43,18 @@ The camera can have several illumination groups: IR LEDs of different wavelength
 
 ![image](https://github.com/user-attachments/assets/7728342d-f895-495b-807c-c25bc0dfd06e)
 
-`irled` controls the infrared illumination (IR LED) by setting a corresponding GPIO pin to a high or low state. Different cameras can have different schematics, and the LED can be activated either in high pin state or in low pin state. The correct control variant can be set in the form above with the `active low` checkbox for pins that activate the lighting in low state. If you want the lighting group to be active on boot, check the `lit on boot` checkbox and save the form.
+The `light` utility controls the infrared illumination (IR LED) and other lighting groups by setting corresponding GPIO pins to a high or low state.
+
+Usage:
+
+```
+/sbin/light <type> <mode> [pin#]
+```
+
+Where type is one of: `ir`, `ir850`, `ir940`, `white`, `flood`
+And mode is one of: `on`, `off`, `toggle`, `read`, `gpio`
+
+Different cameras can have different schematics, and the LED can be activated either in high pin state or in low pin state. The correct control variant can be set in the form above with the `active low` checkbox for pins that activate the lighting in low state. If you want the lighting group to be active on boot, check the `lit on boot` checkbox and save the form.
 
 To disable a lighting group, clear the pin value of the group and save the form.
 
@@ -105,7 +116,7 @@ Run `color on` to switch the camera to full color mode and `color off` to monoch
 
 ### Image in my preview appears pink-ish
 
-Your IRCUT filter maybe controlled in reverse. To check the camera's IRCUT mode. Point the camera at a reflective surface. Run `ircut on; irled on` in the console. You should see slightly visible IR LEDs on the camera.
+Your IRCUT filter maybe controlled in reverse. To check the camera's IRCUT mode. Point the camera at a reflective surface. Run `ircut on; light ir on` in the console. You should see slightly visible IR LEDs on the camera.
 
 ![image](https://github.com/themactep/thingino-firmware/assets/37488/eb0baeac-d882-4029-85f8-e633354e5ea8)
 
