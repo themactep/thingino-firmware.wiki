@@ -3,8 +3,12 @@
 
 2K Security Camera Outdoor/Home, 360°Pan-Tilt View 2.4G WiFi Security Camera, IP66 rating, 16MB flash-memory
 
+Also seen listed as Aosu CL5 / Dekco DCL5; these appear to be rebranded versions of identical hardware.
+
 ### Disassembly
-There are four Phillips screws accessible from the backside of the ball. Remove the four screws and it will fall apart in your hands.
+There are four Phillips screws recessed in the back, bottom of the camera bulb. Remove the four screws and the two halves of the bulb shell will come apart to reveal the PCB.
+
+The serial (UART) pins are clearly marked, to the top-left side of the Ingenic chip.
 
 ### T23 Version
 As of July 2025, Amazon is shipping the T23N version with the MOBCSI Q35343U100 WiFi module.  The firmware is currently under development.

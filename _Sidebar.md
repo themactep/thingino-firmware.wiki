@@ -26,7 +26,6 @@
 	1. [AliExpress LTIA‐37FJZ (Vanhua Z55 module)](../wiki/Camera:-AliExpress-LTIA‐37FJZ-(Vanhua-Z55-module))
 	1. [AOQEE C1](../wiki/Camera:-AOQEE-C1)
 	1. [Aosu C5L](../wiki/Camera:-Aosu_C5L)
-		1. [Aosu/Dekco CL5 (DCL5)](../wiki/Aosu-Dekco-CL5-(DCL5))
 	1. Cinnado
 		1. [Cinnado D1 2K](../wiki/Installation:-No-Tool-Methods)
 		1. [Cinnado D1 3K](../wiki/Camera:-Cinnado-D1-3K)
