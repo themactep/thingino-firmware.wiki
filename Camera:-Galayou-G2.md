@@ -165,7 +165,7 @@ SF: 8388608 bytes @ 0x0 Written: OK
 
 Now type `reset` and the device should reboot into Thingino.
 
-You'll see it reboot twice before going into portal mode; see [[instructions here|Configuring-Wi‐Fi-Access#captive-portal]].
+You'll see it reboot twice before going into portal mode; see [[instructions here|Configuration:-Wi‐Fi-Access#captive-portal]].
 Set it up via the portal.
 
 Then, your Thingino should be on your network. If your router respects DHCP requested IP addresses, and if `192.168.1.10` is unused in your network, it might be there. If not, get the IP address either from your router or log in as root and check `ip a`.

@@ -57,5 +57,5 @@ Follow along with this video to unbrick your W7 or Y4: https://www.youtube.com/w
 
 
 [josh]: https://github.com/wltechblog/thingino-installers
-[wifi]: https://github.com/themactep/thingino-firmware/wiki/Configuring-Wi%E2%80%90Fi-Access
+[wifi]: https://github.com/themactep/thingino-firmware/wiki/Configuration:-Wi%E2%80%90Fi-Access
 [thingino]: https://github.com/themactep/thingino-firmware

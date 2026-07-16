@@ -28,7 +28,7 @@ First, download the appropriate firmware image for the processor model you ident
 
 Now, rename the firmware file to v4_all.bin and place it on the SD card.
 
-Eject the card, put it in the camera, turn it on and wait two minutes, then follow the [[Wifi Portal Setup Process|Configuring-Wi‐Fi-Access#captive-portal]].
+Eject the card, put it in the camera, turn it on and wait two minutes, then follow the [[Wifi Portal Setup Process|Configuration:-Wi‐Fi-Access#captive-portal]].
 
 ## WUUK Y0510 based on T31X SoC
 
