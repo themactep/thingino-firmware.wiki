@@ -8,7 +8,7 @@ Instead, we build a firmware which is nicely tailored to the targeted hardware, 
 
 **At its core, Thingino is a builder. It takes building blocks from various sources, such as the bootloader, kernel, drivers, and userspace packages, and assembles them into a firmware image tailored specifically for your device.**
 
-This is what makes Thingino flexible: if a firmware profile does not exist for your camera yet, you can create one. Identify your hardware, connect the right blocks together, and Thingino builds the rest.
+**This is what makes Thingino flexible: if a firmware profile does not exist for your camera yet, you can create one. Identify your hardware, connect the right blocks together, and Thingino builds the rest.**
 
 Thingino is young but develops fast. You should expect frequent updates, exciting new features, and occasional breaking changes.
 
