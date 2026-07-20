@@ -94,9 +94,11 @@ An open discussion thread exists for this at: https://github.com/themactep/thing
 * IR LEDs illuminate immediately at boot
 * Blue LED remains illuminated solidly 
 
-#### Resolution: (TBD)
-* [Re-flash the camera with `autoupdate-full.bin`](https://github.com/themactep/thingino-firmware/wiki/Automation#upgrade-from-binary-images-on-sd-card)
-  * Failed
+#### Resolution:
+1. **Try a different power supply and USB cable.** A marginal power supply or voltage drop through a bad cable can cause unstable boot/flash behavior. Use a known-good 5V/1A+ supply and a quality data+power USB cable. This has resolved the issue for at least one user.
+2. [Re-flash the camera with `autoupdate-full.bin`](https://github.com/themactep/thingino-firmware/wiki/Automation#upgrade-from-binary-images-on-sd-card)
+   * If SD card flashing fails, try a smaller SD card (2GB–8GB formatted FAT32)
+3. If the above fails, proceed to USB flashing (requires disassembly — short pins 5 and 6 on the SPI flash chip)
 
 ## Remediation: Cloner:
 You generally should not need to use Cloner with the Wyze v3, since a bootloader failure *should* force the camera into Cloner mode.
