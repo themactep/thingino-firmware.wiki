@@ -120,22 +120,8 @@ make upgrade_ota IP=192.168.1.10
 
 ### Switching between Branches
 
-> [!CAUTION]
-> Flashing the `master` branch installs a newer U-Boot which no longer supports flashing via SD card and other traditional methods.
+Thingino U-Boot will flash any firmware image placed on an SD card as `autoupdate-full.bin`, regardless of which branch it came from. This means you can freely switch between `stable` and `master` (or even revert to stock firmware) using the SD card method described above — the bootloader rewrites the flash chip without discriminating based on the image content.
 
-#### Flashed master branch and cannot revert to stable
+#### Reverting from master to stable
 
-If you have flashed master recently then you have a new U-Boot which no longer supports flashing via SD-card and other traditional methods. To get back to stable, first build the stable branch for your device.
-
-Then locate `images/u-boot-lzo-with-spl.bin` and copy the stable branch version of this file to the camera: 
-
-```
-scp -O output/images/u-boot-lzo-with-spl.bin root@<IP>:/tmp/
-```
-
-Now, carefully, enter the command to flash U-Boot back to the stable version:
-```
-flashcp -v /tmp/u-boot-lzo-with-spl.bin /dev/mtd0
-```
-
-Reboot and you will be able to flash a stable build using the `autoupdate-full.bin` method via SD card.
+Simply download the stable firmware image for your camera, rename it to `autoupdate-full.bin`, place it on an SD card, and reboot. The camera will flash the stable firmware, including its U-Boot, and reset to a pristine state.
