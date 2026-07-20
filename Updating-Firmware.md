@@ -10,7 +10,7 @@ If you are experiencing problems, or if we've released a new feature you'd like 
 
 Note: We have supported a "partial" upgrade that leaves the bootloader and certain configuration options intact, however this has proven unreliable in practice and its use is discouraged outside of development use. The partial upgrades may be officially deprecated soon. 
 
-First, it’s important to understand the two approaches to updating the camera firmware:
+First, it's important to understand the two approaches to updating the camera firmware:
 
 1. **Partial Update (update):** This method updates only the kernel, userland applications, and the overlay partition, leaving the bootloader and its environment settings intact. 
 
@@ -31,7 +31,7 @@ This would perform a **full upgrade**.
 
 ### Upgrade From the Camera Itself
 
-When the camera is installed at its final location, the firmware can be upgraded to a newer version directly from within the camera’s Linux system.
+When the camera is installed at its final location, the firmware can be upgraded to a newer version directly from within the camera's Linux system.
 Log in via `ssh` and use the `sysupgrade` script to install a newer version of the firmware.
 
 #### `sysupgrade`
@@ -39,24 +39,25 @@ Log in via `ssh` and use the `sysupgrade` script to install a newer version of t
 To use the `sysupgrade` command, you can run it with one of the following options:
 
 ```sh
-sysupgrade [-x] [-f | -p | <file> | <URL>]
+sysupgrade [-x] [-b] [-d <date>] [-f | -p | <file> | <URL>]
 ```
 
 #### Options
 
-- **`-f`**: Perform a full upgrade. This option upgrades the entire system, including the bootloader. It is the most thorough update method but will reset the U-Boot environment, which includes settings like your Wi-Fi SSID, password, and root password.
-- **`-p`**: Perform a partial upgrade. This is the recommended option for most users as it upgrades the system while preserving the U-Boot environment. Your Wi-Fi SSID, password, and root password will remain intact.
-- **`<filename>`**: Perform a full upgrade using a local file. This option is useful if you have already downloaded the firmware binary and want to upgrade without fetching it from a remote source.
-- **`<URL>`**: Perform a full upgrade using a URL. This option allows you to specify a direct URL to the firmware binary for the upgrade.
-- **`-x`**: Skip automatic online self-update of the sysupgrade script before performing the system upgrade.
-> **`-d <date>`**: Install the release from the specified date, using the format YYYY-MM-DD. Requires `-f` or `-p` as well.
+- **`-f`**: Perform a full upgrade from GitHub. This upgrades the entire system, including the bootloader. It resets the U-Boot environment, which includes settings like your Wi-Fi SSID, password, and root password.
+- **`-p`**: Perform a partial upgrade from GitHub. Upgrades the system while preserving the U-Boot environment. Note that `/overlay` is wiped during the upgrade — only settings stored in the U-Boot environment (`fw_printenv`) are preserved.
+- **`-b`**: Upgrade only the bootloader.
+- **`-d <date>`**: Install the release from the specified date (`YYYY-MM-DD`). If omitted, the latest available release is used.
+- **`<filename>`**: Perform a full upgrade using a local file. Useful if you have already downloaded the firmware binary and want to upgrade without fetching it from a remote source.
+- **`<URL>`**: Perform a full upgrade using a URL. This allows you to specify a direct URL to the firmware binary for the upgrade.
+- **`-x`**: Skip the automatic self-update of the sysupgrade script before performing the system upgrade.
 - **`-h`**: Display help information for the `sysupgrade` command.
 
 #### Recommendations
 
-- **Partial Upgrade (`-p`)**: This option is recommended for most users as it preserves critical settings such as the U-Boot environment. Use this option to upgrade your system while keeping your Wi-Fi credentials and root password unchanged.
+A full upgrade (`-f`) is recommended for most users. It leaves the camera in a clean, pristine state and avoids issues caused by residual configurations conflicting with changes in the new firmware.
 
-- **Full Upgrade (`-f`)**: Use this option only when you need to perform a complete system overhaul, including the bootloader. Be aware that this will reset your U-Boot environment, so you may need to reconfigure your Wi-Fi and other settings afterward.
+A partial upgrade (`-p`) can be used when you want to preserve your U-Boot environment settings (Wi-Fi credentials, root password, etc.), but be aware that `/overlay` is still wiped. If you experience issues after a partial upgrade, perform a full upgrade and reconfigure.
 
 > [!IMPORTANT]
 > After a full upgrade is complete, the system may take up to 60 seconds to complete provisioning and be ready for use.  Be patient.
@@ -65,21 +66,23 @@ sysupgrade [-x] [-f | -p | <file> | <URL>]
 
 The `sysupgrade` script automatically downloads the latest precompiled build for your specific device from the Thingino GitHub repository. Whether you choose a full or partial upgrade, the script ensures that you are running the latest available firmware for your device.
 
+By default, `sysupgrade` first checks for a newer version of itself on the `stable` branch and updates automatically. Use `-x` to skip this self-update.
+
+If `/tmp` does not have enough free space to hold the firmware image, the script automatically falls back to downloading to the SD card (if one is mounted and writable).
+
 #### Example Commands
 
-1. **Partial Upgrade (recommended):**
-   ```sh
-   sysupgrade -p
-   ```
-   This command will fetch the latest partial upgrade from the GitHub repository and apply it, preserving your U-Boot environment.
-
-   -p wipes /overlay during an upgrade,  only settings in the environment (fw_printenv) are currently preserved 
-
-2. **Full Upgrade:**
+1. **Full Upgrade (recommended):**
    ```sh
    sysupgrade -f
    ```
-   This command will perform a complete system upgrade, including the bootloader. Use this only when necessary, as it will reset your U-Boot environment.
+   This command will fetch the latest full upgrade from the GitHub repository and apply it, including the bootloader. The U-Boot environment will be reset.
+
+2. **Partial Upgrade:**
+   ```sh
+   sysupgrade -p
+   ```
+   This command will fetch the latest partial upgrade from the GitHub repository and apply it, preserving your U-Boot environment. Note that `/overlay` is still wiped during the upgrade.
 
 3. **Upgrade from a Local File:**
    ```sh
@@ -93,13 +96,22 @@ The `sysupgrade` script automatically downloads the latest precompiled build for
    ```
    Replace `https://example.com/firmware.bin` with the actual URL of the firmware binary. This command will download the firmware from the URL and perform a full upgrade.
 
-- Updating your Thingino device is straightforward with the `sysupgrade` command. Most users will find the `-p` option sufficient for keeping their device up to date while preserving their settings. Reserve the `-f` option for situations where a complete system update, including the bootloader, is required.
+5. **Upgrade to a Specific Release Date:**
+   ```sh
+   sysupgrade -f -d 2026-07-15
+   ```
+   This command will install the firmware release from the specified date.
+
+6. **Upgrade Bootloader Only:**
+   ```sh
+   sysupgrade -b
+   ```
 
 > [!IMPORTANT]
 > If you are trying to upgrade thingino from a really old build, you might need to update the upgrading script first.
 > Run the following command on the camera:
 > ```sh
->curl -sL -o /sbin/sysupgrade https://raw.githubusercontent.com/themactep/thingino-firmware/refs/heads/master/package/thingino-sysupgrade/files/sysupgrade && chmod +x /sbin/sysupgrade
+>curl -sL -o /sbin/sysupgrade https://raw.githubusercontent.com/themactep/thingino-firmware/refs/heads/stable/package/thingino-sysupgrade/files/sysupgrade && chmod +x /sbin/sysupgrade
 >```
 > then run `sysupgrade -f` as usual.
 
@@ -139,7 +151,7 @@ make upgrade_ota IP=192.168.1.10
 ### Switching between camera models
 
 If you happen to flash a wrong version of Thingino, you can switch to another image from within the system.
-Run `gestalt` and select a correct camera configuration fomr the list, then run `sysupgrade -f`.
+Run `gestalt` and select a correct camera configuration from the list, then run `sysupgrade -f`.
 
 
 ### Troubleshooting
@@ -162,7 +174,7 @@ Upgrading from GitHub
 Not enough free space to download firmware: 16449536 > 13631488
 ```
 
-To upgrade such a camera from Linux, you first need to change the memory mapping to give the system more space:
+If the camera has an SD card inserted, `sysupgrade` will automatically attempt to use it for downloading when `/tmp` is too small. If no SD card is available, you can change the memory mapping to give the system more space:
 
 ```
 fw_setenv osmem 52M@0x0; fw_setenv rmem 12M@0x3400000; reboot
