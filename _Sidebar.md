@@ -8,6 +8,7 @@
 	1. [FAQ](../wiki/FAQ)
 	1. [Glossary](../wiki/Glossary)
 	1. [Hardware Identification](../wiki/Hardware-Identification)
+	1. [Image Builder](../wiki/Image-Builder)
 	1. [USB Boot Mode](../wiki/USB-Boot-Mode)
 	1. [Ingenic USB Cloner](../wiki/Ingenic-USB-Cloner)
 		1. [OTG Booting](../wiki/Ingenic-USB-Cloner-%E2%80%90-Booting)
