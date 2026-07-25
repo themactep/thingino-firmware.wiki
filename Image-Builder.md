@@ -13,6 +13,8 @@ Builds run on GitHub Actions from an exact, pinned commit, and the page shows yo
 
 ## Why use it instead of a release image?
 
+**Most users should simply grab the prebuilt weekly images** from the [thingino-firmware releases](https://github.com/themactep/thingino-firmware/releases); that is also exactly what the [Web Flasher](https://webflash.thingino.com/)'s built-in release picker flashes for you. But when you want firmware that is up to date to the minute, the builder is the tool:
+
 - **Freshest possible firmware**: it always builds the current tip of the branch you choose, including changes merged today
 - **Every camera profile**: including experimental configs that are not part of the regular release images
 - **Share links**: the **Copy link** button gives you a URL that opens the builder with your camera and branch already selected. Perfect for pointing someone to exactly the right image in support threads
