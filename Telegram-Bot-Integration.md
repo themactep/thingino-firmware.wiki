@@ -33,6 +33,16 @@ To be a valid channel id this number 12345678 must be prefixed with '-100' resul
 
 ⚠️When updating the Telegram Bot Service Settings on the settings page, saving the changes and restarting the Telegram service via the button 'Restart Service' the settings are not taken into account. Instead a full restart of the camera is required for the settings to be applied. See https://github.com/themactep/thingino-firmware/issues/1367.
 
+## Commands and Actions for panning and tilting the camera
+
+|Command|Description|Action|
+|--|--|--|
+|left|Pan the camera left|motors -x -100 -y 0 -d g; motors -p|
+|righ|Pan the camera right|motors -x 100 -y 0 -d g; motors -p|
+|up|Tilt the camera up|motors -x 0 -y 100 -d g; motors -p|
+|donw|Tilt the camera down|motors -x 0 -y -100 -d g; motors -p|
+|home|Home the camera|motors -d h; motors -p|
+
 
 
 
