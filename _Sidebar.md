@@ -108,6 +108,7 @@
 	1. [LightNVR](../wiki/LightNVR)
 	1. [Mobile Apps](../wiki/Integration:-Mobile-Apps)
 	1. [MQTT Integration](../wiki/MQTT)
+        1. [Telegram Bot Integration](../wiki/Telegram)
 	1. [Virtual Webcam on Linux](../wiki/Virtual-Webcam-on-Linux)
 	1. [Mainsail (Klipper)](../wiki/Mainsail-(Klipper))
 1. [Development](../wiki/Development)
