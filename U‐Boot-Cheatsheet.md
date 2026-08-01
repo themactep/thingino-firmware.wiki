@@ -166,7 +166,7 @@ located in the user's home directory, or use the full path to the file instead.
 watchdog 0;
 setenv baseaddr 0x82000000;
 setenv flashsize 0x800000;
-mw.b ${baseaddr} 0xff ${flashsize}
+mw.b ${baseaddr} 0xff ${flashsize};
 loady
 ```
 
@@ -215,7 +215,7 @@ located in the user's home directory, or use the full path to the file instead.
 watchdog 0;
 setenv baseaddr 0x82000000;
 setenv flashsize 0x1000000;
-mw.b ${baseaddr} 0xff ${flashsize}
+mw.b ${baseaddr} 0xff ${flashsize};
 loady
 ```
 
@@ -261,7 +261,7 @@ sf write ${baseaddr} 0x0 ${filesize}
 watchdog 0;
 setenv baseaddr 0x82000000;
 setenv bootsize 0x50000;
-mw.b ${baseaddr} 0xff ${bootsize}
+mw.b ${baseaddr} 0xff ${bootsize};
 loady
 ```
 
