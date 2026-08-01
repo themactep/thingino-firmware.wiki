@@ -163,10 +163,8 @@ To upload a file over a serial connection by name only, the file should be
 located in the user's home directory, or use the full path to the file instead.
 
 ```
-watchdog 0;
-setenv baseaddr 0x82000000;
 setenv flashsize 0x800000;
-mw.b ${baseaddr} 0xff ${flashsize};
+mw.b ${loadaddr} 0xff ${flashsize};
 loady
 ```
 
@@ -175,7 +173,7 @@ When the upload is complete, continue:
 
 ```
 sf probe 0; sf erase 0x0 ${flashsize};
-sf write ${baseaddr} 0x0 ${filesize}
+sf write ${loadaddr} 0x0 ${filesize}
 ```
 
 ### Burn 16MB firmware image from SD card
@@ -212,10 +210,8 @@ To upload a file over a serial connection by name only, the file should be
 located in the user's home directory, or use the full path to the file instead.
 
 ```
-watchdog 0;
-setenv baseaddr 0x82000000;
 setenv flashsize 0x1000000;
-mw.b ${baseaddr} 0xff ${flashsize};
+mw.b ${loadaddr} 0xff ${flashsize};
 loady
 ```
 
@@ -224,7 +220,7 @@ When the upload is complete, continue:
 
 ```
 sf probe 0; sf erase 0x0 ${flashsize};
-sf write ${baseaddr} 0x0 ${filesize}
+sf write ${loadaddr} 0x0 ${filesize}
 ```
 
 ### Burn only bootloader from SD card
@@ -258,10 +254,8 @@ sf write ${baseaddr} 0x0 ${filesize}
 ### Burn only bootloader via serial upload
 
 ```
-watchdog 0;
-setenv baseaddr 0x82000000;
 setenv bootsize 0x50000;
-mw.b ${baseaddr} 0xff ${bootsize};
+mw.b ${loadaddr} 0xff ${bootsize};
 loady
 ```
 
@@ -270,7 +264,7 @@ When the upload is complete, continue:
 
 ```
 sf probe 0; sf erase 0x0 ${bootsize};
-sf write ${baseaddr} 0x0 ${filesize}
+sf write ${loadaddr} 0x0 ${filesize}
 ```
 
 ### Erase bootloader
