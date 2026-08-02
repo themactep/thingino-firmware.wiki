@@ -17,16 +17,35 @@ are marketed as 2K. There is a new version marketed as 5MP which is not yet supp
 - Power: 5V SD USB-C
 
 #### Attempting to update via the Stock Firmware Update process
- 
+
 Unlike the [[Cinnado D1|Installation:-No-Tool-Methods#cinnado-d1-based-on-t23n-or-t31l-soc]], which is also T23N based, the G2 does not accept unsigned firmware updates via the SD card.
 
 The bootloader includes a command `gvsdupdate` which checks for files `jzt23Nall.bin`, `jzt23Nsd.bin`, and `jzt23Nota.bin` on the FAT partition of a SD card.  The format of these files appears to be:
 
 - a 4-byte header that must be `gvfw` or `gsfw`
 - a 64-byte signature
-- followed by the firmware 
+- followed by the firmware
 
-It appears to be using some kind of HMAC algorithm, perhaps a variation of HMAC-RS512 (it computes a SHA-512-based message digest).  
+It appears to be using some kind of HMAC algorithm, perhaps a variation of HMAC-RS512 (it computes a SHA-512-based message digest).
+
+#### Stock firmware password
+
+Some versions of the stock firmware (notably the May 2022 T31LC build) protect the `gvsdupdate` command with a password prompt. The hardcoded password is:
+
+```
+gvqrs*&
+```
+
+The prompt waits **10 seconds** for input. If the correct password is entered, you get an OTA update shell. If the timeout expires, it prints `please just run` and continues with the normal boot sequence (`sf probe; sf read …; bootm`).
+
+Even on password-locked firmware, the standard U-Boot autoboot interrupt still works: `bootdelay` is set to **1 second** and the prompt `Hit any key to stop autoboot` is present. If you press a key within that 1-second window, you drop directly to the U-Boot shell with **no password required** — `gvsdupdate` only runs as part of `bootcmd` after the autoboot countdown finishes.
+
+Firmware variants observed so far:
+
+| Version | U-Boot date | SoC | `gvsdupdate` password |
+|---------|------------|-----|----------------------|
+| Stock (older) | May 19 2022 | T31LC | `gvqrs*&` |
+| Stock (newer) | Nov 18 2023 | T23N | none observed |
 There is also a program `/app/bin/update` whose purpose is to allow firmware updates from user mode. This program was reverse engineered
 with [Qiling's user mode emulation to determine the information above](https://gist.github.com/godmar/bf05db4e6e014977ae3f4351d057c36d), in combination with [Ghidra](https://ghidra-sre.org/).
 
@@ -67,8 +86,8 @@ You would see:
 U-Boot SPL 2013.07 (Nov 18 2023 - 10:39:44)
 Board info: T23N
 
-apll_freq = 1188000000 
-mpll_freq = 1200000000 
+apll_freq = 1188000000
+mpll_freq = 1200000000
 sdram init start
 DDR clk rate 600000000
 image entry point: 0x80100000
@@ -94,8 +113,8 @@ In:    serial
 Out:   serial
 Err:   serial
 Net:   ====>PHY not found!Jz4775-9161
-Hit any key to stop autoboot:  0 
-isvp_t23# 
+Hit any key to stop autoboot:  0
+isvp_t23#
 ```
 
 Run `mmc rescan` and `mmcinfo` to make sure your card is recognized.
@@ -106,7 +125,7 @@ isvp_t23# mmcinfo
 Device: msc
 Manufacturer ID: c8
 OEM: 55aa
-Name: APPSD 
+Name: APPSD
 Tran Speed: 50000000
 Rd Block Len: 512
 SD version 2.0
@@ -179,7 +198,7 @@ Finally, you can remove the serial connection and log into the camera:
 
 ```
 $ ssh root@192.168.1.10
-root@192.168.1.10's password: 
+root@192.168.1.10's password:
 
   \\   _______ _     _ _____ __   _  ______ _____ __   _  _____
   )\\     |    |_____|   |   | \  | |  ____   |   | \  | |     |
@@ -188,13 +207,13 @@ root@192.168.1.10's password:
        galayou_g2_t23n
        master+aa093d1, 2024-07-19 23:13:50 -0700
 
-[root@ing-galayou-g2-00cc ~]# 
+[root@ing-galayou-g2-00cc ~]#
 ```
 
 ### In-circuit Flashing
 
 Different developers have had different success with in-circuit flashing with a CH341 device and clip.
-If attempting it, do not connect pin 8. The device appears to be using a [P25Q64H](https://www.puyasemi.com/download_path/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/Flash/P25Q64H_Datasheet_V1.4.pdf) 8MB nor flash chip surface mounted next to the SD card on the side of the board that has the SoC. You would use a program such as [SNANDer](https://github.com/theamctep/SNANDer) in this case. 
+If attempting it, do not connect pin 8. The device appears to be using a [P25Q64H](https://www.puyasemi.com/download_path/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/Flash/P25Q64H_Datasheet_V1.4.pdf) 8MB nor flash chip surface mounted next to the SD card on the side of the board that has the SoC. You would use a program such as [SNANDer](https://github.com/theamctep/SNANDer) in this case.
 
 ### MMC oddity - 1-bit mode only
 
