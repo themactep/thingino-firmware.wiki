@@ -39,10 +39,23 @@ rotation
 - The rotated resolution must be **16-bit aligned**
 - This alignment requirement is critical for proper operation
 
+## 180-Degree Rotation (hflip + vflip)
+
+For a 180-degree rotation (e.g., mounting the camera upside down), combine both horizontal and vertical flip. This applies to all platforms, not just T31:
+
+```
+jct /etc/prudynt.json set stream0.hflip true
+jct /etc/prudynt.json set stream0.vflip true
+service restart prudynt
+```
+
+Both `hflip` and `vflip` are boolean fields under each stream section in `prudynt.json`.
+
 ## Limitations
 
 1. Software-based rotation (not hardware accelerated)
 2. Increased memory consumption
 3. Performance impact on lower-spec devices
-4. Limited to T31 platform currently
-5. Not recommended for devices with < 128MB RAM
+4. Rotation (0/1/2) limited to T31 platform currently
+5. Rotation (0/1/2) not recommended for devices with < 128MB RAM
+6. hflip + vflip (180-degree) works on all platforms with minimal overhead
