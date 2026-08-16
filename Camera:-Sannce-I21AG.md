@@ -17,7 +17,7 @@ This guide is intended for educational purposes only. Use at your own risk.
 7. [Credits](#credits)
 
 2025-03-08 This is work in progress as the support for this camera is not merged to the master branch yet.
-
+**2026-08-09 This camera is now supported**
 
 ## Hardware <a name="Hardware"></a>
 
