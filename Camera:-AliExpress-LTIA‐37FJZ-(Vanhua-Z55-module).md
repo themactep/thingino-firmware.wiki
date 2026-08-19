@@ -18,7 +18,7 @@ https://www.aliexpress.com/store/2883177
 
 Note that there are models where LEDs can be controlled by thingino, and there are models where LEDs is controlled independently by an LDR (light detector) using direct analog hardware loop and the LED cannot be controlled by thingino.
 
-Before you buy one check that it is a supported camera. This one is a 4MP T31X+GC4653 POE
+Before you buy one check that it is a supported camera. This one is a 4MP T31X+GC4653 POE (vanhua_fjz_t31x_gc4653_eth)
 
 ![azz](https://github.com/user-attachments/assets/83e43681-3fd6-427a-992b-d4d20d168a3d)
 
