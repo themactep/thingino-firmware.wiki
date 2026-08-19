@@ -22,7 +22,8 @@ Before you buy one check that it is a supported camera. This one is a 4MP T31X+G
 
 ![azz](https://github.com/user-attachments/assets/83e43681-3fd6-427a-992b-d4d20d168a3d)
 
-![azd](https://github.com/user-attachments/assets/d1b06e83-e58f-4799-bdb0-6ce63ad74809)
+<img width="762" height="644" alt="2026-08-19_21-11" src="https://github.com/user-attachments/assets/c9c74d32-0d31-444f-9265-cb6d75392d1a" />
+
 
 ### What you will need:
 
@@ -42,7 +43,7 @@ Connect UART adapter to the camera, RX on adapter to TX on the camera, and TX on
 - small clips are advised for the camera end if you haven't soldered before, the pads are extremely small
 - the 3 holes under the heat sink are UART with TX being the closest to the corner, followed by RX and GND
 - the CH340A is clearly labeled
-   
+
 <img width="948" height="1264" alt="IMG_20241024_032124" src="https://github.com/user-attachments/assets/256a5cb0-cd31-465d-8b40-ecda22c058d2" />
 
 ![Screenshot from 2025-02-04 15-39-30](https://github.com/user-attachments/assets/3334ea37-5626-4ecf-bb4c-c9c9c6d2649c)
