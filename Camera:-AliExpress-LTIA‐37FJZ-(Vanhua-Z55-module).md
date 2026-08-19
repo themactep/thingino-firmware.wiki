@@ -43,6 +43,7 @@ Connect UART adapter to the camera, RX on adapter to TX on the camera, and TX on
 - small clips are advised for the camera end if you haven't soldered before, the pads are extremely small
 - the 3 holes under the heat sink are UART with TX being the closest to the corner, followed by RX and GND
 - the CH340A is clearly labeled
+- baud rate 115200 8N1 (no flow control)
 
 <img width="948" height="1264" alt="IMG_20241024_032124" src="https://github.com/user-attachments/assets/256a5cb0-cd31-465d-8b40-ecda22c058d2" />
 
