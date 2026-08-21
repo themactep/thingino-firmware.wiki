@@ -112,7 +112,7 @@ Verify the Wi-Fi password was entered correctly during setup. Ensure the camera 
 
 #### Q: What can cause invalid crypt error and excessive retries?
 ```
- # iwconfig wlan0
+ # ip a show wlan0
 
  › wlan0     IEEE 802.11  ESSID:"thingino"                                                                                                                     
            Mode:Managed  Frequency:2.412 GHz  Access Point: 8E:D8:1B:DD:3E:C8                                                                                  
