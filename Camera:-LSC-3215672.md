@@ -117,6 +117,6 @@ sf write 0x82000000 0x0 0x800000
 reset
 ```
 ## Change sensor IQ file
-Original sensor file from LSC gives a better image, it can be uploaded in the Settings -> sensor submenu
+Original sensor file from LSC gives a better image, it can be uploaded in the Streamer > Senor IQ File menu
 
 To get the original file, either extract the sensor IQ file from your original firmware dump with binwalk or download a copy from https://github.com/themactep/ingenic-sdk/raw/refs/heads/master/sensor-iq/t23/sc2331-lsc_3215672.bin
