@@ -58,6 +58,7 @@ Units confirmed to support USB Cloner Mode via OTG:
 - Eufy Outdoor E210, Indoor E220, Indoor C120
 - Wyze Pan v2
 - Wyze Doorbell V1
+- Wyze Video Doorbell 2 — eFuse-locked, see the [camera page](https://github.com/themactep/thingino-firmware/wiki/Camera:-Wyze-Video-Doorbell-2); back up the stock flash before writing
 
 Units we know the OTG method  DOES NOT work on:
 
