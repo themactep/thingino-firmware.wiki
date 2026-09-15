@@ -21,7 +21,7 @@ https://www.youtube.com/watch?v=6ZB_Z8tFD7Y
 ### Installation 
 #### Method 1 - SD Card
 1. It is now possible to update the firmware using an SD card.
-2. Flash an SD card using the [Thingino Installer for the Sonoff Slim Gen 2 camera](https://github.com/wltechblog/thingino-installers/tree/main/sonoff-slim-gen-2), and insert it into the camera.
+2. Flash an SD card using the [Thingino Installer for the Sonoff Outdoor B1P camera](https://github.com/wltechblog/thingino-installers/tree/main/sonoff-outdoor-b1p), and insert it into the camera.
 3. Use a 'dumb' USB-C cable for power only to boot the camera. Avoid using one with handshakes as they can cause confusion during the flashing process.
 4. After a few minutes, the camera will begin updating its firmware. Once complete, a new WiFi network should appear called 'THING-xxx'; connect to this to access the web interface for configuration.  Refer to the [Wi-Fi Configuration Guide](https://github.com/themactep/thingino-firmware/wiki/Configuration:-Wi%E2%80%90Fi-Access#captive-portal) for further directions.
 5. On checking the SD card files, there should be a new file now called 'autoupdate-full.done', which indicates the firmware process has completed.
