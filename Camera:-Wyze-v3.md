@@ -2,7 +2,18 @@
 The Wyze v3 camera has multiple "flavors" of hardware; each with its own image.  
 
 The `FCC ID` on the label may be used to identify the correct image.  Full detail list here: 
-https://github.com/themactep/thingino-firmware/wiki/Camera:-Hualai-(Wyze,-Atom,-Neos,-Personal)#device-info  )  
+https://github.com/themactep/thingino-firmware/wiki/Camera:-Hualai-(Wyze,-Atom,-Neos,-Personal)#device-info  
+
+## Watch out: bases are swappable between v3 and v4
+
+The v3 and v4 cameras fit the same base, and the label on the **base** (`WYZEC3`, FCC ID `2AUIUWYZEC3x`) describes the base, not necessarily the camera mounted in it. Cameras have been found in "v3" bases that were actually v4 hardware — and no amount of SD card preparation will install the v3 image on those.
+
+Check before flashing:
+
+* **Front face** — the v3's face is square; the v4's face is circular. (photos of both, front view: pending)
+* **SoC marking on the board** — `T31x` = v3, `T41` = v4. This is the definitive check, but requires opening the camera.
+
+The give-away that you are actually holding a v4: the v3 installer is ignored completely, and the camera boots stock and announces "Ready to connect" every time. The v4 is secure-boot locked and will not boot the unsigned v3 installer image; it needs its own v4 install path.)  
 
 # General Tooling and Resources
 * [wltechblog Automatic no-tools installer](https://youtu.be/3ajS7Xzlmis) (video walk through)
@@ -120,6 +131,23 @@ You generally should not need to use Cloner with the Wyze v3, since a bootloader
 - `1` - pin # 1 of the flash chip for clip orientation.
 
 ![image](https://github.com/user-attachments/assets/984f7eaf-43dc-4cda-906e-1569ca499d64)
+
+### Internal USB header
+
+The board has a 4-pin header that carries the external micro-USB port's signals, so USB accessories (OTG ethernet NICs, USB-to-serial adapters) can be wired inside the case.
+
+Pin order on the camera header (verified 2026-09 with a micro-USB breakout wired straight through to a working v3):
+
+```
+5V   D-   D+   GND
+```
+
+This is the standard USB pin order. The header is unlabeled and has no visible keying, so verify with a continuity check against the external USB connector's plug pins before applying power:
+
+* `5V` and `GND` ring out to the plug's VBUS and GND pins.
+* `D+` and `D-` ring out to the plug's two data pins; a swapped data pair is harmless (the device just fails to enumerate until corrected), but reversed power is not.
+
+Note: wire colors on homemade adapter harnesses are often nonstandard - do not rely on colors, trust the meter.
 
 
 
