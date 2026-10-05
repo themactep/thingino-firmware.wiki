@@ -46,7 +46,7 @@ The CPU will boot from the SD card, so long as the on board bootloader is damage
 
 Locate the flash memory chip on the camera circuit board. Typically this is a square chip with 8 pins labeled _25Q64_ or _25Q128_, rarely _25L64_ or _25L128_. If you have trouble locating the chip, try taking some pictures of your board from both sides.  You can then try and reach out to our [[community|Resources-and-Links#information]] for further assistance.
 
-Pins 5 and 6 of the SOIC8 chip are on the opposite corner of pin 1, indicated by the embossed or drawn dot next to it.
+SOIC8 pins are numbered 1 to 8 counter-clockwise around the chip, starting from pin 1 at the corner marked with the embossed or drawn dot. Pins 5 and 6 are the two pins on the corner diagonally opposite that dot.
 
 ![](https://thingino.com/a/flash-chip-dot.png)
 
