@@ -1,4 +1,4 @@
-Thingino includes support for the [WireGuard](https://www.wireguard.com/) VPN protocol.
+[WireGuard](https://www.wireguard.com/) is a build-time option (`thingino-vpn → WireGuard`, `BR2_PACKAGE_WIREGUARD_TOOLS`). It's enabled by default on **master**-branch builds (since Aug 2026) but **not included** in the stable release images — release builds have no WireGuard page in the WebUI and no wg binary. To get it, use a master-branch build from the image builder or add the option yourself.
 
 It may be desirable - in the case of remote cameras on untrusted networks, for example - to establish a secure connection to some central collector. While Linux and WireGuard support complicated routing configurations, this interface supports the simple use case of connecting a single tunnel to a peer (server), and routing traffic from the camera, to a set of CIDRs (networks) through that server.
 
