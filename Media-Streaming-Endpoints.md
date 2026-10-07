@@ -9,6 +9,26 @@ Prudynt offers multiple video streaming endpoints that allow you to access your 
 
 You can adjust streaming settings using web interface (Settings -> Streamer/OSD).
 
+### Main Stream and Sub Stream
+
+Thingino serves two simultaneous video streams per camera, each with its own
+settings for codec, resolution, frame rate, and bitrate (Settings ->
+Streamer):
+
+- **Main stream (ch0):** full sensor resolution, for viewing and recording.
+  RTSP: `rtsp://thingino:thingino@ip/ch0`
+- **Sub stream (ch1):** low resolution and low bitrate, for the built-in web
+  preview, motion detection, and multi-camera grids. RTSP:
+  `rtsp://thingino:thingino@ip/ch1`
+
+All of these names refer to the same two streams: `ch0`/`ch1` are the
+channel numbers used in RTSP URLs and stream labels, "Main"/"Sub" are the
+friendly names used on the settings pages, and `stream0`/`stream1` are
+their names in the streamer configuration file (`/etc/prudynt.json`).
+NVR software typically records the main stream while pulling the sub
+stream for motion analysis and live view grids, which keeps CPU and
+network load low.
+
 **ONVIF Support:**
 
 Thingino also supports ONVIF for integrating with network video recorders (NVRs) and other ONVIF-compatible software.

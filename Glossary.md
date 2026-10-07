@@ -39,6 +39,7 @@
 - CRC - Cyclic Redundancy Code
 - CSI - Camera Serial Interface
 - CSP - Chip Scale Package
+- Channel - One of the camera's video pipelines. Channel 0 (ch0) is the main stream, channel 1 (ch1) is the sub stream
 
 ### D
 
