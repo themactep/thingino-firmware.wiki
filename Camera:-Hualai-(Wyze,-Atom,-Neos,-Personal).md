@@ -10,6 +10,20 @@ Thingino supports a variety of Wyze / Atom / Personal branded Hualai based ODM d
 > [!IMPORTANT]
 > Beginning with the Wyze Cam Pan 3, Wyze has implemented secure boot on their SoC chips. For more details, please refer to the [Secure Boot](https://github.com/themactep/thingino-firmware/wiki/Supported-Cameras#secure-boot-and-camera-soc-security) section.  
 
+> [!WARNING]
+> **Wyze Cam Pan v3:** GitHub release downloads and thingino.com website builds will NOT boot on this camera — the SPL dies right after clock init. Secure-boot locked devices need current **master** branch builds. Use the [Image Builder](https://image-builder.thingino.com/) with branch `master` and model `wyze_campan3_t31x_gc2053_atbm6031`. Confirmed working 2026-10-12.
+
+### UART
+
+The Wyze Cam Pan v3 exposes its serial console on the **J1** 3-pin header (bottom left of the board):
+
+| Pin | Function |
+|-----|----------|
+| Center | GND |
+| Outer (away from J5 connector) | TX |
+
+Connect adapter RX to TX and adapter GND to GND — TX alone is enough for console output. Settings: 115200 8N1. Do NOT connect the adapter's VCC.
+
 ### Installation
 
 Thingino has great support for the Wyze Cam V2 and Wyze Cam V3.
