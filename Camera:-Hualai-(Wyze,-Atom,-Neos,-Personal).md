@@ -15,14 +15,17 @@ Thingino supports a variety of Wyze / Atom / Personal branded Hualai based ODM d
 
 ### UART
 
-The Wyze Cam Pan v3 exposes its serial console on the **J1** 3-pin header (bottom left of the board):
+The Wyze Cam Pan v3 exposes its serial console on the **J1** 3-pin header — unpopulated (no pins installed), at the bottom-left corner of the board directly below the **J5** connector:
 
 | Pin | Function |
 |-----|----------|
+| Nearest J5 | RX (presumed, unconfirmed) |
 | Center | GND |
 | Outer (away from J5 connector) | TX |
 
 Connect adapter RX to TX and adapter GND to GND — TX alone is enough for console output. Settings: 115200 8N1. Do NOT connect the adapter's VCC.
+
+Don't confuse J1 with the white **J5** connector above it — that's the ribbon-cable header for the pan base/motor board, not serial. An alternative ground reference is available at the labeled **GND via** in the top-right corner of the board. The **BOOTSEL** pads (bottom-right corner) are a boot-mode strap, not serial.
 
 ### Installation
 
