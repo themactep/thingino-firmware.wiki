@@ -1,4 +1,7 @@
 # MQTT Integration
+
+> For Home Assistant, the `thingino-ha` package provides automatic MQTT discovery. See [Integration : Home assistant](https://github.com/themactep/thingino-firmware/wiki/Integration-:-Home-assistant#native-integration-thingino-ha).
+
 ### MQTT Client
 Thingino already has the [MQTT](https://mqtt.org/) `mosquitto_pub` and `mosquitto_sub` clients installed in the `/usr/bin` directory.
 ### Publishing
