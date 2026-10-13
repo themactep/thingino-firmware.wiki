@@ -46,7 +46,7 @@ sysupgrade [-x] [-b] [-d <date>] [-f | <file> | <URL>]
 
 The `sysupgrade` script automatically downloads the latest precompiled build for your specific device from the Thingino GitHub repository.
 
-By default, `sysupgrade` first checks for a newer version of itself on the `stable` branch and updates automatically. Use `-x` to skip this self-update.
+By default, `sysupgrade` first checks for a newer version of itself on the branch the installed firmware was built from — `master` builds self-update from `master`, `ciao` builds and release images from `ciao` — and updates automatically. Use `-x` to skip this self-update.
 
 If `/tmp` does not have enough free space to hold the firmware image, the script automatically falls back to downloading to the SD card (if one is mounted and writable).
 
@@ -88,7 +88,7 @@ If `/tmp` does not have enough free space to hold the firmware image, the script
 > If you are trying to upgrade Thingino from a really old build, you might need to update the upgrading script first.
 > Run the following command on the camera:
 > ```sh
-> curl -sL -o /sbin/sysupgrade https://raw.githubusercontent.com/themactep/thingino-firmware/refs/heads/stable/package/thingino-sysupgrade/files/sysupgrade && chmod +x /sbin/sysupgrade
+> curl -sL -o /sbin/sysupgrade https://raw.githubusercontent.com/themactep/thingino-firmware/refs/heads/ciao/package/thingino-sysupgrade/files/sysupgrade && chmod +x /sbin/sysupgrade
 > ```
 > then run `sysupgrade -f` as usual.
 
@@ -120,8 +120,8 @@ make upgrade_ota IP=192.168.1.10
 
 ### Switching between Branches
 
-Thingino U-Boot will flash any firmware image placed on an SD card as `autoupdate-full.bin`, regardless of which branch it came from. This means you can freely switch between `stable` and `master` (or even revert to stock firmware) using the SD card method described above — the bootloader rewrites the flash chip without discriminating based on the image content.
+Thingino U-Boot will flash any firmware image placed on an SD card as `autoupdate-full.bin`, regardless of which branch it came from. This means you can freely switch between `ciao` and `master` (or even revert to stock firmware) using the SD card method described above — the bootloader rewrites the flash chip without discriminating based on the image content.
 
-#### Reverting from master to stable
+#### Reverting from master to ciao
 
-Simply download the stable firmware image for your camera, rename it to `autoupdate-full.bin`, place it on an SD card, and reboot. The camera will flash the stable firmware, including its U-Boot, and reset to a pristine state.
+Simply download the ciao firmware image for your camera, rename it to `autoupdate-full.bin`, place it on an SD card, and reboot. The camera will flash the ciao firmware, including its U-Boot, and reset to a pristine state.

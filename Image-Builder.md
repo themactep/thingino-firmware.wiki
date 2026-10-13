@@ -6,7 +6,7 @@ Builds run on GitHub Actions from an exact, pinned commit, and the page shows yo
 
 1. Open [image-builder.thingino.com](https://image-builder.thingino.com/)
 2. Pick your camera from the list (every thingino camera profile is there, including the experimental ones)
-3. Optional: open **Settings** to switch the thingino branch (`master`, `ciao`, or `stable`). The camera list and the commit badge follow your choice
+3. Optional: open **Settings** to switch the thingino branch (`master` or `ciao`). The camera list and the commit badge follow your choice
 4. Click **Build** and watch the live status: queue position, progress, and a cancel button if you change your mind
 5. When it finishes (usually 15 to 20 minutes), download your `.bin`. It stays available for 30 minutes
 6. Flash it: put the camera in [[USB Boot Mode|USB-Boot-Mode]], then use the [Web Flasher](https://webflash.thingino.com/) or [thingino-dfu](https://github.com/wltechblog/thingino-dfu)

@@ -1,28 +1,32 @@
 # Streamer Comparison
 
-Thingino offers four interchangeable streamer backends. All four are selectable on
-every active branch; the branches differ in which one they ship as the **default**.
+Thingino offers four interchangeable streamer backends. Which ones you can choose
+depends on the branch; the branches differ in which one they ship as the **default**.
 This page summarizes features, WebUI integration, documentation, and reliability to
 help you pick. Branch tips and package pins move quickly — treat specifics below as
 accurate as of **2026-10**.
 
 ## Branches and defaults
 
-| Branch | Default streamer | Status |
-|---|---|---|
-| `aperto` | **timps** | Development branch for the open IMP/V4L2 stack |
-| `ciao` | **Prudynt-T** | Actively maintained stable line — recommended for users |
-| `master` | **Raptor** | Main development branch |
-| `stable` | **Prudynt-T** | Frozen snapshot (last commit 2026-08-15); use `ciao` instead |
+| Branch | Default streamer | Streamers offered | Status |
+|---|---|---|---|
+| `ciao` | **Prudynt-T** | all four | User-facing stable line — releases are cut from here; recommended |
+| `master` | **Raptor** | all four | Main development branch |
+| `aperto` | **timps** on dev-camera profiles | all four | Development branch for the open IMP/V4L2 stack |
+| `figata` | **Raptor** | Prudynt-T, Raptor, Strero (no timps) | Experimental branch on the master line |
+| `piuma` | **timps** on dev-camera profiles | all four | Experimental branch built around timps |
 
 Notes:
 
 - The streamer is a single-choice menu (`make menuconfig` -> Thingino Firmware ->
   Streamer Packages -> Streamer). Selecting one excludes the others.
-- No streamer is built for toolchain-only, `a1` SoC, or non-dev-camera profiles
-  (explicit `None` default).
-- Per-camera defconfigs can override the branch default. Example: the Wyze Cam v3
-  defconfigs pin **Raptor** on every branch.
+- No streamer is built for toolchain-only or `a1` SoC profiles (explicit `None`
+  default). On `aperto` and `piuma` the timps default applies to dev-camera
+  profiles; others default to no streamer.
+- Per-camera defconfigs can override the branch default — for example, the
+  Wyze Cam v3 rt5370 variant pins Raptor, and the A1N NVR profile pins None.
+- The old `stable` branch is frozen (last commit 2026-08-15) and is no longer
+  offered in the image builder or docs. Builds and advice now target `ciao`.
 - On `aperto`, Raptor can be selected and builds against the open IMP stack
   (`V4L2_OPENIMP=1`) instead of the vendor libimp.
 
@@ -32,7 +36,7 @@ Notes:
 |---|---|---|---|---|
 | Source | [themactep/prudynt-t](https://github.com/themactep/prudynt-t) | [gtxaspec/raptor](https://github.com/gtxaspec/raptor) | [Lu-Fi/timps](https://github.com/Lu-Fi/timps) | [themactep/strero](https://github.com/themactep/strero) |
 | Architecture | Monolithic daemon | Modular microservices (`rhd`, `rsd`, `rwd`, `rmr`, `rvd` + `raptorctl`) | Single minimal daemon | Single daemon |
-| Default on | `ciao`, `stable` | `master` | `aperto` | none |
+| Default on | `ciao` | `master`, `figata` | `aperto`, `piuma` (dev profiles) | none |
 | Protocols | RTSP (TCP/UDP, IPv6 optional), HTTP MJPEG, fMP4 over HTTP, optional WebRTC | RTSP, HTTP/MJPEG, WebRTC, SRT, raw UDP/RSP output | RTSP (H.264/H.265), SRT, fMP4 over HTTP (MSE), MJPEG, WebRTC/WHEP | RTSP |
 | Video codecs | H.264, H.265, MJPEG | H.264, H.265, MJPEG | H.264, H.265, MJPEG | H.264, MJPEG |
 | Audio | AAC, Opus, MP3, FLAC, G.711 (codec set is build-time configurable) | AAC and others per sink | AAC (with FAAC), G.711 | G.711A, G.711U, Opus (optional module) |
@@ -68,7 +72,7 @@ Traditional monolithic streamer, the thingino default for most of the project's 
 
 ## Raptor
 
-Modular "streaming system" of small cooperating daemons, default on `master`.
+Modular "streaming system" of small cooperating daemons, default on `master` (and `figata`).
 
 **Pros**
 
@@ -92,7 +96,7 @@ Modular "streaming system" of small cooperating daemons, default on `master`.
 
 ## timps
 
-"Tiny IMP Streamer" — minimal-dependency, pure-C streamer. Default on `aperto`.
+"Tiny IMP Streamer" — minimal-dependency, pure-C streamer. Default on `aperto` and `piuma`.
 
 **Pros**
 
@@ -137,7 +141,7 @@ Small experimental streaming stack from themactep.
   smoothest WebUI experience.
 - **You need burn-in OSD that every player shows, or you live on `master`:** Raptor.
 - **You want the leanest stack, H.265 browser preview, or SRT/WHEP:** timps (also
-  the natural choice on `aperto` for open-ISP work).
+  the natural choice on `aperto`/`piuma` for open-ISP work).
 - **Curiosity/testing only:** Strero.
 
 See also [Media Streaming Endpoints](Media-Streaming-Endpoints) for the URL formats
