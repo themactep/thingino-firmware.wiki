@@ -27,6 +27,15 @@ Connect adapter RX to TX and adapter GND to GND — TX alone is enough for conso
 
 Don't confuse J1 with the white **J5** connector above it — that's the ribbon-cable header for the pan base/motor board, not serial. An alternative ground reference is available at the labeled **GND via** in the top-right corner of the board. The **BOOTSEL** pads (bottom-right corner) are a boot-mode strap, not serial.
 
+### Disassembly
+
+Tips from a community member who flashed two Pan v3 units:
+
+- **Heat the front face of the camera before prying.** It softens the adhesive and the faceplate comes up far more easily.
+- **You do not need to disconnect any internal cables.** Remove the four screws securing the first (pan) assembly, then the two screws holding the camera board behind it. Gently pull the assembly out and untwist the ribbon cables just enough to reach the SPI flash chip — much less rework than unplugging and re-seating the connectors.
+
+With the flash chip exposed, follow the pin-short procedure in [Unbricking](https://github.com/themactep/thingino-firmware/wiki/Unbricking) to force the boot ROM into USB DFU mode: locate pin 1 at the chip's dot marker, then short pins 5 and 6 while applying power.
+
 ### Installation
 
 Thingino has great support for the Wyze Cam V2 and Wyze Cam V3.
