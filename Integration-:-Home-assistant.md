@@ -38,11 +38,14 @@ Each entity can be turned on or off with an `ha.enable_<name>` key, or from the 
 | Motion Guard | switch | `enable_motion_guard` | on |
 | IR cut filter | switch | `enable_ircut` | on |
 | Day/Night mode | select | `enable_daynight` | on |
+| Day/Night state (mode applied) | sensor | `enable_daynight_state` | on (ciao only) |
+| Scene brightness (%) | sensor | `enable_brightness` | on (ciao only, needs `daynightd`) |
 | Privacy screen | switch | `enable_privacy` | on |
 | Color mode | switch | `enable_color` | on |
 | IR LED 850 nm | switch | `enable_ir850` | on |
 | IR LED 940 nm | switch | `enable_ir940` | on |
 | White light | switch | `enable_white_light` | on |
+| Floodlight (Wyze v1, 1-100% brightness) | light | `enable_floodlight` | off (ciao only) |
 | Lamp socket (Wyze) | switch | `enable_lamp_socket` | on |
 | Live view (still image) | camera | `enable_live_view` | on (off on ciao) |
 | Snapshot | button | `enable_snapshot` | on |
@@ -63,7 +66,7 @@ The **Firmware update** entity appears under Settings -> Updates in HA and insta
 |-----|---------|---------|
 | `ha.discovery_prefix` | `homeassistant` | Must match the HA MQTT discovery prefix |
 | `ha.device_name` | hostname | Device name in HA |
-| `ha.state_interval` | `15` | Seconds between state refreshes |
+| `ha.state_interval` | `15` (`30` on ciao) | Seconds between state refreshes |
 | `ha.camera_interval` | `60` | Seconds between live view images |
 | `ha.discovery_interval` | `3600` | Discovery republish period |
 | `ha.ota_check_interval` | `21600` | Seconds between release checks |
