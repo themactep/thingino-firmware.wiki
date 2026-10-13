@@ -13,7 +13,7 @@ The `thingino-ha` package is part of the core build, so it is already on the cam
 
 In the camera web UI, open **Services -> Home Assistant**:
 
-1. Fill in the **MQTT Broker** section (host, port, username, password, optional TLS). If left empty, the broker settings from `mqtt_sub` are used.
+1. Fill in the **MQTT Broker** section. The host is required. Other empty fields (port, username, password) fall back to the `mqtt_sub` settings.
 2. Tick **Enable Home Assistant integration**.
 3. Choose which entities to expose, then save. The service restarts on save.
 
@@ -44,7 +44,7 @@ Each entity can be turned on or off with an `ha.enable_<name>` key, or from the 
 | IR LED 940 nm | switch | `enable_ir940` | on |
 | White light | switch | `enable_white_light` | on |
 | Lamp socket (Wyze) | switch | `enable_lamp_socket` | on |
-| Live view (still image) | camera | `enable_live_view` | on |
+| Live view (still image) | camera | `enable_live_view` | on (off on ciao) |
 | Snapshot | button | `enable_snapshot` | on |
 | Reboot | button | `enable_reboot` | off |
 | PTZ up/down/left/right/home | buttons | `enable_ptz` | off |
