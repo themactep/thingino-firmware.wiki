@@ -198,6 +198,50 @@ raptorctl rsp set-url rtmp://live.example.com/app/key
 
 `set-url` reconnects live within the same scheme; switching between RTMP and raw UDP needs a daemon restart.
 
+### Remote streaming: WebRTC and WebTorrent (rwd)
+
+`rwd` serves the live stream to browsers over WebRTC (sub-second latency) and, when built with WebTorrent support, to viewers outside your network with no port forwarding.
+
+First check the build has it: `raptorctl status` should list `rwd`. The daemon is included when the firmware was built with `BR2_PACKAGE_THINGINO_RAPTOR_WEBRTC` (default on for Raptor full builds; it requires the TLS option, since WebRTC needs DTLS-SRTP). WebTorrent sharing needs `BR2_PACKAGE_THINGINO_RAPTOR_WEBTORRENT` (default on wherever WebRTC is). If `rwd` is missing, the image needs recompiling with those options.
+
+Enable local WebRTC viewing:
+
+```sh
+raptorctl config set webrtc enabled true
+raptorctl config set webrtc cert /etc/ssl/certs/uhttpd.crt
+raptorctl config set webrtc key /etc/ssl/private/uhttpd.key
+raptorctl config set webrtc username admin      # both lines enable HTTP auth
+raptorctl config set webrtc password secret
+raptorctl config save
+/etc/init.d/S31raptor restart
+```
+
+Defaults worth knowing: WHIP signaling on port 8554 (`https = true` by default, which also enables the Talk button for two-way audio), media over UDP 8443, `max_clients = 2` (raise with `config set webrtc max_clients 4`), `local_ip` auto-detected.
+
+Open the built-in viewer at `https://<camera-ip>:8554/webrtc` in Chrome, Edge or Safari. Firefox needs mbedTLS 3.6.6 or newer in the firmware (DTLS ClientHello fragmentation fix); on older builds Firefox cannot connect.
+
+go2rtc can consume the stream as WHEP:
+
+```yaml
+streams:
+  cam:
+    - webrtc:http://CAMERA_IP:8554/whip
+```
+
+Enable WebTorrent sharing (view from anywhere, no port forwarding):
+
+```sh
+raptorctl config set webtorrent enabled true
+raptorctl config save
+/etc/init.d/S31raptor restart
+raptorctl rwd share             # print the share URL
+raptorctl rwd share-rotate      # new random key, invalidates the old link
+```
+
+The camera connects outbound to a WebTorrent tracker and a STUN server (defaults `wss://tracker.openwebtorrent.com` and `stun.l.google.com:19302`) and announces a share room keyed by `webtorrent.share_key` (auto-generated if omitted). Anyone holding the URL opens the viewer page and gets a direct P2P WebRTC connection to the camera. NAT notes: full-cone and port-restricted NATs work; symmetric NAT may not - viewers behind one should route through a VPN or a go2rtc proxy instead.
+
+Only two outbound connections ever leave your network (tracker + STUN); inbound, the camera only serves LAN clients on ports 8554/8443. Design details: [RWD WebRTC design](https://github.com/gtxaspec/raptor-docs/blob/main/25-rwd-webrtc-design.md).
+
 ## Snapshot capture
 
 ```sh
