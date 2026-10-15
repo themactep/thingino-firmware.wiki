@@ -17,6 +17,7 @@ This guide documents the process of flashing **Thingino firmware** onto a **TP-L
 > |v4.60           |     ✅   | T31L, SC2336, RTL8188FTV, 8MB                           |
 > |v4.80           |     ✅   | T31L, SC2336, RTL8188FTV, 8MB                           |
 > |v5.0            |     ✅   | T23N, SC2336P, WQ9001, 8MB                              |
+> |v5.4            |     ✅   | T23N, SC2336P, WQ9001, 8MB                              |
 > |v5.6            |     ✅   | T23N, SC2336P, WQ9001, 8MB                              |
 >
 > ### C110/C111

@@ -1,3 +1,89 @@
+## Native integration (thingino-ha)
+
+Thingino ships a Home Assistant integration based on MQTT discovery: the camera registers itself as a device in HA and its entities appear automatically, with no YAML on the HA side. State changes are pushed over MQTT, so no polling or `rest_command` is needed. The REST and ONVIF recipes further down this page remain useful on older firmware.
+
+### Requirements
+
+- An MQTT broker reachable by both the camera and HA (for example the Mosquitto add-on).
+- The **MQTT** integration enabled in HA (Settings -> Devices & Services -> Add Integration -> MQTT).
+
+The `thingino-ha` package is part of the core build, so it is already on the camera. It stays inactive until you enable it.
+
+### Setup
+
+In the camera web UI, open **Services -> Home Assistant**:
+
+1. Fill in the **MQTT Broker** section. The host is required. Other empty fields (port, username, password) fall back to the `mqtt_sub` settings.
+2. Tick **Enable Home Assistant integration**.
+3. Choose which entities to expose, then save. The service restarts on save.
+
+The device shows up in HA within a few seconds.
+
+From the shell, the same thing:
+
+```sh
+jct /etc/thingino.json set ha.mqtt.host 192.168.1.10
+jct /etc/thingino.json set ha.enabled true
+/etc/init.d/S93ha restart
+```
+
+### Entities
+
+Each entity can be turned on or off with an `ha.enable_<name>` key, or from the web UI.
+
+| Entity | Type | Key | Default |
+|--------|------|-----|---------|
+| Motion detected | binary sensor | `enable_motion` | on |
+| Doorbell pressed | binary sensor | `enable_doorbell` | off |
+| Motion Guard | switch | `enable_motion_guard` | on |
+| IR cut filter | switch | `enable_ircut` | on |
+| Day/Night mode | select | `enable_daynight` | on |
+| Day/Night state (mode applied) | sensor | `enable_daynight_state` | on (ciao only) |
+| Scene brightness (%) | sensor | `enable_brightness` | on (ciao only, needs `daynightd`) |
+| Privacy screen | switch | `enable_privacy` | on |
+| Color mode | switch | `enable_color` | on |
+| IR LED 850 nm | switch | `enable_ir850` | on |
+| IR LED 940 nm | switch | `enable_ir940` | on |
+| White light | switch | `enable_white_light` | on |
+| Floodlight (Wyze v1, 1-100% brightness) | light | `enable_floodlight` | off (ciao only) |
+| Lamp socket (Wyze) | switch | `enable_lamp_socket` | on |
+| Live view (still image) | camera | `enable_live_view` | on (off on ciao) |
+| Snapshot | button | `enable_snapshot` | on |
+| Reboot | button | `enable_reboot` | off |
+| PTZ up/down/left/right/home | buttons | `enable_ptz` | off |
+| Firmware version / build date | sensors | `enable_firmware_version`, `enable_firmware_timestamp` | on |
+| WiFi signal | sensor | `enable_rssi` | on |
+| ISP gain | sensor | `enable_gain` | off |
+| Firmware update | update | `enable_ota` | off |
+
+The lamp socket entity also requires `lamp_socket.enabled`.
+
+The **Firmware update** entity appears under Settings -> Updates in HA and installs new releases with a config-preserving upgrade (`sysupgrade -p`).
+
+### Other settings
+
+| Key | Default | Purpose |
+|-----|---------|---------|
+| `ha.discovery_prefix` | `homeassistant` | Must match the HA MQTT discovery prefix |
+| `ha.device_name` | hostname | Device name in HA |
+| `ha.state_interval` | `15` (`30` on ciao) | Seconds between state refreshes |
+| `ha.camera_interval` | `60` | Seconds between live view images |
+| `ha.discovery_interval` | `3600` | Discovery republish period |
+| `ha.ota_check_interval` | `21600` | Seconds between release checks |
+
+MQTT topics live under `cameras/<hostname>/`, and entity unique IDs include the hostname. Renaming the camera therefore creates new entities in HA, so pick the final hostname before enabling the integration.
+
+### Troubleshooting
+
+```sh
+logread | grep ha-
+mosquitto_sub -h <broker> -v -t 'cameras/<hostname>/#'
+```
+
+Full reference (topics, payloads): [docs/thingino/services/homeassistant.md](https://github.com/themactep/thingino-firmware/blob/master/docs/thingino/services/homeassistant.md)
+
+## ONVIF
+
 To configure camera in home assistant, add onvif integration. Then add a new camera and let it autodiscover. In my case autodiscovery failed but it prompted me for IP address of camera. Once entering auth details it added it correctly.
 
 When manually setting up the camera with ONVIF, the port will be "80" and the default username and password is "thingino". The login credentials can be changed from the settings > RTSP/ONVIF Access page of the Thingino interface.
