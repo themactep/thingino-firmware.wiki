@@ -75,6 +75,7 @@
 	1. [LED Indicators](../wiki/LED-Indicators)
 	1. [Lighting](../wiki/Lighting)
 	1. [Media Streaming Endpoints](../wiki/Media-Streaming-Endpoints)
+	1. [Raptor CLI Configuration](../wiki/Raptor-CLI-Configuration)
 	1. [Streamer Comparison](../wiki/Streamer-Comparison)
 	1. [Network Storage](../wiki/Network-Storage)
 	1. Networking
