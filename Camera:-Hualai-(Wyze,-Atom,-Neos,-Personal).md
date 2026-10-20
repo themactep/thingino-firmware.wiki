@@ -27,6 +27,23 @@ Connect adapter RX to TX and adapter GND to GND — TX alone is enough for conso
 
 Don't confuse J1 with the white **J5** connector above it — that's the ribbon-cable header for the pan base/motor board, not serial. An alternative ground reference is available at the labeled **GND via** in the top-right corner of the board. The **BOOTSEL** pads (bottom-right corner) are a boot-mode strap, not serial.
 
+### USB boot via OTG adapter (no flash-chip shorting)
+
+The Pan v3 can enter USB boot (cloner) mode without touching the flash chip — but **not** through its external power pigtail:
+
+> [!WARNING]
+> The external micro-USB **pigtail is power-only** — it carries no data lines, so an OTG adapter plugged into it will never enumerate. The data-capable connector is **inside the pan base**.
+
+Procedure (confirmed by gtxaspec, 2026-10-20):
+
+1. Remove the oval base/stand cover from the pan base
+2. Unplug the power pigtail from its internal connector
+3. Plug a micro-USB OTG adapter (ID pin grounded, data lines intact) **directly into that internal base connector** — not into the pigtail's connector — and run a USB A-to-A data cable from the adapter to your computer
+4. With the camera unpowered, connect the cable so it powers up from the PC — the boot ROM drops into USB boot mode ("Ingenic USB Boot Device")
+5. Open the Web Flasher, make a full backup, then flash
+
+No full disassembly needed — the base cover comes off without touching the pan assembly or board. The flash-pin short method below remains the fallback.
+
 ### Disassembly
 
 Tips from a community member who flashed two Pan v3 units:
