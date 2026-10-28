@@ -39,6 +39,16 @@ See more details here:  [[Camera:-Wuuk-Y0510]]
 Backup of original firmware will be in backup directory. It can be restored by copying it at the root directory of sdcard.
 
 
+## Wyze Cam Pan v3 via the stock OTA channel (T31X)
+
+- Last update: 25 October 2026
+
+The [wyze-v3-ota](https://github.com/joeblack2k/wyze-v3-ota) tool flashes Thingino through Wyze's own firmware-update process: DNS for the Wyze cloud endpoints is redirected to a host you control running the tool's MQTT-over-TLS broker and payload server, the stock updater is triggered remotely, makes a verified full flash backup, then flashes Thingino partition by partition. No disassembly is needed; the camera only needs to still run stock firmware on a network you control. The repository reports the flow verified end-to-end on two Pan v3 units.
+
+Requirements and caveats: see the [Wyze/Hualai camera page](https://github.com/themactep/thingino-firmware/wiki/Camera:-Hualai-(Wyze,-Atom,-Neos,-Personal)). Note the Pan v3 requires Image Builder **master**-branch images.
+
+**Not in a rush?** An SD-card installer for the Pan v3 (with automatic factory firmware backup) is coming soon from [WLTechBlog](https://github.com/wltechblog/thingino-installers) — simpler than the OTA route; prefer it if you can wait.
+
 ## Wansview W6 / T21
 - Coming soon
 

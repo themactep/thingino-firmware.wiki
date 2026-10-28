@@ -56,6 +56,15 @@ Please check [No Tool Installation](https://github.com/themactep/thingino-firmwa
 Requirements:
 - SD card
 
+### Programming via the vendor's OTA update channel
+
+Some stock updaters can be pointed at a fake update server: the vendor's DNS names are redirected to a host you control, and the stock firmware then downloads and installs Thingino itself — no disassembly required. Verified for the Wyze Cam Pan v3 with [joeblack2k/wyze-v3-ota](https://github.com/joeblack2k/wyze-v3-ota); see the [camera page](https://github.com/themactep/thingino-firmware/wiki/Camera:-Hualai-(Wyze,-Atom,-Neos,-Personal)) for details and caveats.
+
+Requirements:
+- Camera still running stock firmware
+- Network you control (DNS redirection)
+- TLS certificate chain and key covering the redirected hostnames (the tool's repository publishes a lab chain for this)
+
 ### Programming from a sideloaded system
 
 Try [wz_mini_hacks](https://github.com/gtxaspec/wz_mini_hacks) and get creative (requires SD card slot).
