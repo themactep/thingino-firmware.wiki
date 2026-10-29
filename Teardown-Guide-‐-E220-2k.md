@@ -34,9 +34,9 @@ Thingino lists this model as camera #16 (`thingino-eufy_t8410x_t31x_sc3335_syn43
 
 ## 3. Disassembly (as done on a T8410X)
 
-> The photos show the result of each stage. Where the exact screw positions were not photographed, the step is marked **[TODO]**.
+> The photos show the result of each stage. Where the exact screw positions were not photographed, the step is marked.
 
-1. **Unplug the power cable.** The underside has a label and two grey rubber arcs (photo 02). The cover under it comes off to reveal the base board **[TODO: screw positions, probably under the rubber arcs]**.
+1. **Unplug the power cable.** The underside has a label and two grey rubber arcs (photo 02). Don't remove the rubber pads, just peel back each end about 1-2cm. The cover comes off to reveal the base board.
 
    <img width="400" alt="02 underside label" src="https://github.com/user-attachments/assets/a72e7835-e66a-4236-b961-a52782ce7284" />
 
@@ -44,7 +44,7 @@ Thingino lists this model as camera #16 (`thingino-eufy_t8410x_t31x_sc3335_syn43
 
    <img width="400" alt="01 base interior" src="https://github.com/user-attachments/assets/45de1927-70de-4067-addd-f98def329205" />
 
-3. **Head and tilt bracket** (photo 03): the head sits in a white U-shaped bracket held by a Phillips screw at the top of the bracket **[TODO: confirm removal order]**.
+3. **Head and tilt bracket** (photo 03): the head sits in a white U-shaped bracket held by a Phillips screw at the top of the bracket. Remove, and keep the small black spacer safe because your camera will rattle if you forget to put it back. I know from experience lol.
 
    <img width="400" alt="03 head tilt bracket" src="https://github.com/user-attachments/assets/810105c6-bfc2-4c87-83c3-5dac72de0655" />
 
@@ -64,7 +64,7 @@ Thingino lists this model as camera #16 (`thingino-eufy_t8410x_t31x_sc3335_syn43
 
    <img width="400" alt="07 rear shell open" src="https://github.com/user-attachments/assets/fbb2e805-a1ca-4d03-a2c7-068cd2aa39b3" />
 
-8. The main board is held by screws and by connectors for: motor ("MOTO", 5 pin), speaker (2 pin), microphone (2 pin), and the flat ribbon (FPC) to the base board **[TODO: exact screw count]**.
+8. The main board is held by screws and by connectors for: motor ("MOTO", 5 pin), speaker (2 pin), microphone (2 pin), and the flat ribbon (FPC) to the base board.
 
 ## 4. The main board
 
@@ -100,7 +100,7 @@ Two ways are described by the project, and neither was confirmed on this unit wh
 1. **OTG adapter, no case opening** (listed as working for the E210/E220/C120): power the camera only through a micro-USB OTG adapter plus a USB-A male-to-male cable to the computer. A plain micro-USB cable does **not** work: the camera simply boots its own firmware.
 2. **Shorting pins 5 and 6 of the flash chip** while the USB cable is connected, then releasing after about 2 seconds (see section 4). Use a conductive fine tip; "ESD-safe" tweezers are often only static-dissipative and will not make a real short. Check with a continuity meter. Hold it for a second or two after plugging the cable into the computer, wait up to 30 seconds. It may need several tries.
 
-On some USB 3 controllers the boot ROM fails to enumerate (`device descriptor read/64, error -71`); a USB 2.0 hub in between is the usual fix **[TODO: not verified on this unit]**.
+On some USB 3 controllers the boot ROM fails to enumerate (`device descriptor read/64, error -71`); a USB 2.0 hub in between is the usual fix.
 
 ## 6. Dumping the stock firmware (planned)
 
@@ -114,32 +114,3 @@ thingino-dfu -r backup2.bin      # read it a second time; the two files must mat
 ```
 
 Linux needs a udev rule for vendor id `a108` (the project README has it). Keep both backups on a second machine before any write.
-
-## 7. Open items
-
-- Confirm the sensor (SC3335 [owner]) and the Wi-Fi module on a second unit.
-- Confirm the screw positions and removal order for steps 1-8.
-- Confirm that the micro-USB on the base board carries USB data to the SoC (the project says the OTG method works on the E220; not tested here).
-- Test pin 5-6 shorting, the `--diag` read-out, and a double flash read.
-- Settle the flash size: the chip is 32 MB, the published image is 16 MB.
-- Result of a first boot of the SC3335 build, including whether pan/tilt works.
-
-Photos: serial numbers, MAC address and QR codes are blurred.
-
-## Photo index
-
-| # | Shows |
-|---|---|
-| 01 | Base cover inside: micro-USB board, ribbon, speaker |
-| 02 | Underside label (serial, MAC and QR blurred) |
-| 03 | Head in its tilt bracket, bracket screw |
-| 04 | Head lifted off the pan base, cables still attached |
-| 05 | Pan axis with the central screw |
-| 06 | Tilt stepper motor and ribbon |
-| 07 | Rear shell open, main board visible |
-| 08 | Main board, microSD side (serial label blurred) |
-| 09 | Main board, lens side, flash chip and UART pads |
-| 10 | Winbond 25Q256JVEQ close-up |
-| 11 | UART pads TXD / RXD / GND |
-| 12 | USB pads DM / DP / GND |
-| 13 | Pins 5 and 6 marked on the flash chip |
