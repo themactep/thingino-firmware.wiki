@@ -248,11 +248,12 @@ As webrtc doesn't have posibility to handdle mic dinamically, I create a vertica
 
 <img width="1238" height="448" alt="Captura de pantalla 2026-10-29 113254" src="https://github.com/user-attachments/assets/b760dee0-32ab-497f-af29-c21ec4337527" />
 
-I created a custom component called cinnado-talk-card.js-->that need to be added as resource in HA, Configuration-->Dashboards->Resources as shown in the picture. Previously the cinnado-talk-card.js need to be copied manually in /config/www in your HA server
+I created a custom component called cinnado-talk-card.js-->https://gist.github.com/Mrivilla/3406cff8f3eda0509fa5b0aecff25bc5 that need to be added as resource in HA, Configuration-->Dashboards->Resources as shown in the picture. Previously the cinnado-talk-card.js need to be copied manually in /config/www in your HA server
 
 <img width="800" height="350" alt="Captura de pantalla 2026-10-29 130717" src="https://github.com/user-attachments/assets/aeba2408-0ccc-428b-a474-35fb022e219c" />
 
 On that way you can speak at the sametime you are able to heard the audio.
+
 
 # Tutorial: Dynamic REST Commands for WUUK / Thingino Cameras
 
