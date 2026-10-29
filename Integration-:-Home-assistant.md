@@ -236,6 +236,24 @@ media: video,audio,microphone
 ```
 *Remark:* On my WUUK camera, the built-in speaker wasn’t loud enough, and it seems that there is no speaker volume control exposed in the web UI. I was able to increase the volume by connecting to the camera via SSH and editing /etc/iad.json. In the AO_attributes section, raise the SetVol value (for example, to 90) to make the speaker significantly louder after a reboot.
 
+## Two-Way-Audio in Home Assistant leveraging WebRTC/go2rtc
+
+This is an example about how to integrate in a WebRTC card, two-way-audio capabilities with Cinnado D1 and Thingino. Initially Prudynt initiate the rtsp backchannel, so nothing need to be configure additionally in go2rtc nor in the camera. In this example audio configuration is setup as ACC, so if you want to hear properly the audio in the webrtc card, best is convert to opus the audio stream as shown and do not change in the camera.
+
+<img width="670" height="112" alt="Captura de pantalla 2026-10-29 113743" src="https://github.com/user-attachments/assets/666652a2-04a3-4f22-ab57-fb4d352aa415" />
+
+Please note that in the web browser, you will have problems with the security configuration so the best to allows webrtc/go2rtc enable the backchannel stream is using the HA app in the mobile phone accessing the HA server through https://xxxxxxx.duckdns.org for example
+
+As webrtc doesn't have posibility to handdle mic dinamically, I create a vertical-stack with one webrtc-camera card enabling video, audio and a custom card based in webrtc enabling only mic when button is clicked.
+
+<img width="1238" height="448" alt="Captura de pantalla 2026-10-29 113254" src="https://github.com/user-attachments/assets/b760dee0-32ab-497f-af29-c21ec4337527" />
+
+I created a custom component called cinnado-talk-card.js-->that need to be added as resource in HA, Configuration-->Dashboards->Resources as shown in the picture. Previously the cinnado-talk-card.js need to be copied manually in /config/www in your HA server
+
+<img width="800" height="350" alt="Captura de pantalla 2026-10-29 130717" src="https://github.com/user-attachments/assets/aeba2408-0ccc-428b-a474-35fb022e219c" />
+
+On that way you can speak at the sametime you are able to heard the audio.
+
 # Tutorial: Dynamic REST Commands for WUUK / Thingino Cameras
 
 Manage multiple WUUK / Thingino cameras in Home Assistant using a **single** `rest_command`, while keeping all IP addresses cleanly stored in a separate YAML file.
