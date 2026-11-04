@@ -2,6 +2,9 @@
 
 The Wyze Video Doorbell 2 flashes to Thingino **without any disassembly** — its USB port has data lines, so it can boot into USB Cloner (DFU) mode through an OTG adapter.
 
+> [!IMPORTANT]
+> This is only supported on the `master` branch - not `ciao`, so you will need to build manually from [Thingino Image Builder](https://image-builder.thingino.com/) or [locally](https://github.com/themactep/thingino-firmware/wiki/Building-from-sources).
+
 ## Hardware
 
 | Component | Part |
