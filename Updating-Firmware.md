@@ -12,6 +12,8 @@ Partial upgrades (updating only the kernel and userland while preserving the boo
 
 ### Upgrade From SD Card (where supported)
 
+**SD card must be FAT32 MBR Partition**
+
 - Download the latest firmware image for your camera from https://thingino.com/
 - Place the firmware file on a blank SD card
 - Rename the file to `autoupdate-full.bin`
