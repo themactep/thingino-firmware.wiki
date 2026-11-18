@@ -5,8 +5,19 @@ https://www.galayou-store.com/g2
 
 ### NOTE
 
-This camera comes in 3 versions. The original used a T31LC processor, which was replaced with the version using the T23N processor. Both
-are marketed as 2K. There is a new version marketed as 5MP which is not yet supported. This guide covers the T23N version.
+There are 4 known variations of cameras all being sold as Galayou G2.  
+
+|Variation|Thingino Compatibility|
+|---|---|
+|Original variation with a T31LC processor, marketed as 2K|Yes, T31LC|
+|Updated variation with a T23N processor, marketed as 2K|Yes, T23N|
+|Variation marketed as 5K |No|
+|Variation with Ankya SoC, marketed as 2K with 5G wifi|No, doesn't use an Ingenic SoC|
+
+
+
+
+This guide covers the T23N version.
 
 ### Hardware
 
