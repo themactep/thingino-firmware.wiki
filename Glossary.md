@@ -163,7 +163,7 @@
 - PTZ - Pan–Tilt–Zoom
 - PiP - Picture-in-Picture
 - PoE - Power over Ethernet
-
+- Pylon - Closed Source T30 Zeratul Bootloader (U-Boot)
 ### R
 
 - RAM - Random Access Memory
@@ -204,7 +204,7 @@
 - TPM - Trusted Platform Module
 - TPU - Tensor Processing Unit
 - TTL - Transistor-Transistor Logic
-- Turret - Closed Source Zeratul Bootloader (U-Boot)
+- Turret - Closed Source T31 Zeratul Bootloader (U-Boot)
 
 ### U
 
